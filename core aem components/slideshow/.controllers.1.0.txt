@@ -1,0 +1,160 @@
+{
+  "title": "controllers",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "nav-right": {
+      "type": "container"
+    },
+    "webbutton-icon": {
+      "type": "instance",
+      "instanceOf": "webbutton-icon"
+    },
+    "right-label": {
+      "type": "text"
+    },
+    "separator-dot": {
+      "type": "instance",
+      "instanceOf": "separator-dot"
+    },
+    "nav-left": {
+      "type": "container"
+    },
+    "left-label": {
+      "type": "text"
+    }
+  },
+  "props": {
+    "position": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "left",
+        "right"
+      ]
+    }
+  },
+  "default": {
+    "name": "position=default",
+    "elements": {
+      "root": {
+        "children": [
+          "nav-right",
+          "separator-dot",
+          "nav-left"
+        ],
+        "styles": {
+          "rotation": -180,
+          "fills": "#000000, 30%",
+          "cornerRadius": "radius/wel/sem/borderRadius/xl",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/sm"
+        }
+      },
+      "nav-right": {
+        "parent": "root",
+        "children": [
+          "webbutton-icon",
+          "right-label"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+        }
+      },
+      "webbutton-icon": {
+        "parent": "nav-left",
+        "styles": {
+          "rotation": -180,
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "18234177525",
+          "size": "sm",
+          "function": "tertiary",
+          "state": "default"
+        }
+      },
+      "right-label": {
+        "parent": "nav-right",
+        "styles": {
+          "rotation": -180,
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-regular-02"
+        }
+      },
+      "separator-dot": {
+        "parent": "root",
+        "styles": {
+          "rotation": -180,
+          "width": 4,
+          "height": 4
+        }
+      },
+      "nav-left": {
+        "parent": "root",
+        "children": [
+          "left-label",
+          "webbutton-icon"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+        }
+      },
+      "left-label": {
+        "parent": "nav-left",
+        "styles": {
+          "rotation": -180,
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-regular-02"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "position=left",
+      "configuration": {
+        "position": "left"
+      },
+      "elements": {
+        "webbutton-icon": {
+          "styles": {
+            "opacity": 0.38,
+            "fills": "colorModes/wel/sem/color/surface-container-low"
+          },
+          "propConfigurations": {
+            "state": "disabled"
+          }
+        }
+      }
+    },
+    {
+      "name": "position=right",
+      "configuration": {
+        "position": "right"
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

@@ -1,0 +1,141 @@
+{
+  "title": "webskeleton-shape",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "circle": {
+      "type": "vector"
+    },
+    "square": {
+      "type": "vector",
+      "detectedIn": "shape=square"
+    },
+    "rectangle": {
+      "type": "vector",
+      "detectedIn": "shape=rectangle"
+    },
+    "pill": {
+      "type": "vector",
+      "detectedIn": "shape=pill"
+    }
+  },
+  "props": {
+    "shape": {
+      "type": "string",
+      "default": "circle",
+      "enum": [
+        "circle",
+        "square",
+        "rectangle",
+        "pill"
+      ]
+    }
+  },
+  "default": {
+    "name": "shape=circle",
+    "elements": {
+      "root": {
+        "children": [
+          "circle"
+        ],
+        "styles": {
+          "opacity": 0.48,
+          "cornerRadius": "radius/wel/sem/borderRadius/xl",
+          "width": "breakpoints/wel/sem/sizing/icon/lg",
+          "height": "breakpoints/wel/sem/sizing/icon/lg"
+        }
+      },
+      "circle": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "width": 48,
+          "height": 48
+        }
+      },
+      "square": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "width": 48,
+          "height": 48
+        }
+      },
+      "rectangle": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "width": 120,
+          "height": 48
+        }
+      },
+      "pill": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "width": 120,
+          "height": 48
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "shape=square",
+      "configuration": {
+        "shape": "square"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "square"
+          ],
+          "styles": {
+            "cornerRadius": "radius/wel/sem/borderRadius/sm"
+          }
+        },
+        "square": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": "shape=rectangle",
+      "configuration": {
+        "shape": "rectangle"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "rectangle"
+          ],
+          "styles": {
+            "cornerRadius": "radius/wel/sem/borderRadius/md",
+            "width": 120
+          }
+        },
+        "rectangle": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": "shape=pill",
+      "configuration": {
+        "shape": "pill"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "pill"
+          ],
+          "styles": {
+            "width": 120
+          }
+        },
+        "pill": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

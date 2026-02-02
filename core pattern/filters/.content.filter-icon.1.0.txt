@@ -1,0 +1,104 @@
+{
+  "title": "contentfilter-icon",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "webselector": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "icon"
+    },
+    "beach-holidays": {
+      "type": "text"
+    }
+  },
+  "props": {
+    "selected": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "default": {
+    "name": "selected=false",
+    "elements": {
+      "root": {
+        "children": [
+          "webselector",
+          "beach-holidays"
+        ],
+        "styles": {
+          "width": 309,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "counterAxisSpacing": 16
+        }
+      },
+      "webselector": {
+        "parent": "root",
+        "children": [
+          "icon"
+        ],
+        "styles": {
+          "cornerRadius": "radius/wel/sem/borderRadius/sm",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeWeight": "borders/wel/sem/borderWidth/strong",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/sm",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/2xs"
+        }
+      },
+      "icon": {
+        "parent": "webselector",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/lg",
+          "height": "breakpoints/wel/sem/sizing/icon/lg"
+        }
+      },
+      "beach-holidays": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01",
+          "textAlignVertical": "CENTER"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "selected=true",
+      "configuration": {
+        "selected": true
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "counterAxisSpacing": 0
+          }
+        },
+        "webselector": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/accent"
+          }
+        },
+        "beach-holidays": {
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 237
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

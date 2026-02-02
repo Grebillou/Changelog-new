@@ -1,0 +1,181 @@
+{
+  "title": "callout-brand",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "top": {
+      "type": "container"
+    },
+    "logo-slot": {
+      "type": "container"
+    },
+    "brand-logo": {
+      "type": "instance",
+      "instanceOf": "raffles"
+    },
+    "webmedia-fixed": {
+      "type": "instance",
+      "instanceOf": "webmedia-fixed"
+    },
+    "bottom": {
+      "type": "container"
+    },
+    "kicker": {
+      "type": "text"
+    },
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "cta": {
+      "type": "instance",
+      "instanceOf": "deprecatedcallout-product-action"
+    }
+  },
+  "props": {
+    "action": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "top",
+          "bottom"
+        ],
+        "styles": {
+          "width": 320,
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "top": {
+        "parent": "root",
+        "children": [
+          "logo-slot",
+          "webmedia-fixed"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "logo-slot": {
+        "parent": "top",
+        "children": [
+          "brand-logo"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeTopWeight": "borders/wel/sem/borderWidth/default",
+          "strokeLeftWeight": "borders/wel/sem/borderWidth/default",
+          "strokeRightWeight": "borders/wel/sem/borderWidth/default",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/xl",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/xl",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/xl",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/xl",
+          "topLeftRadius": "radius/wel/sem/borderRadius/sm",
+          "topRightRadius": "radius/wel/sem/borderRadius/sm"
+        }
+      },
+      "brand-logo": {
+        "parent": "logo-slot",
+        "styles": {
+          "width": 210,
+          "height": 120
+        },
+        "propConfigurations": {
+          "display": "type-monochrome"
+        }
+      },
+      "webmedia-fixed": {
+        "parent": "top",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/inverse",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "controllers": "false",
+          "placeholder": "false",
+          "overlay": "false",
+          "gradient-overlay": "false",
+          "caption": "false",
+          "type": "image"
+        }
+      },
+      "bottom": {
+        "parent": "root",
+        "children": [
+          "kicker",
+          "title",
+          "description",
+          "cta"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "MAX",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/md"
+        }
+      },
+      "kicker": {
+        "parent": "bottom",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "details"
+        }
+      },
+      "title": {
+        "parent": "bottom",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "display-05"
+        }
+      },
+      "description": {
+        "parent": "bottom",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01"
+        }
+      },
+      "cta": {
+        "parent": "bottom",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "type": "link"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/action"
+          }
+        }
+      }
+    }
+  },
+  "invalidConfigurations": []
+}

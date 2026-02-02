@@ -1,0 +1,72 @@
+{
+  "title": "basewatermark",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "icon"
+    }
+  },
+  "props": {
+    "size": {
+      "type": "string",
+      "default": "sm",
+      "enum": [
+        "sm",
+        "md",
+        "xl"
+      ]
+    },
+    "logo-icon": {
+      "type": "string",
+      "default": "5126:183041"
+    }
+  },
+  "default": {
+    "name": "size=sm",
+    "elements": {
+      "root": {
+        "children": [
+          "icon"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL"
+        }
+      },
+      "icon": {
+        "parent": "root",
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "width": 104,
+          "height": 104
+        },
+        "propConfigurations": {
+          "display": "icon-monochrome"
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/-> logo-icon"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "size=md",
+      "configuration": {
+        "size": "md"
+      }
+    },
+    {
+      "name": "size=xl",
+      "configuration": {
+        "size": "xl"
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

@@ -1,0 +1,270 @@
+{
+  "title": ".phone-field",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "left-icon": {
+      "type": "instance",
+      "instanceOf": "pin-24"
+    },
+    "country-code-locked": {
+      "type": "text"
+    },
+    "preformated-placeholder": {
+      "type": "text"
+    },
+    "right-icons": {
+      "type": "container"
+    },
+    "0-px": {
+      "type": "container"
+    },
+    "icon-status": {
+      "type": "instance",
+      "instanceOf": "success-24"
+    },
+    "icon-action": {
+      "type": "instance",
+      "instanceOf": "calendar-24"
+    },
+    "drag-graphic": {
+      "type": "vector"
+    },
+    "input-text": {
+      "type": "text",
+      "detectedIn": ":state=filled, open=False"
+    }
+  },
+  "props": {
+    "value": {
+      "type": "string",
+      "default": "0 00 00 00 00"
+    },
+    "error": {
+      "type": "boolean",
+      "default": false
+    },
+    "success": {
+      "type": "boolean",
+      "default": false
+    },
+    "open": {
+      "type": "boolean",
+      "default": false,
+      "x-platform": {
+        "FIGMA": {
+          "type": "VARIANT"
+        }
+      }
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "typing",
+        "filled",
+        "disabled"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default, open=False",
+    "elements": {
+      "root": {
+        "children": [
+          "left-icon",
+          "country-code-locked",
+          "preformated-placeholder",
+          "right-icons",
+          "drag-graphic",
+          "icon-status",
+          "icon-status"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/outline-hi",
+          "strokeTopWeight": "breakpoints/wel/sem/borderWidth/default",
+          "strokeBottomWeight": "breakpoints/wel/sem/borderWidth/default",
+          "strokeRightWeight": "breakpoints/wel/sem/borderWidth/default",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xs",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v",
+          "topRightRadius": "breakpoints/wel/sem/borderRadius/input",
+          "bottomRightRadius": "breakpoints/wel/sem/borderRadius/input"
+        }
+      },
+      "left-icon": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        }
+      },
+      "country-code-locked": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "input-02"
+        }
+      },
+      "preformated-placeholder": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "input-02"
+        }
+      },
+      "right-icons": {
+        "parent": "root",
+        "children": [
+          "0-px",
+          "icon-status",
+          "icon-action"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 4
+        }
+      },
+      "0-px": {
+        "parent": "right-icons",
+        "styles": {
+          "height": 24
+        }
+      },
+      "icon-status": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/success"
+          }
+        }
+      },
+      "icon-action": {
+        "parent": "right-icons",
+        "styles": {
+          "visible": false,
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        }
+      },
+      "drag-graphic": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "width": 6,
+          "height": 6,
+          "x": 246,
+          "y": 38,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/neutral-container",
+          "strokeAlign": "CENTER",
+          "strokeWeight": 1
+        }
+      },
+      "input-text": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "input-02"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=default, open=True",
+      "configuration": {
+        "open": true
+      },
+      "invalid": true
+    },
+    {
+      "name": ":state=typing, open=False",
+      "configuration": {
+        ":state": "typing"
+      },
+      "invalid": true
+    },
+    {
+      "name": ":state=filled, open=False",
+      "configuration": {
+        ":state": "filled"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "left-icon",
+            "country-code-locked",
+            "input-text",
+            "right-icons",
+            "drag-graphic",
+            "icon-status",
+            "icon-status"
+          ]
+        },
+        "input-text": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": ":state=disabled, open=False",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "opacity": 0.38
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [
+    {
+      "open": true
+    },
+    {
+      ":state": "typing"
+    }
+  ],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T16:03:00.219Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "67054:350412",
+      "nodeId": "160014:766"
+    }
+  }
+}

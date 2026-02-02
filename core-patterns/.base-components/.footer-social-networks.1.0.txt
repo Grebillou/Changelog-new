@@ -1,0 +1,345 @@
+{
+  "title": ".footer-social-networks",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "logos": {
+      "type": "container"
+    },
+    "facebook": {
+      "type": "instance",
+      "instanceOf": "facebook"
+    },
+    "instagram": {
+      "type": "instance",
+      "instanceOf": "instagram"
+    },
+    "x": {
+      "type": "instance",
+      "instanceOf": "x"
+    },
+    "tiktok": {
+      "type": "instance",
+      "instanceOf": "tiktok"
+    },
+    "pinterest": {
+      "type": "instance",
+      "instanceOf": "pinterest"
+    },
+    "youtube": {
+      "type": "instance",
+      "instanceOf": "youtube"
+    },
+    "linkedin": {
+      "type": "instance",
+      "instanceOf": "linkedin"
+    },
+    "tripadvisor": {
+      "type": "instance",
+      "instanceOf": "tripadvisor"
+    },
+    "line": {
+      "type": "instance",
+      "instanceOf": "line"
+    },
+    "webseparator": {
+      "type": "instance",
+      "instanceOf": "webseparator"
+    }
+  },
+  "props": {
+    "divider": {
+      "type": "boolean",
+      "default": false
+    },
+    "icon-8": {
+      "type": "boolean",
+      "default": false
+    },
+    "social-network-1": {
+      "type": "string",
+      "default": "15254:4983"
+    },
+    "social-network-2": {
+      "type": "string",
+      "default": "15254:4981"
+    },
+    "social-network-3": {
+      "type": "string",
+      "default": "15254:4845"
+    },
+    "social-network-5": {
+      "type": "string",
+      "default": "15254:4823"
+    },
+    "social-network-4": {
+      "type": "string",
+      "default": "15254:5050"
+    },
+    "social-network-6": {
+      "type": "string",
+      "default": "15254:4935"
+    },
+    "social-network-7": {
+      "type": "string",
+      "default": "15254:4937"
+    },
+    "social-network-8": {
+      "type": "string",
+      "default": "15254:4821"
+    },
+    "icon-1": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon-2": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon-3": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon-4": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon-5": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon-6": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon-7": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "wrapper"
+        ],
+        "styles": {
+          "width": 545,
+          "primaryAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg",
+          "paddingLeft": "breakpoints/wel/sem/sizing/grid/margins",
+          "paddingRight": "breakpoints/wel/sem/sizing/grid/margins",
+          "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/stack/md"
+        }
+      },
+      "wrapper": {
+        "parent": "root",
+        "children": [
+          "logos",
+          "webseparator"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 24
+        }
+      },
+      "logos": {
+        "parent": "wrapper",
+        "children": [
+          "facebook",
+          "instagram",
+          "x",
+          "tiktok",
+          "pinterest",
+          "youtube",
+          "linkedin",
+          "tripadvisor",
+          "line"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg",
+          "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg"
+        }
+      },
+      "facebook": {
+        "parent": "logos",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon 1"
+          },
+          "mainComponent": {
+            "$ref": "#/props/social network 1"
+          }
+        }
+      },
+      "instagram": {
+        "parent": "logos",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon 2"
+          },
+          "mainComponent": {
+            "$ref": "#/props/social network 2"
+          }
+        }
+      },
+      "x": {
+        "parent": "logos",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon 3"
+          },
+          "mainComponent": {
+            "$ref": "#/props/social network 3"
+          }
+        }
+      },
+      "tiktok": {
+        "parent": "logos",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon 4"
+          },
+          "mainComponent": {
+            "$ref": "#/props/social network 4"
+          }
+        }
+      },
+      "pinterest": {
+        "parent": "logos",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon 5"
+          },
+          "mainComponent": {
+            "$ref": "#/props/social network 5"
+          }
+        }
+      },
+      "youtube": {
+        "parent": "logos",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon 6"
+          },
+          "mainComponent": {
+            "$ref": "#/props/social network 6"
+          }
+        }
+      },
+      "linkedin": {
+        "parent": "logos",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon 7"
+          },
+          "mainComponent": {
+            "$ref": "#/props/social network 7"
+          }
+        }
+      },
+      "tripadvisor": {
+        "parent": "logos",
+        "styles": {
+          "width": 90,
+          "height": 24
+        },
+        "propConfigurations": {
+          "color-mode": "light"
+        }
+      },
+      "line": {
+        "parent": "logos",
+        "styles": {
+          "visible": false,
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon 8"
+          },
+          "mainComponent": {
+            "$ref": "#/props/social network 8"
+          }
+        }
+      },
+      "webseparator": {
+        "parent": "wrapper",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "width": 426,
+          "height": 1
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/divider"
+          }
+        }
+      }
+    }
+  },
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-05T15:11:02.012Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "14318:74564",
+      "nodeId": "14318:74913"
+    }
+  }
+}

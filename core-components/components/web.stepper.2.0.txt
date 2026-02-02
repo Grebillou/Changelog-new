@@ -1,0 +1,261 @@
+{
+  "title": "💠 web.stepper",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "caption": {
+      "type": "container"
+    },
+    "count": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    },
+    "currentbonus": {
+      "type": "text"
+    },
+    "separator": {
+      "type": "text"
+    },
+    "total": {
+      "type": "container"
+    },
+    "total-label": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "bars": {
+      "type": "container"
+    },
+    "current": {
+      "type": "vector"
+    },
+    "tip": {
+      "type": "vector"
+    },
+    "bar": {
+      "type": "vector"
+    }
+  },
+  "props": {
+    "total-label": {
+      "type": "boolean",
+      "default": false
+    },
+    "count": {
+      "type": "string",
+      "default": "1"
+    },
+    "total": {
+      "type": "string",
+      "default": "3"
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "Subtitle"
+    },
+    "separator": {
+      "type": "string",
+      "default": "/"
+    },
+    "label": {
+      "type": "string",
+      "default": "label"
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "caption",
+          "bars"
+        ],
+        "styles": {
+          "width": 343,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/sm",
+          "counterAxisSpacing": 6
+        }
+      },
+      "caption": {
+        "parent": "root",
+        "children": [
+          "count",
+          "subtitle"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "count": {
+        "parent": "caption",
+        "children": [
+          "label",
+          "currentbonus",
+          "separator",
+          "total",
+          "total-label"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "BASELINE",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xs",
+          "counterAxisSpacing": 4
+        }
+      },
+      "label": {
+        "parent": "count",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/accent",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-01"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/label"
+          }
+        }
+      },
+      "currentbonus": {
+        "parent": "count",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/accent",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-01"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/count"
+          }
+        }
+      },
+      "separator": {
+        "parent": "count",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/accent",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/separator"
+          }
+        }
+      },
+      "total": {
+        "parent": "bars",
+        "children": [
+          "tip",
+          "bar"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "total-label": {
+        "parent": "count",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/accent",
+          "textStyleId": "body-default-02",
+          "width": 30,
+          "height": 20
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/total-label"
+          },
+          "content": {
+            "$ref": "#/props/-> label"
+          }
+        }
+      },
+      "subtitle": {
+        "parent": "caption",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/subtitle"
+          }
+        }
+      },
+      "bars": {
+        "parent": "root",
+        "children": [
+          "current",
+          "total"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": -1
+        }
+      },
+      "current": {
+        "parent": "bars",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/accent",
+          "width": 114.33,
+          "height": 8
+        }
+      },
+      "tip": {
+        "parent": "total",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "width": 5,
+          "height": 8,
+          "strokeAlign": "OUTSIDE"
+        }
+      },
+      "bar": {
+        "parent": "total",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "height": 8,
+          "layoutSizingHorizontal": "FILL"
+        }
+      }
+    }
+  },
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T09:04:45.136Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "474:6195",
+      "nodeId": "7244:309"
+    }
+  }
+}

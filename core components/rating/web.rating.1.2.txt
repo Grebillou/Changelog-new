@@ -1,0 +1,425 @@
+{
+  "title": "webrating",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "all-icon": {
+      "type": "icon"
+    },
+    "points": {
+      "type": "container"
+    },
+    "empty": {
+      "type": "vector"
+    },
+    "score": {
+      "type": "text"
+    },
+    "reviews": {
+      "type": "text"
+    },
+    "half": {
+      "type": "vector",
+      "detectedIn": "size=md, score=0.5"
+    },
+    "full": {
+      "type": "vector",
+      "detectedIn": "size=md, score=1"
+    }
+  },
+  "props": {
+    "size": {
+      "type": "string",
+      "default": "md",
+      "enum": [
+        "md",
+        "sm",
+        "lg"
+      ]
+    },
+    "score": {
+      "type": "string",
+      "default": "0",
+      "enum": [
+        "0",
+        "0.5",
+        "1",
+        "1.5",
+        "2",
+        "2.5",
+        "3",
+        "3.5",
+        "4",
+        "4.5",
+        "5"
+      ]
+    },
+    "review-count": {
+      "type": "boolean",
+      "default": true
+    },
+    "count": {
+      "type": "string",
+      "default": "(24 reviews)"
+    }
+  },
+  "default": {
+    "name": "size=md, score=0",
+    "elements": {
+      "root": {
+        "children": [
+          "all-icon",
+          "points",
+          "score",
+          "reviews"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xs",
+          "counterAxisSpacing": 4
+        }
+      },
+      "all-icon": {
+        "parent": "root",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/xs",
+          "height": "breakpoints/wel/sem/sizing/icon/xs"
+        }
+      },
+      "points": {
+        "parent": "root",
+        "children": [
+          "empty",
+          "empty",
+          "empty",
+          "empty",
+          "empty"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/3xs"
+        }
+      },
+      "empty": {
+        "parent": "points",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/all-primary",
+          "width": 12,
+          "height": 12
+        }
+      },
+      "score": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-strong-02",
+          "textAlignVertical": "CENTER"
+        }
+      },
+      "reviews": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-02",
+          "textAlignVertical": "CENTER"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/review count"
+          }
+        }
+      },
+      "half": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/all-primary",
+          "width": 12,
+          "height": 12
+        }
+      },
+      "full": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/all-primary",
+          "width": 12,
+          "height": 12
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "size=md, score=0.5",
+      "configuration": {
+        "score": "0.5"
+      },
+      "elements": {
+        "points": {
+          "children": [
+            "half",
+            "empty",
+            "empty",
+            "empty",
+            "empty"
+          ]
+        },
+        "half": {
+          "parent": "points"
+        }
+      }
+    },
+    {
+      "name": "size=md, score=1",
+      "configuration": {
+        "score": "1"
+      },
+      "elements": {
+        "points": {
+          "children": [
+            "full",
+            "empty",
+            "empty",
+            "empty",
+            "empty"
+          ]
+        },
+        "full": {
+          "parent": "points"
+        }
+      }
+    },
+    {
+      "name": "size=md, score=1.5",
+      "configuration": {
+        "score": "1.5"
+      },
+      "elements": {
+        "points": {
+          "children": [
+            "full",
+            "half",
+            "empty",
+            "empty",
+            "empty"
+          ]
+        },
+        "full": {
+          "parent": "points"
+        },
+        "half": {
+          "parent": "points"
+        }
+      }
+    },
+    {
+      "name": "size=md, score=2",
+      "configuration": {
+        "score": "2"
+      },
+      "elements": {
+        "points": {
+          "children": [
+            "full",
+            "full",
+            "empty",
+            "empty",
+            "empty"
+          ]
+        },
+        "full": {
+          "parent": "points"
+        }
+      }
+    },
+    {
+      "name": "size=md, score=2.5",
+      "configuration": {
+        "score": "2.5"
+      },
+      "elements": {
+        "points": {
+          "children": [
+            "full",
+            "full",
+            "half",
+            "empty",
+            "empty"
+          ]
+        },
+        "full": {
+          "parent": "points"
+        },
+        "half": {
+          "parent": "points"
+        }
+      }
+    },
+    {
+      "name": "size=md, score=3",
+      "configuration": {
+        "score": "3"
+      },
+      "elements": {
+        "points": {
+          "children": [
+            "full",
+            "full",
+            "full",
+            "empty",
+            "empty"
+          ]
+        },
+        "full": {
+          "parent": "points"
+        }
+      }
+    },
+    {
+      "name": "size=md, score=3.5",
+      "configuration": {
+        "score": "3.5"
+      },
+      "elements": {
+        "points": {
+          "children": [
+            "full",
+            "full",
+            "full",
+            "half",
+            "empty"
+          ]
+        },
+        "full": {
+          "parent": "points"
+        },
+        "half": {
+          "parent": "points"
+        }
+      }
+    },
+    {
+      "name": "size=md, score=4",
+      "configuration": {
+        "score": "4"
+      },
+      "elements": {
+        "points": {
+          "children": [
+            "full",
+            "full",
+            "full",
+            "full",
+            "empty"
+          ]
+        },
+        "full": {
+          "parent": "points"
+        }
+      }
+    },
+    {
+      "name": "size=md, score=4.5",
+      "configuration": {
+        "score": "4.5"
+      },
+      "elements": {
+        "points": {
+          "children": [
+            "full",
+            "full",
+            "full",
+            "full",
+            "half"
+          ]
+        },
+        "full": {
+          "parent": "points"
+        },
+        "half": {
+          "parent": "points"
+        }
+      }
+    },
+    {
+      "name": "size=md, score=5",
+      "configuration": {
+        "score": "5"
+      },
+      "elements": {
+        "points": {
+          "children": [
+            "full",
+            "full",
+            "full",
+            "full",
+            "full"
+          ]
+        },
+        "full": {
+          "parent": "points"
+        }
+      }
+    },
+    {
+      "name": "size=sm, score=0",
+      "configuration": {
+        "size": "sm"
+      },
+      "elements": {
+        "points": {
+          "styles": {
+            "itemSpacing": 1
+          }
+        },
+        "empty": {
+          "styles": {
+            "width": 10,
+            "height": 10
+          }
+        },
+        "score": {
+          "styles": {
+            "textStyleId": "caption-strong"
+          }
+        },
+        "reviews": {
+          "styles": {
+            "textStyleId": "caption-regular"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=lg, score=0",
+      "configuration": {
+        "size": "lg"
+      },
+      "elements": {
+        "empty": {
+          "styles": {
+            "width": 16,
+            "height": 16
+          }
+        },
+        "score": {
+          "styles": {
+            "textStyleId": "body-strong-01"
+          }
+        },
+        "reviews": {
+          "styles": {
+            "textStyleId": "body-regular-01"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

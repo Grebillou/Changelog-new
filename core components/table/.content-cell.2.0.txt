@@ -1,0 +1,130 @@
+{
+  "title": ".content-cell",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "icon"
+    },
+    "cell-label": {
+      "type": "text"
+    }
+  },
+  "props": {
+    "text": {
+      "type": "string",
+      "default": "Cell label"
+    },
+    "label": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon": {
+      "type": "boolean",
+      "default": true
+    },
+    "content": {
+      "type": "string",
+      "default": "stack",
+      "enum": [
+        "stack",
+        "inline"
+      ]
+    }
+  },
+  "default": {
+    "name": "content=stack",
+    "elements": {
+      "root": {
+        "children": [
+          "icon",
+          "cell-label"
+        ],
+        "styles": {
+          "width": 180,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/md",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/pinchVertical/md"
+        }
+      },
+      "icon": {
+        "parent": "root",
+        "styles": {
+          "width": 24,
+          "height": 24
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon"
+          }
+        }
+      },
+      "cell-label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02",
+          "textAlignHorizontal": "CENTER"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/label"
+          },
+          "content": {
+            "$ref": "#/props/text"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "content=inline",
+      "configuration": {
+        "content": "inline"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "cell-label",
+            "icon"
+          ],
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xs"
+          }
+        },
+        "cell-label": {
+          "styles": {
+            "layoutSizingHorizontal": "HUG",
+            "textAlignHorizontal": "RIGHT"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T09:10:41.480Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "3931:982",
+      "nodeId": "69099:330260"
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "title": ".content-accordion",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "appendix": {
+      "type": "instance",
+      "instanceOf": "content-appendix"
+    },
+    "labels": {
+      "type": "instance",
+      "instanceOf": "content-labels"
+    },
+    "chevron": {
+      "type": "instance",
+      "instanceOf": "chevron-down-24"
+    }
+  },
+  "props": {
+    "appendix": {
+      "type": "boolean",
+      "default": false
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "pressed",
+        "focus",
+        "disabled",
+        "open"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "appendix",
+          "labels",
+          "chevron"
+        ],
+        "styles": {
+          "height": 56,
+          "minWidth": 288,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeWeight": "breakpoints/wel/sem/borderWidth/default",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/md"
+        }
+      },
+      "appendix": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propConfigurations": {
+          "icon": "137719280455",
+          "type": "icon"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/appendix"
+          }
+        }
+      },
+      "labels": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "label-2": "true",
+          "display": "inline"
+        }
+      },
+      "chevron": {
+        "parent": "root",
+        "styles": {
+          "width": 24,
+          "height": 24
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/hover/outline-hi"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=pressed",
+      "configuration": {
+        ":state": "pressed"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/outline-hi"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=focus",
+      "configuration": {
+        ":state": "focus"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/focus",
+            "strokeWeight": "breakpoints/wel/sem/borderWidth/strong"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=disabled",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "opacity": 0.38
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=open",
+      "configuration": {
+        ":state": "open"
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T09:10:47.643Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "3931:982",
+      "nodeId": "141496:663"
+    }
+  }
+}

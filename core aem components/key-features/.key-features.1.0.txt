@@ -1,0 +1,174 @@
+{
+  "title": "key-features",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "key-features": {
+      "type": "container"
+    },
+    "webicon-slot": {
+      "type": "slot"
+    },
+    "content": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "webmedia-free": {
+      "type": "instance",
+      "detectedIn": ":state=hover",
+      "instanceOf": "webmedia-free"
+    }
+  },
+  "props": {
+    "description": {
+      "type": "boolean",
+      "default": true
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "key-features"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface",
+          "width": 288,
+          "height": 288,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeWeight": "borders/wel/sem/borderWidth/default",
+          "paddingLeft": "breakpoints/wel/sem/spacingDynamic/pinchVertical/2xl",
+          "paddingRight": "breakpoints/wel/sem/spacingDynamic/pinchVertical/2xl"
+        }
+      },
+      "key-features": {
+        "parent": "root",
+        "children": [
+          "webicon-slot",
+          "content"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xl"
+        }
+      },
+      "webicon-slot": {
+        "parent": "key-features",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "22771432",
+          "size": "lg",
+          "display": "default",
+          "background": "brand"
+        }
+      },
+      "content": {
+        "parent": "key-features",
+        "children": [
+          "title",
+          "description"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/sm"
+        }
+      },
+      "title": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-03",
+          "textAlignHorizontal": "CENTER"
+        }
+      },
+      "description": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01",
+          "textAlignHorizontal": "CENTER"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/description"
+          }
+        }
+      },
+      "webmedia-free": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/inverse",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "controllers": "false",
+          "overlay": "false",
+          "placeholder": "true",
+          "caption": "false",
+          "type": "image"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webmedia-free"
+          ],
+          "styles": {
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingLeft": 0,
+            "paddingRight": 0
+          }
+        },
+        "webmedia-free": {
+          "parent": "root",
+          "propConfigurations": {
+            "controllers": "false",
+            "overlay": "false",
+            "caption": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

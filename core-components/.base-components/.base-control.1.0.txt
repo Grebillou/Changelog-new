@@ -1,0 +1,102 @@
+{
+  "title": "base-control",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    }
+  },
+  "props": {
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "current",
+        "disabled"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "label"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetSquish/xs-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetSquish/xs-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/xs-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/xs-v"
+        }
+      },
+      "label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-regular-01",
+          "textAlignVertical": "CENTER"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary"
+          }
+        },
+        "label": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-primary"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=current",
+      "configuration": {
+        ":state": "current"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary"
+          }
+        },
+        "label": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-primary"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=disabled",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "opacity": 0.38
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

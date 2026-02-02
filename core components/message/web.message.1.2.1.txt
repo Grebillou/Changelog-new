@@ -1,0 +1,317 @@
+{
+  "title": "webmessage",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "border": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "icon"
+    },
+    "text": {
+      "type": "text"
+    },
+    "close": {
+      "type": "instance",
+      "instanceOf": "close-24"
+    },
+    "loyalty-logo-status": {
+      "type": "instance",
+      "detectedIn": "function=loyalty",
+      "instanceOf": "all-monogram"
+    }
+  },
+  "props": {
+    "closable": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon": {
+      "type": "string",
+      "default": "141183:67380"
+    },
+    "border": {
+      "type": "boolean",
+      "default": false
+    },
+    "text": {
+      "type": "string",
+      "default": "Text message"
+    },
+    "function": {
+      "type": "string",
+      "default": "neutral",
+      "enum": [
+        "neutral",
+        "accent",
+        "default",
+        "success",
+        "warning",
+        "danger",
+        "loyalty"
+      ]
+    }
+  },
+  "default": {
+    "name": "function=neutral",
+    "elements": {
+      "root": {
+        "children": [
+          "border",
+          "icon",
+          "text",
+          "close"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-mid",
+          "cornerRadius": "radius/wel/sem/borderRadius/sm",
+          "width": 320,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v"
+        }
+      },
+      "border": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "cornerRadius": 6,
+          "width": 320,
+          "height": 48,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/outline-hi",
+          "strokeWeight": "borders/wel/sem/borderWidth/default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/border"
+          }
+        }
+      },
+      "icon": {
+        "parent": "root",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon"
+          }
+        }
+      },
+      "text": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01"
+        },
+        "propReferences": {
+          "characters": {
+            "$ref": "#/props/text"
+          }
+        }
+      },
+      "close": {
+        "parent": "root",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/closable"
+          }
+        }
+      },
+      "loyalty-logo-status": {
+        "styles": {
+          "width": 40,
+          "height": 24
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "function=accent",
+      "configuration": {
+        "function": "accent"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent-container-low"
+          }
+        },
+        "border": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/outline-accent"
+          }
+        },
+        "text": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-accent-container"
+          }
+        }
+      }
+    },
+    {
+      "name": "function=default",
+      "configuration": {
+        "function": "default"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary"
+          }
+        },
+        "border": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/on-primary"
+          }
+        },
+        "text": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-primary"
+          }
+        }
+      }
+    },
+    {
+      "name": "function=success",
+      "configuration": {
+        "function": "success"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/success-container-low"
+          }
+        },
+        "border": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/outline-success"
+          }
+        },
+        "icon": {
+          "propReferences": {
+            "mainComponent": null
+          }
+        },
+        "text": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-success-container-low"
+          }
+        }
+      }
+    },
+    {
+      "name": "function=warning",
+      "configuration": {
+        "function": "warning"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/warning-container-low"
+          }
+        },
+        "border": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/outline-warning"
+          }
+        },
+        "icon": {
+          "propReferences": {
+            "mainComponent": null
+          }
+        },
+        "text": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-warning-container"
+          }
+        }
+      }
+    },
+    {
+      "name": "function=danger",
+      "configuration": {
+        "function": "danger"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/danger-container-low"
+          }
+        },
+        "border": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/outline-danger"
+          }
+        },
+        "icon": {
+          "propReferences": {
+            "mainComponent": null
+          }
+        },
+        "text": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-danger-container-low"
+          }
+        }
+      }
+    },
+    {
+      "name": "function=loyalty",
+      "configuration": {
+        "function": "loyalty"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "border",
+            "loyalty-logo-status",
+            "text"
+          ],
+          "styles": {
+            "fills": "colorModes/wel/sem/color/loyalty-container-low",
+            "layoutMode": "VERTICAL",
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/scale/lg",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/scale/lg",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/scale/lg",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/scale/md"
+          }
+        },
+        "border": {
+          "styles": {
+            "height": 84,
+            "strokes": "colorModes/wel/sem/color/outline-loyalty"
+          }
+        },
+        "loyalty-logo-status": {
+          "parent": "root"
+        },
+        "text": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/loyalty"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

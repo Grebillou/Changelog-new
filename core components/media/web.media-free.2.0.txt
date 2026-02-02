@@ -1,0 +1,275 @@
+{
+  "title": "💠 web.media-free",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "caption": {
+      "type": "text"
+    },
+    "text-overlay-default": {
+      "type": "vector"
+    },
+    "text-overlay-accessibility": {
+      "type": "vector"
+    },
+    "text-gradient-overlay-default": {
+      "type": "vector"
+    },
+    "text-gradient-overlay-accessibility": {
+      "type": "vector"
+    },
+    "brands-no-padding": {
+      "type": "instance",
+      "instanceOf": "brands-no-padding"
+    },
+    "overlay": {
+      "type": "instance",
+      "detectedIn": "type=video",
+      "instanceOf": "base-video"
+    },
+    "controllers": {
+      "type": "instance",
+      "detectedIn": "type=video",
+      "instanceOf": "video-controllers-bar"
+    }
+  },
+  "props": {
+    "caption": {
+      "type": "boolean",
+      "default": false
+    },
+    "overlay": {
+      "type": "boolean",
+      "default": false
+    },
+    "controllers": {
+      "type": "boolean",
+      "default": false
+    },
+    "placeholder": {
+      "type": "boolean",
+      "default": true
+    },
+    "gradient-overlay": {
+      "type": "boolean",
+      "default": false
+    },
+    "type": {
+      "type": "string",
+      "default": "image",
+      "enum": [
+        "image",
+        "video"
+      ]
+    }
+  },
+  "default": {
+    "name": "type=image",
+    "elements": {
+      "root": {
+        "children": [
+          "caption",
+          "text-overlay-default",
+          "text-overlay-accessibility",
+          "text-gradient-overlay-default",
+          "text-gradient-overlay-accessibility",
+          "brands-no-padding"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/neutral-container",
+          "width": 343,
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "caption": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "y": 355,
+          "layoutPositioning": "ABSOLUTE",
+          "textStyleId": "caption-default",
+          "width": 343,
+          "height": 16
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/caption"
+          }
+        }
+      },
+      "text-overlay-default": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "locked": true,
+          "fills": "colorModes/wel/sem/color/overlay-low",
+          "width": 343,
+          "height": 343,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/overlay"
+          }
+        }
+      },
+      "text-overlay-accessibility": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "locked": true,
+          "fills": "colorModes/wel/sem/color/overlay-mid",
+          "width": 343,
+          "height": 343,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/overlay+"
+          }
+        }
+      },
+      "text-gradient-overlay-default": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "locked": true,
+          "fills": "colorModes/wel/sem/color/gradient-black-mid",
+          "width": 343,
+          "height": 343,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/gradient-overlay"
+          }
+        }
+      },
+      "text-gradient-overlay-accessibility": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "locked": true,
+          "fills": "colorModes/wel/sem/color/gradient-black-hi",
+          "width": 343,
+          "height": 343,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/gradient-overlay+"
+          }
+        }
+      },
+      "brands-no-padding": {
+        "parent": "root",
+        "styles": {
+          "x": 68,
+          "y": 109,
+          "layoutPositioning": "ABSOLUTE",
+          "width": 208.33,
+          "height": 125
+        },
+        "propConfigurations": {
+          "brand": "all"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/placeholder"
+          }
+        }
+      },
+      "overlay": {
+        "styles": {
+          "locked": true,
+          "fills": "colorModes/wel/sem/color/overlay-mid",
+          "layoutPositioning": "ABSOLUTE",
+          "width": 343,
+          "height": 343
+        },
+        "propConfigurations": {
+          "icon-size": "default"
+        }
+      },
+      "controllers": {
+        "styles": {
+          "visible": false,
+          "fills": "#474544",
+          "y": 303,
+          "layoutPositioning": "ABSOLUTE",
+          "width": 343,
+          "height": 40
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/controllers"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "type=video",
+      "configuration": {
+        "type": "video"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "caption",
+            "overlay",
+            "controllers"
+          ],
+          "styles": {
+            "fills": null
+          }
+        },
+        "caption": {
+          "styles": {
+            "fontSize": 12,
+            "fontFamily": "Roboto",
+            "lineHeight": 16,
+            "letterSpacing": null,
+            "textStyleId": null,
+            "fontWeight": "Regular",
+            "textDecoration": "NONE",
+            "textCase": "ORIGINAL",
+            "paragraphIndent": 0,
+            "paragraphSpacing": 0,
+            "leadingTrim": "NONE",
+            "listSpacing": 0,
+            "hangingPunctuation": false,
+            "hangingList": false
+          }
+        },
+        "overlay": {
+          "parent": "root"
+        },
+        "controllers": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T18:01:08.778Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "151692:111730",
+      "nodeId": "151724:112285"
+    }
+  }
+}

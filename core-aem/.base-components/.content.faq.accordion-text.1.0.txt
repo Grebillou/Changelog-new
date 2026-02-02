@@ -1,0 +1,53 @@
+{
+  "title": ".content/faq/accordion-text",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "content-text-listing": {
+      "type": "text"
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "content-text-listing"
+        ],
+        "styles": {
+          "width": 567,
+          "maxWidth": 591,
+          "layoutMode": "HORIZONTAL"
+        }
+      },
+      "content-text-listing": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-01"
+        }
+      }
+    }
+  },
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T13:36:09.461Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "2160:940",
+      "nodeId": "2160:1387"
+    }
+  }
+}

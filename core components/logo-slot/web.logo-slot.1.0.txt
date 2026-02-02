@@ -1,0 +1,195 @@
+{
+  "title": "weblogo-slot",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "logo": {
+      "type": "instance",
+      "instanceOf": "adagio"
+    },
+    "appendix": {
+      "type": "container"
+    },
+    "appendix-logo": {
+      "type": "instance",
+      "instanceOf": "placeholder"
+    }
+  },
+  "props": {
+    "logo": {
+      "type": "string",
+      "default": "160402:83840"
+    },
+    "appendix": {
+      "type": "string",
+      "default": "137719:280455"
+    },
+    "logo-icon": {
+      "type": "string",
+      "default": "160402:83843"
+    },
+    "display": {
+      "type": "string",
+      "default": "nested",
+      "enum": [
+        "nested",
+        "page"
+      ]
+    },
+    "size": {
+      "type": "string",
+      "default": "sm",
+      "enum": [
+        "sm",
+        "md"
+      ]
+    },
+    "logo-shape": {
+      "type": "string",
+      "default": "rectangle",
+      "enum": [
+        "rectangle",
+        "square"
+      ]
+    }
+  },
+  "default": {
+    "name": "display=nested, logo shape=rectangle, size=sm",
+    "elements": {
+      "root": {
+        "children": [
+          "logo",
+          "appendix"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "cornerRadius": "radius/wel/sem/borderRadius/xs",
+          "height": 40,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL"
+        }
+      },
+      "logo": {
+        "parent": "root",
+        "styles": {
+          "width": 70,
+          "height": 40
+        },
+        "propConfigurations": {
+          "display": "full-color"
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/logo"
+          }
+        }
+      },
+      "appendix": {
+        "parent": "root",
+        "children": [
+          "appendix-logo"
+        ],
+        "styles": {
+          "visible": false,
+          "width": 40,
+          "height": 40,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeLeftWeight": "borders/wel/sem/borderWidth/default",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/min",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/min",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/min",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/min"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/appendix"
+          }
+        }
+      },
+      "appendix-logo": {
+        "parent": "appendix",
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL"
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/-> appendix"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "display=nested, logo shape=rectangle, size=md",
+      "configuration": {
+        "size": "md"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "height": 56,
+            "primaryAxisAlignItems": "CENTER"
+          }
+        },
+        "appendix": {
+          "styles": {
+            "width": 56,
+            "height": 56,
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/2xs"
+          }
+        }
+      }
+    },
+    {
+      "name": "display=nested, logo shape=square, size=sm",
+      "configuration": {
+        "logo shape": "square"
+      },
+      "elements": {
+        "logo": {
+          "parent": "logo",
+          "propConfigurations": {
+            "display": "icon-color"
+          },
+          "propReferences": {
+            "mainComponent": {
+              "$ref": "#/props/logo-icon"
+            }
+          }
+        },
+        "appendix": {
+          "styles": {
+            "strokeAlign": "OUTSIDE"
+          }
+        }
+      }
+    },
+    {
+      "name": "display=page, logo shape=rectangle, size=sm",
+      "configuration": {
+        "display": "page"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "cornerRadius": "radius/wel/sem/borderRadius/sm",
+            "counterAxisAlignItems": "MIN",
+            "strokes": "colorModes/wel/sem/color/outline-low",
+            "strokeWeight": "borders/wel/sem/borderWidth/default"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

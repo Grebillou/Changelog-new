@@ -1,0 +1,105 @@
+{
+  "title": ".card-offer-content",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "here-is-the-place-for-content-paragraphs-and-listings-80-characters-max-per-line-listing-lorem-ipsum-dolor-sit-amet": {
+      "type": "text"
+    },
+    "aemlist-item-v3": {
+      "type": "instance",
+      "detectedIn": "type=list",
+      "instanceOf": "aemlist-item-v3"
+    }
+  },
+  "props": {
+    "type": {
+      "type": "string",
+      "default": "description",
+      "enum": [
+        "description",
+        "list"
+      ]
+    }
+  },
+  "default": {
+    "name": "type=description",
+    "elements": {
+      "root": {
+        "children": [
+          "here-is-the-place-for-content-paragraphs-and-listings-80-characters-max-per-line-listing-lorem-ipsum-dolor-sit-amet"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "here-is-the-place-for-content-paragraphs-and-listings-80-characters-max-per-line-listing-lorem-ipsum-dolor-sit-amet": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-01"
+        }
+      },
+      "aemlist-item-v3": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "description": "true",
+          "subtitle": "true",
+          "icon-top": "true",
+          "link": "true",
+          "icon-left": "true",
+          "alignment": "left",
+          "content": "default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "type=list",
+      "configuration": {
+        "type": "list"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "aemlist-item-v3",
+            "aemlist-item-v3",
+            "aemlist-item-v3"
+          ],
+          "styles": {
+            "cornerRadius": 6,
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg"
+          }
+        },
+        "aemlist-item-v3": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-05T08:07:08.010Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "10418:388",
+      "nodeId": "11411:627"
+    }
+  }
+}

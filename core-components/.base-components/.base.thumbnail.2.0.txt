@@ -1,0 +1,661 @@
+components:
+  basethumbnail:
+    title: .base.thumbnail
+    anatomy:
+      root:
+        type: container
+      webmedia-fixed:
+        type: instance
+        instanceOf: webmedia-fixed
+    props:
+      media:
+        type: string
+        default: image
+        enum:
+          - image
+          - video
+      state:
+        type: string
+        default: default
+        enum:
+          - default
+          - hover
+          - pressed
+          - current
+    default:
+      name: :state=default, media=image
+      elements:
+        root:
+          children:
+            - webmedia-fixed
+          styles:
+            cornerRadius: radius/wel/sem/borderRadius/sm
+            layoutMode: VERTICAL
+        webmedia-fixed:
+          parent: root
+          styles:
+            fills: colorModes/wel/sem/color/neutral-container
+            layoutSizingVertical: HUG
+            width: 78
+          propConfigurations:
+            controllers: "false"
+            placeholder: "false"
+            overlay: "true"
+            gradient-overlay: "false"
+            caption: "false"
+            type: image
+    variants:
+      - name: :state=default, media=video
+        configuration:
+          media: video
+        elements:
+          webmedia-fixed:
+            styles:
+              fills: null
+            propConfigurations:
+              gradient-overlay: "false"
+              placeholder: "true"
+              overlay: "false"
+              controllers: "false"
+              caption: "false"
+              type: video
+      - name: :state=hover, media=image
+        configuration:
+          :state: hover
+        elements:
+          webmedia-fixed:
+            propConfigurations:
+              controllers: "false"
+              placeholder: "true"
+              overlay: "false"
+              gradient-overlay: "false"
+              caption: "false"
+      - name: :state=pressed, media=image
+        configuration:
+          :state: pressed
+        elements:
+          webmedia-fixed:
+            propConfigurations:
+              controllers: "false"
+              placeholder: "true"
+              overlay: "false"
+              gradient-overlay: "false"
+              caption: "false"
+      - name: :state=current, media=image
+        configuration:
+          :state: current
+        elements:
+          webmedia-fixed:
+            propConfigurations:
+              controllers: "false"
+              placeholder: "true"
+              overlay: "false"
+              gradient-overlay: "false"
+              caption: "false"
+    invalidVariantCombinations: []
+    metadata:
+      author: Arthur MATHON
+      lastUpdated: 2025-12-03T15:26:49.765Z
+      generator:
+        url: https://www.figma.com/community/plugin/1549454283615386215/anova
+        version: 4
+        name: Directed Edges Anova Figma Plugin
+      schema:
+        url: https://github.com/DirectedEdges/anova/blob/main/anova.schema.json
+        version: 0.3.0
+      source:
+        pageId: 28623:84955
+        nodeId: 136564:314242
+  webgallerySlideshow:
+    title: 💠 web.gallery-slideshow
+    anatomy:
+      root:
+        type: container
+      nav:
+        type: container
+      back:
+        type: instance
+        instanceOf: webbreadcrumbs
+      webbutton-icon:
+        type: instance
+        instanceOf: webbutton-icon
+      carousel:
+        type: container
+      content:
+        type: container
+      title:
+        type: text
+      webmedia-fixed:
+        type: instance
+        instanceOf: webmedia-fixed
+      pagination:
+        type: container
+      previous:
+        type: instance
+        instanceOf: webbutton-icon
+      webseparator:
+        type: instance
+        instanceOf: webseparator
+      counter:
+        type: text
+      next:
+        type: instance
+        instanceOf: webbutton-icon
+      webbutton:
+        type: instance
+        instanceOf: webbutton
+      image-title:
+        type: container
+        detectedIn: breakpoint=tablet (768-1023)
+      header:
+        type: container
+        detectedIn: breakpoint=tablet (768-1023)
+      navigation:
+        type: container
+        detectedIn: breakpoint=tablet (768-1023)
+      main:
+        type: container
+        detectedIn: breakpoint=tablet (768-1023)
+      label:
+        type: text
+        detectedIn: breakpoint=tablet (768-1023)
+      thumbnail:
+        type: instance
+        detectedIn: breakpoint=tablet (768-1023)
+        instanceOf: basethumbnail
+      section:
+        type: container
+        detectedIn: breakpoint=tablet (768-1023)
+      thumbnails:
+        type: container
+        detectedIn: breakpoint=tablet (768-1023)
+    props:
+      button:
+        type: boolean
+        default: true
+      navigation:
+        type: boolean
+        default: true
+      back:
+        type: boolean
+        default: true
+      header:
+        type: boolean
+        default: true
+      title:
+        type: string
+        default: "Executive room "
+      breakpoint:
+        type: string
+        default: mobile (320-767)
+        enum:
+          - mobile (320-767)
+          - tablet (768-1023)
+          - desktop-sm (1024-1279)
+          - desktop-md (1280-1439)
+    default:
+      name: breakpoint=mobile (320-767)
+      elements:
+        root:
+          children:
+            - nav
+            - carousel
+            - webbutton
+          styles:
+            fills: colorModes/sem/brands/overlay-max
+            width: breakpoints/sem/size/fullWidth
+            height: 812
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            layoutMode: VERTICAL
+            itemSpacing: 16
+            paddingLeft: breakpoints/sem/grid/margins
+            paddingRight: breakpoints/sem/grid/margins
+            paddingTop: breakpoints/wel/sem/spacingDynamic/pinchVertical/xl
+            paddingBottom: breakpoints/wel/sem/spacingDynamic/pinchVertical/xl
+        nav:
+          parent: root
+          children:
+            - back
+            - webbutton-icon
+          styles:
+            height: 44
+            primaryAxisAlignItems: SPACE_BETWEEN
+            counterAxisAlignItems: CENTER
+            layoutSizingHorizontal: FILL
+        back:
+          parent: nav
+          propConfigurations:
+            variant: back
+            state: default
+          propReferences:
+            visible:
+              $ref: "#/props/back"
+        webbutton-icon:
+          parent: nav
+          styles:
+            x: 303
+            y: 2
+          propConfigurations:
+            icon: "16377438576"
+            size: sm
+            function: tertiary
+            state: default
+        carousel:
+          parent: root
+          children:
+            - content
+            - pagination
+          styles:
+            width: 344
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            layoutMode: VERTICAL
+            layoutSizingVertical: FILL
+            itemSpacing: breakpoints/wel/sem/spacingStatic/stack/lg
+        content:
+          parent: carousel
+          children:
+            - title
+            - webmedia-fixed
+          styles:
+            layoutMode: VERTICAL
+            layoutSizingHorizontal: FILL
+            layoutSizingVertical: HUG
+            itemSpacing: breakpoints/wel/sem/spacingStatic/stack/lg
+        title:
+          parent: content
+          styles:
+            fills: colorModes/sem/brands/on-surface-hi
+            layoutSizingHorizontal: FILL
+            layoutSizingVertical: HUG
+            textStyleId: title-01
+          propReferences:
+            visible:
+              $ref: "#/props/title"
+            content:
+              $ref: "#/props/-> title"
+        webmedia-fixed:
+          parent: content
+          styles:
+            layoutSizingHorizontal: FILL
+            layoutSizingVertical: HUG
+          propConfigurations:
+            controllers: "false"
+            placeholder: "false"
+            overlay: "false"
+            gradient-overlay: "false"
+            caption: "false"
+            type: image
+        pagination:
+          parent: carousel
+          children:
+            - previous
+            - webseparator
+            - counter
+            - webseparator
+            - next
+          styles:
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            layoutMode: HORIZONTAL
+            layoutSizingHorizontal: FILL
+            layoutSizingVertical: HUG
+            itemSpacing: 16
+        previous:
+          parent: pagination
+          styles:
+            opacity: 0.38
+            fills: colorModes/wel/sem/color/primary
+            effectStyleId: strong-bottom
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          propConfigurations:
+            icon: "16373116557"
+            size: xs
+            function: secondary
+            state: disabled
+        webseparator:
+          parent: pagination
+          styles:
+            fills: colorModes/wel/sem/color/outline-low
+            layoutSizingHorizontal: FILL
+            height: 1
+        counter:
+          parent: pagination
+          styles:
+            fills: colorModes/sem/brands/on-surface-mid
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            textStyleId: body-default-02
+            textAlignHorizontal: CENTER
+        next:
+          parent: pagination
+          styles:
+            fills: colorModes/wel/sem/color/primary
+            effectStyleId: strong-bottom
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          propConfigurations:
+            icon: "16373116536"
+            size: xs
+            function: secondary
+            state: default
+        webbutton:
+          parent: root
+          styles:
+            layoutSizingVertical: HUG
+            width: 343
+          propConfigurations:
+            right-icon: "false"
+            left-icon: "false"
+            label: book-a-room
+            size: md
+            function: tertiary
+            state: default
+          propReferences:
+            visible:
+              $ref: "#/props/button"
+        image-title:
+          children:
+            - header
+            - webmedia-fixed
+            - navigation
+          styles:
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            layoutMode: VERTICAL
+            layoutSizingHorizontal: FILL
+            layoutSizingVertical: FILL
+            itemSpacing: breakpoints/wel/sem/spacingStatic/stack/lg
+        header:
+          styles:
+            layoutMode: HORIZONTAL
+            layoutSizingHorizontal: FILL
+            layoutSizingVertical: HUG
+            itemSpacing: breakpoints/wel/sem/spacingStatic/inline/md
+          propReferences:
+            visible:
+              $ref: "#/props/header"
+        navigation:
+          styles:
+            layoutMode: HORIZONTAL
+            layoutSizingHorizontal: FILL
+            layoutSizingVertical: HUG
+            itemSpacing: breakpoints/wel/sem/spacingStatic/inline/lg
+          propReferences:
+            visible:
+              $ref: "#/props/navigation"
+        main:
+          styles:
+            width: 78
+            layoutMode: VERTICAL
+            layoutSizingVertical: HUG
+            itemSpacing: breakpoints/wel/sem/spacingStatic/stack/md
+        label:
+          styles:
+            fills: colorModes/sem/brands/on-surface-mid
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            textStyleId: detail
+        thumbnail:
+          styles:
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          propConfigurations:
+            state: default
+            media: image
+        section:
+          styles:
+            layoutMode: VERTICAL
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            itemSpacing: breakpoints/wel/sem/spacingStatic/stack/md
+        thumbnails:
+          styles:
+            layoutMode: HORIZONTAL
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            itemSpacing: breakpoints/wel/sem/spacingStatic/inline/xs
+    variants:
+      - name: breakpoint=tablet (768-1023)
+        configuration:
+          breakpoint: tablet (768-1023)
+        elements:
+          root:
+            children:
+              - nav
+              - content
+            styles:
+              height: 1024
+              primaryAxisAlignItems: MIN
+              itemSpacing: breakpoints/wel/sem/spacingStatic/stack/md
+          webbutton-icon:
+            styles:
+              x: 664
+          content:
+            parent: root
+            children:
+              - previous
+              - image-title
+              - next
+            styles:
+              width: 705
+              primaryAxisAlignItems: CENTER
+              counterAxisAlignItems: CENTER
+              layoutMode: HORIZONTAL
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FILL
+              itemSpacing: breakpoints/wel/sem/spacingDynamic/inline/3xl
+              paddingBottom: breakpoints/wel/sem/spacingDynamic/stack/2xl
+          previous:
+            parent: content
+            styles:
+              effectStyleId: ""
+            propConfigurations:
+              size: sm
+          image-title:
+            parent: content
+          header:
+            parent: image-title
+          title:
+            parent: header
+          webbutton:
+            parent: header
+            styles:
+              layoutSizingHorizontal: HUG
+            propConfigurations:
+              right-icon: "false"
+              left-icon: "false"
+          webmedia-fixed:
+            parent: image-title
+            propConfigurations:
+              controllers: "false"
+              placeholder: "true"
+              overlay: "false"
+              gradient-overlay: "false"
+              caption: "false"
+          navigation:
+            parent: image-title
+          main:
+            parent: navigation
+          label:
+            parent: section
+          thumbnail:
+            parent: thumbnails
+          section:
+            parent: navigation
+          thumbnails:
+            parent: section
+          next:
+            parent: content
+            styles:
+              effectStyleId: ""
+            propConfigurations:
+              size: sm
+      - name: breakpoint=desktop-sm (1024-1279)
+        configuration:
+          breakpoint: desktop-sm (1024-1279)
+        elements:
+          root:
+            children:
+              - nav
+              - content
+            styles:
+              height: 768
+              primaryAxisAlignItems: MIN
+              itemSpacing: breakpoints/wel/sem/spacingStatic/stack/md
+          webbutton-icon:
+            styles:
+              x: 920
+          content:
+            parent: root
+            children:
+              - previous
+              - image-title
+              - next
+            styles:
+              height: 543
+              primaryAxisAlignItems: CENTER
+              counterAxisAlignItems: CENTER
+              layoutMode: HORIZONTAL
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: FIXED
+              itemSpacing: breakpoints/wel/sem/spacingDynamic/inline/3xl
+          previous:
+            parent: content
+            styles:
+              effectStyleId: ""
+            propConfigurations:
+              size: sm
+          image-title:
+            parent: content
+            styles:
+              width: 632
+              layoutSizingHorizontal: FIXED
+          header:
+            parent: image-title
+          title:
+            parent: header
+          webbutton:
+            parent: header
+            styles:
+              layoutSizingHorizontal: HUG
+            propConfigurations:
+              right-icon: "false"
+              left-icon: "false"
+          webmedia-fixed:
+            parent: image-title
+            propConfigurations:
+              controllers: "false"
+              placeholder: "true"
+              overlay: "false"
+              gradient-overlay: "false"
+              caption: "false"
+          navigation:
+            parent: image-title
+          main:
+            parent: navigation
+          label:
+            parent: section
+          thumbnail:
+            parent: thumbnails
+          section:
+            parent: navigation
+          thumbnails:
+            parent: section
+          next:
+            parent: content
+            styles:
+              effectStyleId: ""
+            propConfigurations:
+              size: sm
+      - name: breakpoint=desktop-md (1280-1439)
+        configuration:
+          breakpoint: desktop-md (1280-1439)
+        elements:
+          root:
+            children:
+              - nav
+              - content
+            styles:
+              height: 800
+              primaryAxisAlignItems: MIN
+              itemSpacing: breakpoints/wel/sem/spacingStatic/stack/md
+          webbutton-icon:
+            styles:
+              x: 1172
+          content:
+            parent: root
+            children:
+              - previous
+              - image-title
+              - next
+            styles:
+              width: 1008
+              height: 637
+              primaryAxisAlignItems: CENTER
+              counterAxisAlignItems: CENTER
+              layoutMode: HORIZONTAL
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              itemSpacing: breakpoints/wel/sem/spacingDynamic/inline/3xl
+          previous:
+            parent: content
+            styles:
+              effectStyleId: ""
+            propConfigurations:
+              size: sm
+          image-title:
+            parent: content
+          header:
+            parent: image-title
+          title:
+            parent: header
+          webbutton:
+            parent: header
+            styles:
+              layoutSizingHorizontal: HUG
+            propConfigurations:
+              right-icon: "false"
+              left-icon: "false"
+          webmedia-fixed:
+            parent: image-title
+            propConfigurations:
+              controllers: "false"
+              placeholder: "true"
+              overlay: "false"
+              gradient-overlay: "false"
+              caption: "false"
+          navigation:
+            parent: image-title
+          main:
+            parent: navigation
+          label:
+            parent: section
+          thumbnail:
+            parent: thumbnails
+          section:
+            parent: navigation
+          thumbnails:
+            parent: section
+          next:
+            parent: content
+            styles:
+              effectStyleId: ""
+            propConfigurations:
+              size: sm
+    invalidVariantCombinations: []
+    metadata:
+      author: Arthur MATHON
+      lastUpdated: 2025-12-03T15:26:57.245Z
+      generator:
+        url: https://www.figma.com/community/plugin/1549454283615386215/anova
+        version: 4
+        name: Directed Edges Anova Figma Plugin
+      schema:
+        url: https://github.com/DirectedEdges/anova/blob/main/anova.schema.json
+        version: 0.3.0
+      source:
+        pageId: 28623:84955
+        nodeId: 112834:38223

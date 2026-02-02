@@ -1,0 +1,352 @@
+{
+  "title": "webdropdown",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "labelassistive": {
+      "type": "container"
+    },
+    "labeloption": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    },
+    "optional": {
+      "type": "text"
+    },
+    "assistive-text": {
+      "type": "text"
+    },
+    "baseinput": {
+      "type": "instance",
+      "instanceOf": "baseinput"
+    },
+    "input": {
+      "type": "container",
+      "detectedIn": "trigger=input, :state=open-bottom"
+    },
+    "webpopover": {
+      "type": "instance",
+      "detectedIn": "trigger=input, :state=open-bottom",
+      "instanceOf": "webpopover"
+    },
+    "weblink": {
+      "type": "instance",
+      "detectedIn": "trigger=link, :state=default",
+      "instanceOf": "weblink"
+    }
+  },
+  "props": {
+    "optional": {
+      "type": "boolean",
+      "default": true
+    },
+    "assistive-txt": {
+      "type": "boolean",
+      "default": false
+    },
+    "label": {
+      "type": "string",
+      "default": "Label"
+    },
+    "trigger": {
+      "type": "string",
+      "default": "input",
+      "enum": [
+        "input",
+        "link"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "default": "Assistive text."
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "filled",
+        "open-bottom",
+        "open-top",
+        "disabled"
+      ]
+    }
+  },
+  "default": {
+    "name": "trigger=input, :state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "labelassistive",
+          "baseinput"
+        ],
+        "styles": {
+          "width": 360,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs"
+        }
+      },
+      "labelassistive": {
+        "parent": "root",
+        "children": [
+          "labeloption",
+          "assistive-text"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "labeloption": {
+        "parent": "labelassistive",
+        "children": [
+          "label",
+          "optional"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xs"
+        }
+      },
+      "label": {
+        "parent": "labeloption",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01"
+        },
+        "propReferences": {
+          "characters": {
+            "$ref": "#/props/label"
+          }
+        }
+      },
+      "optional": {
+        "parent": "labeloption",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/optional"
+          }
+        }
+      },
+      "assistive-text": {
+        "parent": "labelassistive",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "textStyleId": "body-regular-02",
+          "width": 360,
+          "height": 20
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/assistive-txt"
+          }
+        }
+      },
+      "baseinput": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "false",
+          "value": "placeholder-text",
+          "icon-action": "true",
+          "size": "md"
+        }
+      },
+      "input": {
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs"
+        }
+      },
+      "webpopover": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "y": 84,
+          "layoutPositioning": "ABSOLUTE",
+          "width": 360
+        },
+        "propConfigurations": {
+          "custom-content": "15458567973",
+          "focus": "true",
+          "content": "list-option"
+        }
+      },
+      "weblink": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "false",
+          "label": "dropdown-label-selected-option",
+          "right-icon": "true",
+          "variant": "icon",
+          "state": "default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "trigger=input, :state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+          }
+        },
+        "baseinput": {
+          "propConfigurations": {
+            "left-icon": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": "trigger=input, :state=filled",
+      "configuration": {
+        ":state": "filled"
+      },
+      "elements": {
+        "baseinput": {
+          "propConfigurations": {
+            "value": "option-item",
+            "left-icon": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": "trigger=input, :state=open-bottom",
+      "configuration": {
+        ":state": "open-bottom"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "input",
+            "webpopover"
+          ],
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/2xs"
+          }
+        },
+        "input": {
+          "parent": "root"
+        },
+        "labelassistive": {
+          "parent": "input"
+        },
+        "baseinput": {
+          "parent": "input",
+          "propConfigurations": {
+            "icon-action": "16312728869",
+            "left-icon": "true"
+          }
+        },
+        "webpopover": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": "trigger=input, :state=open-top",
+      "configuration": {
+        ":state": "open-top"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "labelassistive",
+            "baseinput",
+            "webpopover"
+          ]
+        },
+        "baseinput": {
+          "propConfigurations": {
+            "icon-action": "16312728869",
+            "left-icon": "true"
+          }
+        },
+        "webpopover": {
+          "parent": "root",
+          "styles": {
+            "y": -194
+          }
+        }
+      }
+    },
+    {
+      "name": "trigger=input, :state=disabled",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "opacity": 0.38
+          }
+        },
+        "baseinput": {
+          "propConfigurations": {
+            "left-icon": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": "trigger=link, :state=default",
+      "configuration": {
+        "trigger": "link"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "weblink"
+          ],
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": 0
+          }
+        },
+        "weblink": {
+          "parent": "root",
+          "propConfigurations": {
+            "left-icon": "false"
+          }
+        },
+        "baseinput": {
+          "propConfigurations": {
+            "left-icon": "true"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

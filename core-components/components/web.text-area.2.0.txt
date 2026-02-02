@@ -1,0 +1,384 @@
+{
+  "title": "💠 web.text-area",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "labelassistive": {
+      "type": "container"
+    },
+    "labeloption": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    },
+    "optional": {
+      "type": "text"
+    },
+    "assistive-text": {
+      "type": "text"
+    },
+    "baseinput": {
+      "type": "instance",
+      "instanceOf": "baseinput"
+    },
+    "character-limit": {
+      "type": "text"
+    },
+    "caption": {
+      "type": "container",
+      "detectedIn": ":state=error"
+    },
+    "message": {
+      "type": "text",
+      "detectedIn": ":state=error"
+    }
+  },
+  "props": {
+    "label": {
+      "type": "string",
+      "default": "Label"
+    },
+    "optional": {
+      "type": "boolean",
+      "default": false
+    },
+    "character-limit": {
+      "type": "boolean",
+      "default": true
+    },
+    "assistive-text": {
+      "type": "boolean",
+      "default": false
+    },
+    "assist-txt": {
+      "type": "string",
+      "default": "Assistive text"
+    },
+    "error-message": {
+      "type": "string",
+      "default": "Message"
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "disabled",
+        "default",
+        "typing",
+        "filled",
+        "error",
+        "success"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "labelassistive",
+          "baseinput",
+          "character-limit"
+        ],
+        "styles": {
+          "height": 232,
+          "counterAxisAlignItems": "MAX",
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs"
+        }
+      },
+      "labelassistive": {
+        "parent": "root",
+        "children": [
+          "labeloption",
+          "assistive-text"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "labeloption": {
+        "parent": "labelassistive",
+        "children": [
+          "label",
+          "optional"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 4
+        }
+      },
+      "label": {
+        "parent": "labeloption",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-default-01"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/label"
+          }
+        }
+      },
+      "optional": {
+        "parent": "labeloption",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "textStyleId": "body-default-01",
+          "width": 300,
+          "height": 24
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/optional"
+          }
+        }
+      },
+      "assistive-text": {
+        "parent": "labelassistive",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "textStyleId": "body-default-02",
+          "width": 343,
+          "height": 20
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/assistive-text"
+          },
+          "content": {
+            "$ref": "#/props/-> assist-txt"
+          }
+        }
+      },
+      "baseinput": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "icon-action": "false",
+          "left-icon": "false",
+          "value": "placeholder-text",
+          "size": "md"
+        }
+      },
+      "character-limit": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02",
+          "textAlignHorizontal": "RIGHT",
+          "width": 162
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/character-limit"
+          }
+        }
+      },
+      "caption": {
+        "styles": {
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "BASELINE",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/sm"
+        }
+      },
+      "message": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/danger",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "caption-default"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/error message"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=disabled",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "label": {
+          "propReferences": {
+            "content": null
+          }
+        },
+        "assistive-text": {
+          "propReferences": {
+            "content": null
+          }
+        },
+        "baseinput": {
+          "styles": {
+            "opacity": 0.38
+          },
+          "propConfigurations": {
+            "icon-action": "false",
+            "left-icon": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=typing",
+      "configuration": {
+        ":state": "typing"
+      },
+      "elements": {
+        "label": {
+          "propReferences": {
+            "content": null
+          }
+        },
+        "assistive-text": {
+          "propReferences": {
+            "content": null
+          }
+        },
+        "baseinput": {
+          "propConfigurations": {
+            "value": "the-us",
+            "icon-action": "false",
+            "left-icon": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=filled",
+      "configuration": {
+        ":state": "filled"
+      },
+      "elements": {
+        "label": {
+          "propReferences": {
+            "content": null
+          }
+        },
+        "assistive-text": {
+          "propReferences": {
+            "content": null
+          }
+        },
+        "baseinput": {
+          "propConfigurations": {
+            "value": "the-user-has-typed-content-on-several-lines-that-triggers-an-error-an-error-icon-shows-middle-aligned-as-well-as-an-error-message-to-give-more-context-as-to-what-has-caused-the-error-the-size-of-the-container-doesnt-change",
+            "icon-action": "false",
+            "left-icon": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=error",
+      "configuration": {
+        ":state": "error"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "labelassistive",
+            "baseinput",
+            "caption"
+          ]
+        },
+        "label": {
+          "propReferences": {
+            "content": null
+          }
+        },
+        "assistive-text": {
+          "propReferences": {
+            "content": null
+          }
+        },
+        "baseinput": {
+          "propConfigurations": {
+            "value": "the-user-has-typed-content-on-several-lines-that-triggers-an-error-an-error-icon-shows-middle-aligned-as-well-as-an-error-message-to-give-more-context-as-to-what-has-caused-the-error-the-size-of-the-container-doesnt-change",
+            "icon-action": "false",
+            "left-icon": "true"
+          }
+        },
+        "caption": {
+          "parent": "root"
+        },
+        "message": {
+          "parent": "caption"
+        },
+        "character-limit": {
+          "parent": "caption",
+          "propReferences": {
+            "visible": null
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=success",
+      "configuration": {
+        ":state": "success"
+      },
+      "elements": {
+        "label": {
+          "propReferences": {
+            "content": null
+          }
+        },
+        "assistive-text": {
+          "propReferences": {
+            "content": null
+          }
+        },
+        "baseinput": {
+          "propConfigurations": {
+            "value": "the-user-has-typed-content-on-several-lines-that-triggers-an-error-an-error-icon-shows-middle-aligned-as-well-as-an-error-message-to-give-more-context-as-to-what-has-caused-the-error-the-size-of-the-container-doesnt-change",
+            "icon-action": "false",
+            "left-icon": "true"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T09:53:23.118Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "51626:119460",
+      "nodeId": "139623:90749"
+    }
+  }
+}

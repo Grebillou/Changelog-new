@@ -1,0 +1,514 @@
+{
+  "title": "💠 web.input-phone-number",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "webselect": {
+      "type": "instance",
+      "instanceOf": "webselect"
+    },
+    "phone": {
+      "type": "instance",
+      "instanceOf": "baseinput"
+    },
+    "labelassistive": {
+      "type": "container",
+      "detectedIn": ":state=default, country code open=false, display=inline"
+    },
+    "labeloption": {
+      "type": "container",
+      "detectedIn": ":state=default, country code open=false, display=inline"
+    },
+    "label": {
+      "type": "text",
+      "detectedIn": ":state=default, country code open=false, display=inline"
+    },
+    "optional": {
+      "type": "text",
+      "detectedIn": ":state=default, country code open=false, display=inline"
+    },
+    "assistive-text": {
+      "type": "text",
+      "detectedIn": ":state=default, country code open=false, display=inline"
+    },
+    "input-section": {
+      "type": "container",
+      "detectedIn": ":state=default, country code open=false, display=inline"
+    },
+    "phone-country": {
+      "type": "instance",
+      "detectedIn": ":state=default, country code open=false, display=inline",
+      "instanceOf": "phone-country"
+    },
+    "phone-field": {
+      "type": "instance",
+      "detectedIn": ":state=default, country code open=false, display=inline",
+      "instanceOf": "phone-field"
+    },
+    "message": {
+      "type": "text",
+      "detectedIn": ":state=default, country code open=false, display=inline"
+    },
+    "wrapper": {
+      "type": "container",
+      "detectedIn": ":state=error, country code open=false, display=stack"
+    }
+  },
+  "props": {
+    "message": {
+      "type": "boolean",
+      "default": true
+    },
+    "display": {
+      "type": "string",
+      "default": "stack",
+      "enum": [
+        "stack",
+        "inline"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "error",
+        "success",
+        "disabled",
+        "filled",
+        "typing"
+      ]
+    },
+    "country-code-open": {
+      "type": "boolean",
+      "default": false,
+      "x-platform": {
+        "FIGMA": {
+          "type": "VARIANT"
+        }
+      }
+    }
+  },
+  "default": {
+    "name": ":state=default, country code open=false, display=stack",
+    "elements": {
+      "root": {
+        "children": [
+          "webselect",
+          "phone"
+        ],
+        "styles": {
+          "width": 343,
+          "layoutMode": "VERTICAL",
+          "itemReverseZIndex": true
+        }
+      },
+      "webselect": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "message": "message",
+          "assist-txt": "select-your-country-and-enter-your-phone-number",
+          "optional": "false",
+          "assistive-text": "true",
+          "label": "phone-number",
+          "state": "filled"
+        }
+      },
+      "phone": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon-action": "false",
+          "value": "placeholder-text",
+          "left-icon": "true",
+          "size": "md"
+        }
+      },
+      "labelassistive": {
+        "children": [
+          "labeloption",
+          "assistive-text"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "labeloption": {
+        "children": [
+          "label",
+          "optional"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xs"
+        }
+      },
+      "label": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-01"
+        }
+      },
+      "optional": {
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "textStyleId": "body-default-01",
+          "width": 300,
+          "height": 24
+        }
+      },
+      "assistive-text": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02"
+        }
+      },
+      "input-section": {
+        "children": [
+          "phone-country",
+          "phone-field"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "phone-country": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "HUG",
+          "height": 48
+        },
+        "propConfigurations": {
+          "country-code": "fr",
+          "state": "default",
+          "open": "false"
+        }
+      },
+      "phone-field": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "value": "0-00-00-00-00",
+          "success": "false",
+          "error": "false",
+          "state": "default",
+          "open": "false"
+        }
+      },
+      "message": {
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/success",
+          "textStyleId": "caption-default",
+          "width": 343,
+          "height": 16
+        }
+      },
+      "wrapper": {
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/stack/xs"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/Message"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=default, country code open=false, display=inline",
+      "configuration": {
+        "display": "inline"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "labelassistive",
+            "input-section",
+            "message"
+          ],
+          "styles": {
+            "itemReverseZIndex": false,
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs"
+          }
+        },
+        "labelassistive": {
+          "parent": "root"
+        },
+        "labeloption": {
+          "parent": "labelassistive"
+        },
+        "label": {
+          "parent": "labeloption"
+        },
+        "optional": {
+          "parent": "labeloption"
+        },
+        "assistive-text": {
+          "parent": "labelassistive"
+        },
+        "input-section": {
+          "parent": "root"
+        },
+        "phone-country": {
+          "parent": "input-section"
+        },
+        "phone-field": {
+          "parent": "input-section",
+          "propConfigurations": {
+            "success": "false",
+            "error": "false"
+          }
+        },
+        "message": {
+          "parent": "root"
+        },
+        "webselect": {
+          "propConfigurations": {
+            "optional": "false"
+          }
+        },
+        "phone": {
+          "propConfigurations": {
+            "icon-action": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=default, country code open=true, display=stack",
+      "configuration": {
+        "country code open": true
+      },
+      "invalid": true
+    },
+    {
+      "name": ":state=error, country code open=false, display=stack",
+      "configuration": {
+        ":state": "error"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webselect",
+            "phone",
+            "wrapper"
+          ]
+        },
+        "webselect": {
+          "propConfigurations": {
+            "optional": "false"
+          }
+        },
+        "phone": {
+          "propConfigurations": {
+            "icon-action": "false",
+            "value": "3211"
+          }
+        },
+        "wrapper": {
+          "parent": "root"
+        },
+        "message": {
+          "parent": "wrapper",
+          "styles": {
+            "visible": true,
+            "fills": "colorModes/wel/sem/color/danger",
+            "layoutSizingHorizontal": "FILL",
+            "textStyleId": "Remote, read only style"
+          },
+          "propReferences": {
+            "content": {
+              "$ref": "#/props/message"
+            }
+          }
+        },
+        "phone-field": {
+          "propConfigurations": {
+            "success": "false",
+            "error": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=success, country code open=false, display=stack",
+      "configuration": {
+        ":state": "success"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webselect",
+            "phone",
+            "wrapper"
+          ]
+        },
+        "webselect": {
+          "propConfigurations": {
+            "optional": "false"
+          }
+        },
+        "phone": {
+          "propConfigurations": {
+            "icon-action": "false",
+            "value": "06-12-12-24-24"
+          }
+        },
+        "wrapper": {
+          "parent": "root"
+        },
+        "message": {
+          "parent": "wrapper",
+          "styles": {
+            "visible": true,
+            "layoutSizingHorizontal": "FILL",
+            "textStyleId": "Remote, read only style"
+          },
+          "propReferences": {
+            "content": {
+              "$ref": "#/props/message"
+            }
+          }
+        },
+        "phone-field": {
+          "propConfigurations": {
+            "success": "false",
+            "error": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=disabled, country code open=false, display=stack",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "webselect": {
+          "propConfigurations": {
+            "optional": "false"
+          }
+        },
+        "phone": {
+          "styles": {
+            "opacity": 0.38
+          },
+          "propConfigurations": {
+            "icon-action": "false"
+          }
+        },
+        "phone-field": {
+          "propConfigurations": {
+            "success": "false",
+            "error": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=filled, country code open=false, display=stack",
+      "configuration": {
+        ":state": "filled"
+      },
+      "elements": {
+        "webselect": {
+          "propConfigurations": {
+            "optional": "false"
+          }
+        },
+        "phone": {
+          "propConfigurations": {
+            "icon-action": "false",
+            "value": "06-12-12-24-24"
+          }
+        },
+        "phone-field": {
+          "propConfigurations": {
+            "success": "false",
+            "error": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=typing, country code open=false, display=stack",
+      "configuration": {
+        ":state": "typing"
+      },
+      "elements": {
+        "webselect": {
+          "propConfigurations": {
+            "optional": "false"
+          }
+        },
+        "phone": {
+          "propConfigurations": {
+            "icon-action": "false",
+            "value": "06-1"
+          }
+        },
+        "phone-field": {
+          "propConfigurations": {
+            "success": "false",
+            "error": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [
+    {
+      "country code open": true
+    }
+  ],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T16:02:27.550Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "67054:350412",
+      "nodeId": "138891:76959"
+    }
+  }
+}

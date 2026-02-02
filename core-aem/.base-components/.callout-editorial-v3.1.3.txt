@@ -1,0 +1,383 @@
+{
+  "title": "callout-editorial-v3",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "top": {
+      "type": "container"
+    },
+    "image": {
+      "type": "instance",
+      "instanceOf": "webmedia-fixed"
+    },
+    "logo": {
+      "type": "instance",
+      "instanceOf": "weblogo-slot"
+    },
+    "bottom": {
+      "type": "container"
+    },
+    "kicker": {
+      "type": "text"
+    },
+    "title": {
+      "type": "text"
+    },
+    "badges": {
+      "type": "container"
+    },
+    "webbadge": {
+      "type": "instance",
+      "instanceOf": "webbadge"
+    },
+    "usp": {
+      "type": "container"
+    },
+    "listing-24": {
+      "type": "instance",
+      "instanceOf": "listing-24"
+    },
+    "label-usp": {
+      "type": "text"
+    },
+    "key-information": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "callout-editorial-action": {
+      "type": "instance",
+      "instanceOf": "callout-editorial-action"
+    }
+  },
+  "props": {
+    "key-information": {
+      "type": "boolean",
+      "default": true
+    },
+    "cta": {
+      "type": "boolean",
+      "default": true
+    },
+    "description": {
+      "type": "boolean",
+      "default": true
+    },
+    "kicker": {
+      "type": "string",
+      "default": "Kicker"
+    },
+    "badges": {
+      "type": "boolean",
+      "default": true
+    },
+    "usp": {
+      "type": "boolean",
+      "default": true
+    },
+    "logo": {
+      "type": "boolean",
+      "default": false
+    },
+    "background": {
+      "type": "string",
+      "default": "no",
+      "enum": [
+        "no",
+        "yes"
+      ]
+    },
+    "badge-3": {
+      "type": "boolean",
+      "default": true
+    },
+    "badge-2": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "background=no",
+    "elements": {
+      "root": {
+        "children": [
+          "top",
+          "bottom"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "top": {
+        "parent": "root",
+        "children": [
+          "image",
+          "logo"
+        ],
+        "styles": {
+          "cornerRadius": "radius/wel/sem/borderRadius/sm",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "image": {
+        "parent": "top",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/inverse",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "controllers": "false",
+          "placeholder": "false",
+          "overlay": "false",
+          "gradient-overlay": "false",
+          "caption": "false",
+          "type": "image"
+        }
+      },
+      "logo": {
+        "parent": "top",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "x": 16,
+          "y": 16,
+          "layoutPositioning": "ABSOLUTE",
+          "height": 40
+        },
+        "propConfigurations": {
+          "appendix": "false",
+          "logo-icon": "2005270872",
+          "logo": "2005270869",
+          "display": "nested",
+          "logo-shape": "rectangle",
+          "size": "sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/logo"
+          }
+        }
+      },
+      "bottom": {
+        "parent": "root",
+        "children": [
+          "kicker",
+          "title",
+          "badges",
+          "usp",
+          "key-information",
+          "description",
+          "callout-editorial-action"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "MAX",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/md"
+        }
+      },
+      "kicker": {
+        "parent": "bottom",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "details"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/kicker"
+          }
+        }
+      },
+      "title": {
+        "parent": "bottom",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-03"
+        }
+      },
+      "badges": {
+        "parent": "bottom",
+        "children": [
+          "webbadge",
+          "webbadge",
+          "webbadge"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "MAX",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/badges"
+          }
+        }
+      },
+      "webbadge": {
+        "parent": "badges",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary-container-low",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "true",
+          "right-icon": "false",
+          "label": "label",
+          "size": "sm",
+          "function": "default",
+          "emphasis": "low",
+          "style": "filled"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/-> badge 3"
+          }
+        }
+      },
+      "usp": {
+        "parent": "bottom",
+        "children": [
+          "listing-24",
+          "label-usp"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/usp"
+          }
+        }
+      },
+      "listing-24": {
+        "parent": "usp",
+        "styles": {
+          "width": 24,
+          "height": 24
+        }
+      },
+      "label-usp": {
+        "parent": "usp",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL",
+          "textStyleId": "body-regular-01"
+        }
+      },
+      "key-information": {
+        "parent": "bottom",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/key-information"
+          }
+        }
+      },
+      "description": {
+        "parent": "bottom",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/description"
+          }
+        }
+      },
+      "callout-editorial-action": {
+        "parent": "bottom",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "type": "button"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/cta"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "background=yes",
+      "configuration": {
+        "background": "yes"
+      },
+      "elements": {
+        "top": {
+          "styles": {
+            "topLeftRadius": "radius/wel/sem/borderRadius/sm",
+            "topRightRadius": "radius/wel/sem/borderRadius/sm",
+            "bottomLeftRadius": 0,
+            "bottomRightRadius": 0
+          }
+        },
+        "image": {
+          "propConfigurations": {
+            "controllers": "false",
+            "placeholder": "true",
+            "overlay": "false",
+            "gradient-overlay": "false",
+            "caption": "false"
+          }
+        },
+        "logo": {
+          "propConfigurations": {
+            "appendix": "false"
+          }
+        },
+        "bottom": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/surface-container-low",
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-h",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-h",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-v",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-v",
+            "topLeftRadius": 0,
+            "topRightRadius": 0,
+            "bottomLeftRadius": "radius/wel/sem/borderRadius/sm",
+            "bottomRightRadius": "radius/wel/sem/borderRadius/sm"
+          }
+        },
+        "webbadge": {
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

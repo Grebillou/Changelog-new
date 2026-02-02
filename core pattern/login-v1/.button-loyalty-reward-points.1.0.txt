@@ -1,0 +1,163 @@
+{
+  "title": "button-loyalty-reward-points",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "texts": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "points": {
+      "type": "text"
+    },
+    "icon": {
+      "type": "instance",
+      "instanceOf": "chevron-right-24"
+    },
+    "focus": {
+      "type": "vector"
+    }
+  },
+  "props": {
+    "focus": {
+      "type": "boolean",
+      "default": false
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "pressed",
+        "default",
+        "hover"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "texts",
+          "icon",
+          "focus"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/loyalty-container-low",
+          "cornerRadius": 6,
+          "width": 218,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xl",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingBottom": 8
+        }
+      },
+      "texts": {
+        "parent": "root",
+        "children": [
+          "title",
+          "points"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+        }
+      },
+      "title": {
+        "parent": "texts",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "ui/label-01"
+        }
+      },
+      "points": {
+        "parent": "texts",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "ui/heading-03"
+        }
+      },
+      "icon": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "width": 24,
+          "height": 24
+        }
+      },
+      "focus": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "locked": true,
+          "width": 222,
+          "height": 64,
+          "x": -2,
+          "y": -2,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/focus/outline",
+          "strokeAlign": "OUTSIDE",
+          "strokeWeight": "borders/wel/sem/borderWidth/strong"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=pressed",
+      "configuration": {
+        ":state": "pressed"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "texts",
+            "icon"
+          ],
+          "styles": {
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/sm"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "paddingLeft": 8,
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/sm"
+          }
+        },
+        "texts": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs"
+          }
+        },
+        "focus": {
+          "propReferences": {
+            "visible": {
+              "$ref": "#/props/focus"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

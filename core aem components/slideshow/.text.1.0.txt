@@ -1,0 +1,250 @@
+{
+  "title": "text",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "heading": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "texts": {
+      "type": "container"
+    },
+    "text-01": {
+      "type": "text"
+    },
+    "separator-dot": {
+      "type": "instance",
+      "instanceOf": "separator-dot"
+    },
+    "text-02": {
+      "type": "text"
+    },
+    "text-03": {
+      "type": "text"
+    },
+    "text-04": {
+      "type": "text"
+    }
+  },
+  "props": {
+    "texts": {
+      "type": "boolean",
+      "default": true
+    },
+    "subtitle": {
+      "type": "boolean",
+      "default": true
+    },
+    "text-02": {
+      "type": "boolean",
+      "default": true
+    },
+    "text-03": {
+      "type": "boolean",
+      "default": true
+    },
+    "text-01": {
+      "type": "boolean",
+      "default": true
+    },
+    "text-04": {
+      "type": "boolean",
+      "default": true
+    },
+    "texts-display": {
+      "type": "string",
+      "default": "inline",
+      "enum": [
+        "inline",
+        "stack"
+      ]
+    }
+  },
+  "default": {
+    "name": "texts display=inline",
+    "elements": {
+      "root": {
+        "children": [
+          "heading",
+          "texts"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/lg"
+        }
+      },
+      "heading": {
+        "parent": "root",
+        "children": [
+          "title",
+          "subtitle"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/xs"
+        }
+      },
+      "title": {
+        "parent": "heading",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "display-02",
+          "textAlignHorizontal": "CENTER"
+        }
+      },
+      "subtitle": {
+        "parent": "heading",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "sub-01",
+          "textAlignHorizontal": "CENTER"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/subtitle"
+          }
+        }
+      },
+      "texts": {
+        "parent": "root",
+        "children": [
+          "text-01",
+          "separator-dot",
+          "text-02",
+          "separator-dot",
+          "text-03",
+          "separator-dot",
+          "text-04"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xl",
+          "counterAxisSpacing": 24
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/texts"
+          }
+        }
+      },
+      "text-01": {
+        "parent": "texts",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01",
+          "textAlignHorizontal": "CENTER"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/text 01"
+          }
+        }
+      },
+      "separator-dot": {
+        "parent": "texts",
+        "styles": {
+          "width": 4,
+          "height": 4
+        }
+      },
+      "text-02": {
+        "parent": "texts",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01",
+          "textAlignHorizontal": "CENTER"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/text 02"
+          }
+        }
+      },
+      "text-03": {
+        "parent": "texts",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01",
+          "textAlignHorizontal": "CENTER"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/text 03"
+          }
+        }
+      },
+      "text-04": {
+        "parent": "texts",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01",
+          "textAlignHorizontal": "CENTER"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/text 04"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "texts display=stack",
+      "configuration": {
+        "texts display": "stack"
+      },
+      "elements": {
+        "title": {
+          "styles": {
+            "textStyleId": "display-03"
+          }
+        },
+        "texts": {
+          "children": [
+            "text-01",
+            "text-02",
+            "text-03",
+            "text-04"
+          ],
+          "styles": {
+            "layoutMode": "VERTICAL",
+            "layoutWrap": "NO_WRAP",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+            "counterAxisSpacing": 16
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

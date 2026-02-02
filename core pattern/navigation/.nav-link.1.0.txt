@@ -1,0 +1,166 @@
+{
+  "title": "nav-link",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    },
+    "focus": {
+      "type": "vector"
+    },
+    "back-link": {
+      "type": "instance",
+      "detectedIn": "breakpoint=mobile and tablet, :state=default",
+      "instanceOf": "webbreadcrumbs"
+    }
+  },
+  "props": {
+    "focus": {
+      "type": "boolean",
+      "default": false
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "desktop (1024+)",
+      "enum": [
+        "mobile and tablet",
+        "desktop (1024+)"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "pressed"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=desktop (1024+), :state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "label",
+          "focus"
+        ],
+        "styles": {
+          "height": 80,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/sm",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/pinchVertical/sm"
+        }
+      },
+      "label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-regular-01"
+        }
+      },
+      "focus": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "width": 150,
+          "height": 88,
+          "x": -4,
+          "y": -4,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/focus/outline",
+          "strokeWeight": 2
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/focus"
+          }
+        }
+      },
+      "back-link": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "variant": "back",
+          "state": "default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=desktop (1024+), :state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "label": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-surface-mid"
+          }
+        },
+        "focus": {
+          "propReferences": {
+            "visible": null
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop (1024+), :state=pressed",
+      "configuration": {
+        ":state": "pressed"
+      },
+      "elements": {
+        "label": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-surface-low"
+          }
+        },
+        "focus": {
+          "propReferences": {
+            "visible": null
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=mobile and tablet, :state=default",
+      "configuration": {
+        "breakpoint": "mobile and tablet"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "focus",
+            "back-link"
+          ],
+          "styles": {
+            "itemSpacing": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0
+          }
+        },
+        "focus": {
+          "styles": {
+            "width": 202,
+            "height": 52
+          }
+        },
+        "back-link": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

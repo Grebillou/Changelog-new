@@ -1,0 +1,53 @@
+{
+  "title": "webskeleton-paragraph",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "line": {
+      "type": "vector"
+    }
+  },
+  "props": {
+    "more-lines": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "line",
+          "line",
+          "line",
+          "line",
+          "line",
+          "line",
+          "line"
+        ],
+        "styles": {
+          "width": 560,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/sm"
+        }
+      },
+      "line": {
+        "parent": "root",
+        "styles": {
+          "opacity": 0.48,
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "width": 301,
+          "height": 12
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/more lines"
+          }
+        }
+      }
+    }
+  },
+  "invalidConfigurations": []
+}

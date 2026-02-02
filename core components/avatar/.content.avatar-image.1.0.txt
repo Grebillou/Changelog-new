@@ -1,0 +1,149 @@
+{
+  "title": "contentavatar-image",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "image": {
+      "type": "vector"
+    }
+  },
+  "props": {
+    "person": {
+      "type": "string",
+      "default": "woman 1",
+      "enum": [
+        "man 1",
+        "man 2",
+        "man 3",
+        "woman 1",
+        "woman 2",
+        "woman 3",
+        "woman 4"
+      ]
+    }
+  },
+  "default": {
+    "name": "person=woman 1",
+    "elements": {
+      "root": {
+        "children": [
+          "image"
+        ],
+        "styles": {
+          "cornerRadius": "radius/wel/sem/borderRadius/xl",
+          "width": 24,
+          "height": 24
+        }
+      },
+      "image": {
+        "parent": "root",
+        "styles": {
+          "width": 24,
+          "height": 24
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "person=man 1",
+      "configuration": {
+        "person": "man 1"
+      },
+      "elements": {
+        "image": {
+          "styles": {
+            "width": 42.5,
+            "height": 63.5,
+            "x": -7.5,
+            "y": -12.5
+          }
+        }
+      }
+    },
+    {
+      "name": "person=man 2",
+      "configuration": {
+        "person": "man 2"
+      },
+      "elements": {
+        "image": {
+          "styles": {
+            "rotation": 180,
+            "width": 32.5,
+            "height": 32.5,
+            "x": 28,
+            "y": -3
+          }
+        }
+      }
+    },
+    {
+      "name": "person=man 3",
+      "configuration": {
+        "person": "man 3"
+      },
+      "elements": {
+        "image": {
+          "styles": {
+            "rotation": -180,
+            "width": 36,
+            "height": 47,
+            "x": 30.5,
+            "y": -12
+          }
+        }
+      }
+    },
+    {
+      "name": "person=woman 2",
+      "configuration": {
+        "person": "woman 2"
+      },
+      "elements": {
+        "image": {
+          "styles": {
+            "width": 25,
+            "height": 38,
+            "x": -0.5,
+            "y": -9.5
+          }
+        }
+      }
+    },
+    {
+      "name": "person=woman 3",
+      "configuration": {
+        "person": "woman 3"
+      },
+      "elements": {
+        "image": {
+          "styles": {
+            "width": 26,
+            "height": 38.5,
+            "x": -1,
+            "y": -3
+          }
+        }
+      }
+    },
+    {
+      "name": "person=woman 4",
+      "configuration": {
+        "person": "woman 4"
+      },
+      "elements": {
+        "image": {
+          "styles": {
+            "width": 50.5,
+            "height": 33.5,
+            "x": -14.5,
+            "y": -3.5
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

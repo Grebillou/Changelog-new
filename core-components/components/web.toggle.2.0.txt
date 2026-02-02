@@ -1,0 +1,279 @@
+{
+  "title": "💠 web.toggle",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "base-toggle": {
+      "type": "instance",
+      "instanceOf": "base-toggle"
+    },
+    "label": {
+      "type": "text"
+    },
+    "texts": {
+      "type": "container",
+      "detectedIn": "on=false, size=md, position=start, content=label+desc, :state=default"
+    },
+    "toggle-label-strong": {
+      "type": "text",
+      "detectedIn": "on=false, size=md, position=start, content=label+desc, :state=default"
+    },
+    "description-text": {
+      "type": "text",
+      "detectedIn": "on=false, size=md, position=start, content=label+desc, :state=default"
+    }
+  },
+  "props": {
+    "on": {
+      "type": "boolean",
+      "default": false,
+      "x-platform": {
+        "FIGMA": {
+          "type": "VARIANT"
+        }
+      }
+    },
+    "size": {
+      "type": "string",
+      "default": "md",
+      "enum": [
+        "md",
+        "sm"
+      ]
+    },
+    "position": {
+      "type": "string",
+      "default": "start",
+      "enum": [
+        "start",
+        "end"
+      ]
+    },
+    "content": {
+      "type": "string",
+      "default": "label",
+      "enum": [
+        "label",
+        "label+desc"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "disabled"
+      ]
+    }
+  },
+  "default": {
+    "name": "on=false, size=md, position=start, content=label, :state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "base-toggle",
+          "label"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+        }
+      },
+      "base-toggle": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingVertical": "HUG",
+          "width": 57
+        },
+        "propConfigurations": {
+          "accessibility": "false",
+          "size": "md",
+          "state": "default",
+          "on": "false"
+        }
+      },
+      "label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-default-01"
+        }
+      },
+      "texts": {
+        "children": [
+          "toggle-label-strong",
+          "description-text"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "toggle-label-strong": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-strong-01"
+        }
+      },
+      "description-text": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-01",
+          "textAlignVertical": "CENTER"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "on=false, size=md, position=start, content=label, :state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "base-toggle": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/hover/surface-container-low"
+          },
+          "propConfigurations": {
+            "accessibility": "false",
+            "state": "hover"
+          }
+        }
+      }
+    },
+    {
+      "name": "on=false, size=md, position=start, content=label, :state=disabled",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "opacity": 0.38
+          }
+        },
+        "base-toggle": {
+          "propConfigurations": {
+            "accessibility": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "on=false, size=md, position=start, content=label+desc, :state=default",
+      "configuration": {
+        "content": "label+desc"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "base-toggle",
+            "texts"
+          ],
+          "styles": {
+            "counterAxisAlignItems": "MIN"
+          }
+        },
+        "base-toggle": {
+          "propConfigurations": {
+            "accessibility": "false"
+          }
+        },
+        "texts": {
+          "parent": "root"
+        },
+        "toggle-label-strong": {
+          "parent": "texts"
+        },
+        "description-text": {
+          "parent": "texts"
+        }
+      }
+    },
+    {
+      "name": "on=false, size=md, position=end, content=label, :state=default",
+      "configuration": {
+        "position": "end"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "label",
+            "base-toggle"
+          ]
+        },
+        "base-toggle": {
+          "propConfigurations": {
+            "accessibility": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "on=false, size=sm, position=start, content=label, :state=default",
+      "configuration": {
+        "size": "sm"
+      },
+      "elements": {
+        "base-toggle": {
+          "propConfigurations": {
+            "accessibility": "false",
+            "size": "sm"
+          }
+        },
+        "label": {
+          "styles": {
+            "textStyleId": "label-default-02"
+          }
+        }
+      }
+    },
+    {
+      "name": "on=true, size=md, position=start, content=label, :state=default",
+      "configuration": {
+        "on": true
+      },
+      "elements": {
+        "base-toggle": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent"
+          },
+          "propConfigurations": {
+            "accessibility": "false",
+            "on": "true"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T10:19:27.950Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "11410:7363",
+      "nodeId": "18708:55908"
+    }
+  }
+}

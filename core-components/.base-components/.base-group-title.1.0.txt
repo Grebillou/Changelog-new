@@ -1,0 +1,42 @@
+{
+  "title": "base-group-title",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "label"
+        ],
+        "styles": {
+          "width": 360,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v"
+        }
+      },
+      "label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingVertical": "FILL",
+          "textStyleId": "body-strong-02",
+          "textAlignVertical": "CENTER",
+          "width": 328
+        }
+      }
+    }
+  },
+  "invalidConfigurations": []
+}

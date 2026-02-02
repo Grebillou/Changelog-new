@@ -1,0 +1,165 @@
+{
+  "title": ".content.input",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "left-icon": {
+      "type": "instance",
+      "instanceOf": "webicon-slot"
+    },
+    "text": {
+      "type": "instance",
+      "instanceOf": "contentinput-text"
+    },
+    "right-icons": {
+      "type": "container"
+    },
+    "icons-status": {
+      "type": "instance",
+      "instanceOf": "contentinput-icons"
+    },
+    "icons-action": {
+      "type": "instance",
+      "instanceOf": "webicon-slot"
+    }
+  },
+  "props": {
+    "icon-right": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon-left": {
+      "type": "boolean",
+      "default": true
+    },
+    "action": {
+      "type": "boolean",
+      "default": false
+    },
+    "icon-status": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "left-icon",
+          "text",
+          "right-icons"
+        ],
+        "styles": {
+          "width": 179,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+        }
+      },
+      "left-icon": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "16373116495",
+          "size": "sm",
+          "display": "default",
+          "background": "brand"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/Icon-left"
+          }
+        }
+      },
+      "text": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "typing": "input-text-typ",
+          "input": "input-text",
+          "placeholder": "placeholder-text",
+          "state": "placeholder"
+        }
+      },
+      "right-icons": {
+        "parent": "root",
+        "children": [
+          "icons-status",
+          "icons-action"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xs"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/Icon-right"
+          }
+        }
+      },
+      "icons-status": {
+        "parent": "right-icons",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "state": "error"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/-> icon-status"
+          }
+        }
+      },
+      "icons-action": {
+        "parent": "right-icons",
+        "styles": {
+          "visible": false,
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "16373116561",
+          "size": "sm",
+          "display": "default",
+          "background": "brand"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/-> action"
+          }
+        }
+      }
+    }
+  },
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T16:18:35.764Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "51626:119457",
+      "nodeId": "67776:329590"
+    }
+  }
+}

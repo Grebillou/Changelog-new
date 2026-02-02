@@ -1,0 +1,159 @@
+{
+  "title": "weblogin-v1",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "login-button": {
+      "type": "instance",
+      "instanceOf": "login-button"
+    },
+    "panel": {
+      "type": "instance",
+      "instanceOf": "login-content-v1"
+    },
+    "popover": {
+      "type": "instance",
+      "detectedIn": "display=popover, login=false",
+      "instanceOf": "webpopover"
+    }
+  },
+  "props": {
+    "open": {
+      "type": "boolean",
+      "default": true
+    },
+    "display": {
+      "type": "string",
+      "default": "panel",
+      "enum": [
+        "panel",
+        "popover"
+      ]
+    },
+    "login": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "default": {
+    "name": "display=panel, login=false",
+    "elements": {
+      "root": {
+        "children": [
+          "login-button",
+          "panel"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "MAX",
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md"
+        }
+      },
+      "login-button": {
+        "parent": "root",
+        "styles": {
+          "width": 40,
+          "height": 40
+        },
+        "propConfigurations": {
+          "content": "icon",
+          "discreet": "false",
+          "login": "false",
+          "state": "default"
+        }
+      },
+      "panel": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "x": -304,
+          "y": 52,
+          "layoutPositioning": "ABSOLUTE",
+          "width": 360
+        },
+        "propConfigurations": {
+          "login": "false"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/open"
+          }
+        }
+      },
+      "popover": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "x": -180,
+          "y": 52,
+          "layoutPositioning": "ABSOLUTE",
+          "width": 360
+        },
+        "propConfigurations": {
+          "focus": "false",
+          "custom-content": "62716055",
+          "content": "slot"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/open"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "display=panel, login=true",
+      "configuration": {
+        "login": true
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "login-button"
+          ]
+        },
+        "login-button": {
+          "propConfigurations": {
+            "discreet": "true",
+            "login": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": "display=popover, login=false",
+      "configuration": {
+        "display": "popover"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "login-button",
+            "popover"
+          ],
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+          }
+        },
+        "login-button": {
+          "styles": {
+            "layoutSizingHorizontal": "HUG",
+            "layoutSizingVertical": "HUG"
+          },
+          "propConfigurations": {
+            "content": "iconlabel"
+          }
+        },
+        "popover": {
+          "parent": "root",
+          "propConfigurations": {
+            "focus": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

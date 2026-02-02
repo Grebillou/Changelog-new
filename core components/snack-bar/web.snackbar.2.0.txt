@@ -1,0 +1,333 @@
+{
+  "title": "💠 web.snack-bar",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "icon"
+    },
+    "content": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "text": {
+      "type": "text"
+    },
+    "close": {
+      "type": "instance",
+      "instanceOf": "close-24"
+    },
+    "border": {
+      "type": "container"
+    }
+  },
+  "props": {
+    "action": {
+      "type": "string",
+      "default": "Undo"
+    },
+    "title": {
+      "type": "string",
+      "default": "Text title"
+    },
+    "message": {
+      "type": "string",
+      "default": "Text message"
+    },
+    "dismissable": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon": {
+      "type": "string",
+      "default": "141183:67380"
+    },
+    "border": {
+      "type": "boolean",
+      "default": false
+    },
+    "function": {
+      "type": "string",
+      "default": "in progress",
+      "enum": [
+        "in progress",
+        "success",
+        "warning",
+        "error"
+      ]
+    }
+  },
+  "default": {
+    "name": "function=in progress",
+    "elements": {
+      "root": {
+        "children": [
+          "icon",
+          "content",
+          "text",
+          "close",
+          "border"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "effectStyleId": "default-bottom",
+          "cornerRadius": "breakpoints/wel/sem/borderRadius/container-high",
+          "width": 320,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v"
+        }
+      },
+      "icon": {
+        "parent": "root",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon"
+          },
+          "mainComponent": {
+            "$ref": "#/props/-> icon"
+          }
+        }
+      },
+      "content": {
+        "parent": "root",
+        "children": [
+          "title",
+          "description"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/2xs"
+        }
+      },
+      "title": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-primary",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-strong-01"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/title"
+          },
+          "content": {
+            "$ref": "#/props/-> title"
+          }
+        }
+      },
+      "description": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-primary",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-01"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/message"
+          }
+        }
+      },
+      "text": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-primary",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "link-default-01"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/action"
+          },
+          "content": {
+            "$ref": "#/props/-> action"
+          }
+        }
+      },
+      "close": {
+        "parent": "root",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/dismissable"
+          }
+        }
+      },
+      "border": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "cornerRadius": "breakpoints/wel/sem/borderRadius/container-high",
+          "width": 320,
+          "height": 76,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeWeight": "breakpoints/wel/sem/borderWidth/default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/border"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "function=success",
+      "configuration": {
+        "function": "success"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/success-container-low"
+          }
+        },
+        "icon": {
+          "propReferences": {
+            "mainComponent": null
+          }
+        },
+        "title": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-success-container-hi"
+          }
+        },
+        "description": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-success-container-low"
+          }
+        },
+        "text": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/link"
+          }
+        },
+        "border": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/outline-success"
+          }
+        }
+      }
+    },
+    {
+      "name": "function=warning",
+      "configuration": {
+        "function": "warning"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/warning-container-low"
+          }
+        },
+        "icon": {
+          "propReferences": {
+            "mainComponent": null
+          }
+        },
+        "title": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-warning-container"
+          }
+        },
+        "description": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-warning-container"
+          }
+        },
+        "text": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/link"
+          }
+        },
+        "border": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/outline-warning"
+          }
+        }
+      }
+    },
+    {
+      "name": "function=error",
+      "configuration": {
+        "function": "error"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/danger-container-low"
+          }
+        },
+        "icon": {
+          "propReferences": {
+            "mainComponent": null
+          }
+        },
+        "title": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-danger-container-hi"
+          }
+        },
+        "description": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-danger-container-low"
+          }
+        },
+        "text": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/link"
+          }
+        },
+        "border": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/outline-danger"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-11T13:19:16.161Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "143593:201",
+      "nodeId": "143593:224"
+    }
+  }
+}

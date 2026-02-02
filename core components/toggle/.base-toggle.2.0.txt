@@ -1,0 +1,211 @@
+{
+  "title": ".base-toggle",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "thumb": {
+      "type": "container"
+    },
+    "close-18": {
+      "type": "instance",
+      "instanceOf": "minus-18"
+    },
+    "focus": {
+      "type": "vector",
+      "detectedIn": "size=md, :state=focus, on=false"
+    }
+  },
+  "props": {
+    "size": {
+      "type": "string",
+      "default": "md",
+      "enum": [
+        "md",
+        "sm"
+      ]
+    },
+    "on": {
+      "type": "boolean",
+      "default": false,
+      "x-platform": {
+        "FIGMA": {
+          "type": "VARIANT"
+        }
+      }
+    },
+    "accessibility": {
+      "type": "boolean",
+      "default": false
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "focus"
+      ]
+    }
+  },
+  "default": {
+    "name": "size=md, :state=default, on=false",
+    "elements": {
+      "root": {
+        "children": [
+          "thumb"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "cornerRadius": "breakpoints/wel/sem/borderRadius/element/full",
+          "width": 57,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/outline-primary-hi",
+          "strokeWeight": "breakpoints/wel/sem/borderWidth/default",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/2xs"
+        }
+      },
+      "thumb": {
+        "parent": "root",
+        "children": [
+          "close-18"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "cornerRadius": "breakpoints/wel/sem/borderRadius/element/full",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/2xs"
+        }
+      },
+      "close-18": {
+        "parent": "thumb",
+        "styles": {
+          "visible": false,
+          "width": "breakpoints/wel/sem/sizing/icon/2xs",
+          "height": "breakpoints/wel/sem/sizing/icon/2xs"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/accessibility +"
+          }
+        }
+      },
+      "focus": {
+        "styles": {
+          "width": 61,
+          "height": 36,
+          "x": -2,
+          "y": -2,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/focus",
+          "strokeAlign": "OUTSIDE",
+          "strokeWeight": "breakpoints/wel/sem/borderWidth/strong"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "size=md, :state=default, on=true",
+      "configuration": {
+        "on": true
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent",
+            "primaryAxisAlignItems": "MAX",
+            "strokes": null
+          }
+        },
+        "thumb": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-accent"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=md, :state=hover, on=false",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/hover/surface-container-low"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=md, :state=focus, on=false",
+      "configuration": {
+        ":state": "focus"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "thumb",
+            "focus"
+          ]
+        },
+        "focus": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": "size=sm, :state=default, on=false",
+      "configuration": {
+        "size": "sm"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 42
+          }
+        },
+        "thumb": {
+          "styles": {
+            "itemSpacing": 0,
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/3xs",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/3xs",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/3xs",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/3xs"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T10:19:24.324Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "11410:7363",
+      "nodeId": "13378:5"
+    }
+  }
+}

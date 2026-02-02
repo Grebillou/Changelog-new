@@ -1,0 +1,83 @@
+title: .content-appendix
+anatomy:
+  root:
+    type: container
+  webmedia-fixed:
+    type: instance
+    instanceOf: webmedia-fixed
+  placeholder:
+    type: instance
+    detectedIn: type=icon
+    instanceOf: placeholder
+props:
+  type:
+    type: string
+    default: image
+    enum:
+      - icon
+      - image
+  icon:
+    type: string
+    default: 137719:280455
+default:
+  name: type=image
+  elements:
+    root:
+      children:
+        - webmedia-fixed
+      styles:
+        layoutMode: VERTICAL
+    webmedia-fixed:
+      parent: root
+      styles:
+        fills: colorModes/wel/sem/color/neutral-container
+        layoutSizingVertical: HUG
+        width: 24
+      propConfigurations:
+        controllers: "false"
+        placeholder: "true"
+        overlay: "false"
+        gradient-overlay: "false"
+        caption: "false"
+        type: image
+    placeholder:
+      styles:
+        width: 24
+        height: 24
+      propReferences:
+        mainComponent:
+          $ref: "#/props/-> icon"
+variants:
+  - name: type=icon
+    configuration:
+      type: icon
+    elements:
+      root:
+        children:
+          - placeholder
+        styles:
+          width: breakpoints/wel/sem/sizing/icon/sm
+          height: breakpoints/wel/sem/sizing/icon/sm
+          layoutMode: NONE
+      placeholder:
+        parent: root
+      webmedia-fixed:
+        propConfigurations:
+          controllers: "false"
+          overlay: "false"
+          gradient-overlay: "false"
+          caption: "false"
+invalidVariantCombinations: []
+metadata:
+  author: Arthur MATHON
+  lastUpdated: 2025-12-03T07:36:47.516Z
+  generator:
+    url: https://www.figma.com/community/plugin/1549454283615386215/anova
+    version: 4
+    name: Directed Edges Anova Figma Plugin
+  schema:
+    url: https://github.com/DirectedEdges/anova/blob/main/anova.schema.json
+    version: 0.3.0
+  source:
+    pageId: 1479:16479
+    nodeId: 101011:4143

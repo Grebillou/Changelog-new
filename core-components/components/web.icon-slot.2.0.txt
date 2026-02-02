@@ -1,0 +1,192 @@
+{
+  "title": "💠 web.icon-slot",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "placeholder": {
+      "type": "instance",
+      "instanceOf": "placeholder"
+    }
+  },
+  "props": {
+    "size": {
+      "type": "string",
+      "default": "2xs",
+      "enum": [
+        "2xs",
+        "xs",
+        "sm",
+        "md",
+        "lg",
+        "xl",
+        "2xl",
+        "max"
+      ]
+    },
+    "display": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "square",
+        "rounded"
+      ]
+    },
+    "background": {
+      "type": "string",
+      "default": "brand",
+      "enum": [
+        "brand",
+        "accent",
+        "loyalty"
+      ]
+    },
+    "icon": {
+      "type": "string",
+      "default": "137719:280455"
+    }
+  },
+  "default": {
+    "name": "size=2xs, display=default, background=brand",
+    "elements": {
+      "root": {
+        "children": [
+          "placeholder"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL"
+        }
+      },
+      "placeholder": {
+        "parent": "root",
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "width": "breakpoints/wel/sem/sizing/icon/2xs",
+          "height": "breakpoints/wel/sem/sizing/icon/2xs"
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/-> icon"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "size=2xs, display=default, background=accent",
+      "configuration": {
+        "background": "accent"
+      }
+    },
+    {
+      "name": "size=2xs, display=default, background=loyalty",
+      "configuration": {
+        "background": "loyalty"
+      }
+    },
+    {
+      "name": "size=2xs, display=square, background=brand",
+      "configuration": {
+        "display": "square"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/surface-container-low",
+            "cornerRadius": "breakpoints/wel/sem/borderRadius/element/static-sm",
+            "strokes": "colorModes/wel/sem/color/outline-low",
+            "strokeWeight": 1,
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/3xs",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/3xs",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/3xs",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/3xs"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=2xs, display=rounded, background=brand",
+      "configuration": {
+        "display": "rounded"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/surface-container-low",
+            "cornerRadius": "breakpoints/wel/sem/borderRadius/element/static-sm",
+            "strokes": "colorModes/wel/sem/color/outline-low",
+            "strokeWeight": 1,
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/3xs",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/3xs",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/3xs",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/3xs"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=xs, display=default, background=brand",
+      "configuration": {
+        "size": "xs"
+      }
+    },
+    {
+      "name": "size=sm, display=default, background=brand",
+      "configuration": {
+        "size": "sm"
+      }
+    },
+    {
+      "name": "size=md, display=default, background=brand",
+      "configuration": {
+        "size": "md"
+      }
+    },
+    {
+      "name": "size=lg, display=default, background=brand",
+      "configuration": {
+        "size": "lg"
+      }
+    },
+    {
+      "name": "size=xl, display=default, background=brand",
+      "configuration": {
+        "size": "xl"
+      }
+    },
+    {
+      "name": "size=2xl, display=default, background=brand",
+      "configuration": {
+        "size": "2xl"
+      }
+    },
+    {
+      "name": "size=max, display=default, background=brand",
+      "configuration": {
+        "size": "max"
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T15:36:41.116Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "107135:321",
+      "nodeId": "107135:1039"
+    }
+  }
+}

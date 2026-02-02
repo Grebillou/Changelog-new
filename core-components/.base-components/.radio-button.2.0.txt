@@ -1,0 +1,313 @@
+{
+  "title": "💠 web.radio-button",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "radio": {
+      "type": "vector"
+    },
+    "label": {
+      "type": "text"
+    },
+    "texts": {
+      "type": "container",
+      "detectedIn": "size=md, on=false, :state=default, content=label+desc"
+    },
+    "description": {
+      "type": "text",
+      "detectedIn": "size=md, on=false, :state=default, content=label+desc"
+    },
+    "focus": {
+      "type": "vector",
+      "detectedIn": "size=md, on=false, :state=focus, content=label"
+    },
+    "fill": {
+      "type": "vector",
+      "detectedIn": "size=md, on=true, :state=default, content=label"
+    }
+  },
+  "props": {
+    "label": {
+      "type": "string",
+      "default": "Radio label"
+    },
+    "description": {
+      "type": "string",
+      "default": "Description text"
+    },
+    "size": {
+      "type": "string",
+      "default": "md",
+      "enum": [
+        "md",
+        "sm"
+      ]
+    },
+    "on": {
+      "type": "boolean",
+      "default": false,
+      "x-platform": {
+        "FIGMA": {
+          "type": "VARIANT"
+        }
+      }
+    },
+    "content": {
+      "type": "string",
+      "default": "label",
+      "enum": [
+        "label",
+        "label+desc"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "focus",
+        "hover",
+        "disabled"
+      ]
+    }
+  },
+  "default": {
+    "name": "size=md, on=false, :state=default, content=label",
+    "elements": {
+      "root": {
+        "children": [
+          "wrapper",
+          "label"
+        ],
+        "styles": {
+          "width": 105,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+        }
+      },
+      "wrapper": {
+        "parent": "root",
+        "children": [
+          "radio"
+        ],
+        "styles": {
+          "width": 18,
+          "height": 24,
+          "paddingTop": 3,
+          "paddingBottom": 3
+        }
+      },
+      "radio": {
+        "parent": "wrapper",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "width": 18,
+          "height": 18,
+          "y": 3,
+          "strokes": "colorModes/wel/sem/color/outline-hi",
+          "strokeWeight": 1
+        }
+      },
+      "label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-default-01"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/label"
+          }
+        }
+      },
+      "texts": {
+        "styles": {
+          "width": 112,
+          "layoutMode": "VERTICAL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "description": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-01",
+          "textAlignVertical": "CENTER"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/description"
+          }
+        }
+      },
+      "focus": {
+        "styles": {
+          "width": 22,
+          "height": 22,
+          "x": -2,
+          "y": 1,
+          "strokes": "colorModes/wel/sem/color/focus",
+          "strokeAlign": "OUTSIDE",
+          "strokeWeight": 2
+        }
+      },
+      "fill": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/accent",
+          "width": 10,
+          "height": 10,
+          "x": 4,
+          "y": 7,
+          "strokes": "colorModes/wel/sem/color/outline-accent",
+          "strokeWeight": 1
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "size=md, on=false, :state=default, content=label+desc",
+      "configuration": {
+        "content": "label+desc"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "wrapper",
+            "texts"
+          ],
+          "styles": {
+            "counterAxisAlignItems": "MIN"
+          }
+        },
+        "texts": {
+          "parent": "root"
+        },
+        "label": {
+          "parent": "texts",
+          "styles": {
+            "textStyleId": "label-strong-01"
+          }
+        },
+        "description": {
+          "parent": "texts"
+        }
+      }
+    },
+    {
+      "name": "size=md, on=false, :state=focus, content=label",
+      "configuration": {
+        ":state": "focus"
+      },
+      "elements": {
+        "wrapper": {
+          "children": [
+            "radio",
+            "focus"
+          ]
+        },
+        "focus": {
+          "parent": "wrapper"
+        }
+      }
+    },
+    {
+      "name": "size=md, on=false, :state=hover, content=label",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "radio": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/hover/surface-container-low",
+            "strokes": "colorModes/wel/sem/color/hover/outline-hi"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=md, on=false, :state=disabled, content=label",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "opacity": 0.38
+          }
+        }
+      }
+    },
+    {
+      "name": "size=md, on=true, :state=default, content=label",
+      "configuration": {
+        "on": true
+      },
+      "elements": {
+        "wrapper": {
+          "children": [
+            "radio",
+            "fill"
+          ]
+        },
+        "radio": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/outline-accent"
+          }
+        },
+        "fill": {
+          "parent": "wrapper"
+        }
+      }
+    },
+    {
+      "name": "size=sm, on=false, :state=default, content=label",
+      "configuration": {
+        "size": "sm"
+      },
+      "elements": {
+        "wrapper": {
+          "styles": {
+            "height": 20
+          }
+        },
+        "radio": {
+          "styles": {
+            "y": 1
+          }
+        },
+        "label": {
+          "styles": {
+            "textStyleId": "label-default-02"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T18:38:58.901Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "51626:119458",
+      "nodeId": "13289:46788"
+    }
+  }
+}

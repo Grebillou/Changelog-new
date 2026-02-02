@@ -1,0 +1,89 @@
+{
+  "title": ".cta",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    }
+  },
+  "props": {
+    "type": {
+      "type": "string",
+      "default": "button-secondary",
+      "enum": [
+        "button-secondary",
+        "button-tertiary"
+      ]
+    }
+  },
+  "default": {
+    "name": "-> type=button-secondary",
+    "elements": {
+      "root": {
+        "children": [
+          "webbutton"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL"
+        }
+      },
+      "webbutton": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "false",
+          "right-icon": "false",
+          "label": "button-label",
+          "size": "md",
+          "function": "secondary",
+          "state": "default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "-> type=button-tertiary",
+      "configuration": {
+        "-> type": "button-tertiary"
+      },
+      "elements": {
+        "webbutton": {
+          "styles": {
+            "fills": null
+          },
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false",
+            "function": "tertiary"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T16:43:44.928Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "7937:103244",
+      "nodeId": "7668:46065"
+    }
+  }
+}

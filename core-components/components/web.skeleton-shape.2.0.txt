@@ -1,0 +1,94 @@
+{
+  "title": "💠 web.skeleton-shape",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    }
+  },
+  "props": {
+    "shape": {
+      "type": "string",
+      "default": "circle",
+      "enum": [
+        "circle",
+        "square",
+        "rectangle",
+        "pill"
+      ]
+    }
+  },
+  "default": {
+    "name": "shape=circle",
+    "elements": {
+      "root": {
+        "styles": {
+          "opacity": 0.48,
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "cornerRadius": "breakpoints/wel/sem/borderRadius/element/full",
+          "width": "breakpoints/wel/sem/sizing/icon/lg",
+          "height": "breakpoints/wel/sem/sizing/icon/lg"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "shape=square",
+      "configuration": {
+        "shape": "square"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "cornerRadius": "breakpoints/wel/sem/borderRadius/container-low"
+          }
+        }
+      }
+    },
+    {
+      "name": "shape=rectangle",
+      "configuration": {
+        "shape": "rectangle"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "cornerRadius": "breakpoints/wel/sem/borderRadius/container-low",
+            "width": 120
+          }
+        }
+      }
+    },
+    {
+      "name": "shape=pill",
+      "configuration": {
+        "shape": "pill"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 120
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T08:49:29.939Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "116589:14077",
+      "nodeId": "139461:67703"
+    }
+  }
+}

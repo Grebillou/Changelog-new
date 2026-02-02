@@ -1,0 +1,90 @@
+{
+  "title": ".footer-app-stores",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "badges": {
+      "type": "container"
+    },
+    "app-stores-badges": {
+      "type": "instance",
+      "instanceOf": "app-stores-badges"
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "title",
+          "badges"
+        ],
+        "styles": {
+          "width": 348,
+          "minWidth": 288,
+          "maxWidth": 959,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/lg"
+        }
+      },
+      "title": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-01"
+        }
+      },
+      "badges": {
+        "parent": "root",
+        "children": [
+          "app-stores-badges",
+          "app-stores-badges"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md",
+          "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/stack/md"
+        }
+      },
+      "app-stores-badges": {
+        "parent": "badges",
+        "styles": {
+          "fills": "#000000",
+          "width": 162,
+          "height": 48
+        },
+        "propConfigurations": {
+          "store": "google-play",
+          "theme": "light"
+        }
+      }
+    }
+  },
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-05T15:10:51.128Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "14318:74564",
+      "nodeId": "14318:74908"
+    }
+  }
+}

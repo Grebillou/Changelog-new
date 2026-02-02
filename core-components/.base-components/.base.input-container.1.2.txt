@@ -1,0 +1,98 @@
+{
+  "title": "baseinput-container",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "contentinput": {
+      "type": "instance",
+      "instanceOf": "contentinput"
+    }
+  },
+  "props": {
+    "size": {
+      "type": "string",
+      "default": "sm",
+      "enum": [
+        "md",
+        "lg",
+        "sm"
+      ]
+    }
+  },
+  "default": {
+    "name": "size=sm",
+    "elements": {
+      "root": {
+        "children": [
+          "contentinput"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetSquish/sm-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetSquish/sm-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/sm-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/sm-v"
+        }
+      },
+      "contentinput": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "action": "false",
+          "icon-left": "true",
+          "icon-status": "true",
+          "icon-right": "true"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "size=md",
+      "configuration": {
+        "size": "md"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v"
+          }
+        },
+        "contentinput": {
+          "propConfigurations": {
+            "action": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=lg",
+      "configuration": {
+        "size": "lg"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/md",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/md",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/md",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/md"
+          }
+        },
+        "contentinput": {
+          "propConfigurations": {
+            "action": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

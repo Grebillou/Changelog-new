@@ -1,0 +1,164 @@
+{
+  "title": ".cta",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "weblink-1": {
+      "type": "instance",
+      "instanceOf": "weblink"
+    },
+    "weblink-2": {
+      "type": "instance",
+      "instanceOf": "weblink"
+    },
+    "webbutton": {
+      "type": "instance",
+      "detectedIn": "cta style=button",
+      "instanceOf": "webbutton"
+    }
+  },
+  "props": {
+    "link-2": {
+      "type": "boolean",
+      "default": true
+    },
+    "button-2": {
+      "type": "boolean",
+      "default": true
+    },
+    "cta-style": {
+      "type": "string",
+      "default": "link",
+      "enum": [
+        "button",
+        "link"
+      ]
+    }
+  },
+  "default": {
+    "name": "cta style=link",
+    "elements": {
+      "root": {
+        "children": [
+          "weblink-1",
+          "weblink-2"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/md",
+          "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/inline/md"
+        }
+      },
+      "weblink-1": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "right-icon": "true",
+          "left-icon": "false",
+          "label": "link",
+          "variant": "icon",
+          "state": "default"
+        }
+      },
+      "weblink-2": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "right-icon": "true",
+          "left-icon": "false",
+          "label": "link",
+          "variant": "icon",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/link 2"
+          }
+        }
+      },
+      "webbutton": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "right-icon": "false",
+          "left-icon": "false",
+          "label": "button-label",
+          "size": "md",
+          "function": "tertiary",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/button 2"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "cta style=button",
+      "configuration": {
+        "cta style": "button"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webbutton",
+            "webbutton"
+          ],
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "layoutWrap": "WRAP",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md",
+            "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/stack/md"
+          }
+        },
+        "webbutton": {
+          "parent": "root",
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        },
+        "weblink-1": {
+          "propConfigurations": {
+            "left-icon": "false"
+          }
+        },
+        "weblink-2": {
+          "propConfigurations": {
+            "left-icon": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-05T08:39:46.443Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "2163:44933",
+      "nodeId": "4245:102577"
+    }
+  }
+}

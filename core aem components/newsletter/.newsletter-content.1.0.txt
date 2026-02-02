@@ -1,0 +1,250 @@
+{
+  "title": "newsletter-content",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "webmedia-free": {
+      "type": "instance",
+      "instanceOf": "webmedia-free"
+    },
+    "contentaction": {
+      "type": "container"
+    },
+    "content": {
+      "type": "container"
+    },
+    "titledesc": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "webbutton-icon": {
+      "type": "instance",
+      "instanceOf": "webbutton-icon"
+    },
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "webinput-text": {
+      "type": "instance",
+      "instanceOf": "webinput-text"
+    },
+    "button": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    }
+  },
+  "props": {
+    "content": {
+      "type": "string",
+      "default": "text+image",
+      "enum": [
+        "text+image",
+        "text"
+      ]
+    }
+  },
+  "default": {
+    "name": "content=text+image",
+    "elements": {
+      "root": {
+        "children": [
+          "webmedia-free",
+          "contentaction"
+        ],
+        "styles": {
+          "cornerRadius": 4,
+          "width": 696,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xl"
+        }
+      },
+      "webmedia-free": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/inverse",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "controllers": "false",
+          "overlay": "false",
+          "placeholder": "true",
+          "caption": "false",
+          "type": "image"
+        }
+      },
+      "contentaction": {
+        "parent": "root",
+        "children": [
+          "content",
+          "button"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xl"
+        }
+      },
+      "content": {
+        "parent": "contentaction",
+        "children": [
+          "titledesc",
+          "webinput-text"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg"
+        }
+      },
+      "titledesc": {
+        "parent": "content",
+        "children": [
+          "wrapper",
+          "title",
+          "description"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/sm"
+        }
+      },
+      "wrapper": {
+        "parent": "titledesc",
+        "children": [
+          "webbutton-icon"
+        ],
+        "styles": {
+          "height": 24,
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL"
+        }
+      },
+      "webbutton-icon": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "18234178933",
+          "size": "sm",
+          "function": "tertiary",
+          "state": "default"
+        }
+      },
+      "title": {
+        "parent": "titledesc",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "display-04"
+        }
+      },
+      "description": {
+        "parent": "titledesc",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01"
+        }
+      },
+      "webinput-text": {
+        "parent": "content",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "assistive-text": "false",
+          "assist-txt": "assistive-text",
+          "message": "message",
+          "optional": "false",
+          "label": "your-email",
+          "state": "default"
+        }
+      },
+      "button": {
+        "parent": "contentaction",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "18234176753",
+          "right-icon": "18234176753",
+          "label": "sign-up",
+          "size": "md",
+          "function": "secondary",
+          "state": "default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "content=text",
+      "configuration": {
+        "content": "text"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "content",
+            "button"
+          ],
+          "styles": {
+            "cornerRadius": 0,
+            "width": 336,
+            "counterAxisAlignItems": "MIN",
+            "layoutMode": "VERTICAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xl"
+          }
+        },
+        "content": {
+          "parent": "root"
+        },
+        "webinput-text": {
+          "propConfigurations": {
+            "assistive-text": "true",
+            "optional": "false"
+          }
+        },
+        "button": {
+          "parent": "root",
+          "styles": {
+            "layoutSizingHorizontal": "FILL"
+          },
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        },
+        "webmedia-free": {
+          "propConfigurations": {
+            "controllers": "false",
+            "overlay": "false",
+            "caption": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

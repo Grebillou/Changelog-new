@@ -1,0 +1,223 @@
+{
+  "title": ".content-default",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "container": {
+      "type": "container"
+    },
+    "texts": {
+      "type": "container"
+    },
+    "kickertitle": {
+      "type": "container"
+    },
+    "kicker": {
+      "type": "text"
+    },
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "cta": {
+      "type": "instance",
+      "instanceOf": "cta"
+    }
+  },
+  "props": {
+    "kicker": {
+      "type": "string",
+      "default": "KICKER"
+    },
+    "cta": {
+      "type": "boolean",
+      "default": true
+    },
+    "title": {
+      "type": "string",
+      "default": "Title"
+    },
+    "description": {
+      "type": "string",
+      "default": "Flow between productivity and repose with spaces and services that flex as much as you do. Our hotels are thoughtfully designed so that you can invigorate your routine through new ways of working."
+    },
+    "size": {
+      "type": "string",
+      "default": "md",
+      "enum": [
+        "md",
+        "sm"
+      ]
+    }
+  },
+  "default": {
+    "name": "size=md",
+    "elements": {
+      "root": {
+        "children": [
+          "container",
+          "container"
+        ],
+        "styles": {
+          "cornerRadius": "breakpoints/wel/sem/borderRadius/container-low",
+          "width": 343,
+          "height": 372,
+          "primaryAxisAlignItems": "MAX",
+          "layoutMode": "VERTICAL",
+          "itemReverseZIndex": true
+        }
+      },
+      "container": {
+        "parent": "root",
+        "children": [
+          "texts",
+          "cta"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/overlay-mid",
+          "counterAxisAlignItems": "MAX",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "itemReverseZIndex": true,
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/xl",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/xl",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/xl",
+          "counterAxisSpacing": 24
+        }
+      },
+      "texts": {
+        "parent": "container",
+        "children": [
+          "kickertitle",
+          "description"
+        ],
+        "styles": {
+          "minWidth": 288,
+          "primaryAxisAlignItems": "MAX",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg"
+        }
+      },
+      "kickertitle": {
+        "parent": "texts",
+        "children": [
+          "kicker",
+          "title"
+        ],
+        "styles": {
+          "minWidth": 288,
+          "primaryAxisAlignItems": "MAX",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs"
+        }
+      },
+      "kicker": {
+        "parent": "kickertitle",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "textStyleId": "detail",
+          "height": 16
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/kicker"
+          },
+          "content": {
+            "$ref": "#/props/-> kicker"
+          }
+        }
+      },
+      "title": {
+        "parent": "kickertitle",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "display-04"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/title"
+          }
+        }
+      },
+      "description": {
+        "parent": "texts",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "textStyleId": "body-default-01",
+          "width": 295,
+          "height": 144
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/description"
+          },
+          "content": {
+            "$ref": "#/props/-> description"
+          }
+        }
+      },
+      "cta": {
+        "parent": "container",
+        "styles": {
+          "layoutSizingVertical": "HUG",
+          "width": 148
+        },
+        "propConfigurations": {
+          "type": "button-tertiary"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/cta"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "size=sm",
+      "configuration": {
+        "size": "sm"
+      },
+      "elements": {
+        "kickertitle": {
+          "styles": {
+            "minWidth": null
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-12T11:04:34.910Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "7937:103244",
+      "nodeId": "14611:282127"
+    }
+  }
+}

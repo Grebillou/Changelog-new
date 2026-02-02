@@ -1,0 +1,415 @@
+{
+  "title": "webmap",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "webmedia-fixed": {
+      "type": "instance",
+      "instanceOf": "webmedia-fixed"
+    },
+    "controls": {
+      "type": "container"
+    },
+    "enlarge": {
+      "type": "instance",
+      "instanceOf": "button-enlarge"
+    },
+    "layer": {
+      "type": "instance",
+      "instanceOf": "button-layer"
+    },
+    "webmap-pointer": {
+      "type": "instance",
+      "instanceOf": "webmap-pointer"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    },
+    "zoom": {
+      "type": "container",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279)"
+    },
+    "button-zoom": {
+      "type": "instance",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279)",
+      "instanceOf": "button-zoom"
+    },
+    "webseparator": {
+      "type": "instance",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279)",
+      "instanceOf": "webseparator"
+    }
+  },
+  "props": {
+    "reload": {
+      "type": "boolean",
+      "default": true
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767)",
+    "elements": {
+      "root": {
+        "children": [
+          "webmedia-fixed",
+          "controls",
+          "webmap-pointer",
+          "webmap-pointer",
+          "webmap-pointer",
+          "webmap-pointer",
+          "webbutton"
+        ],
+        "styles": {
+          "width": 343,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 64
+        }
+      },
+      "webmedia-fixed": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/inverse",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "caption": "false",
+          "overlay": "false",
+          "controllers": "false",
+          "placeholder": "false",
+          "type": "image"
+        }
+      },
+      "controls": {
+        "parent": "root",
+        "children": [
+          "enlarge",
+          "layer"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutPositioning": "ABSOLUTE",
+          "x": 279,
+          "y": 24,
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg"
+        }
+      },
+      "enlarge": {
+        "parent": "controls",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "width": 40,
+          "height": 40
+        },
+        "propConfigurations": {
+          "state": "default"
+        }
+      },
+      "layer": {
+        "parent": "controls",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "tooltip": "false",
+          "icon": "137719280455",
+          "state": "default"
+        }
+      },
+      "webmap-pointer": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "x": 60,
+          "y": 246.75,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propConfigurations": {
+          "brand-logo": "false",
+          "location": "paris-france",
+          "logo": "16040283860",
+          "rate": "789",
+          "type": "rate",
+          "state": "default"
+        }
+      },
+      "webbutton": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface",
+          "x": 81,
+          "y": 364.75,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propConfigurations": {
+          "left-icon": "16040481909",
+          "right-icon": "16040482304",
+          "label": "search-this-area",
+          "size": "sm",
+          "function": "tertiary",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/reload"
+          }
+        }
+      },
+      "zoom": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "cornerRadius": 6,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "button-zoom": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "width": 40,
+          "height": 40
+        },
+        "propConfigurations": {
+          "action": "zoom-out",
+          "state": "default"
+        }
+      },
+      "webseparator": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "width": 32,
+          "height": 1
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=tablet (768-1023)",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webmedia-fixed",
+            "controls",
+            "webmap-pointer",
+            "webbutton",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer"
+          ],
+          "styles": {
+            "width": 768
+          }
+        },
+        "webmedia-fixed": {
+          "propConfigurations": {
+            "caption": "false",
+            "overlay": "false",
+            "controllers": "false",
+            "placeholder": "true"
+          }
+        },
+        "controls": {
+          "styles": {
+            "x": 704
+          }
+        },
+        "layer": {
+          "propConfigurations": {
+            "tooltip": "true"
+          }
+        },
+        "webmap-pointer": {
+          "styles": {
+            "x": 192,
+            "y": 145
+          },
+          "propConfigurations": {
+            "brand-logo": "false"
+          }
+        },
+        "webbutton": {
+          "styles": {
+            "x": 294,
+            "y": 283
+          },
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279)",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webmedia-fixed",
+            "controls",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webbutton"
+          ],
+          "styles": {
+            "width": 1024
+          }
+        },
+        "webmedia-fixed": {
+          "propConfigurations": {
+            "caption": "false",
+            "overlay": "false",
+            "controllers": "false",
+            "placeholder": "true"
+          }
+        },
+        "controls": {
+          "children": [
+            "enlarge",
+            "layer",
+            "zoom"
+          ],
+          "styles": {
+            "x": 960
+          }
+        },
+        "layer": {
+          "propConfigurations": {
+            "tooltip": "true"
+          }
+        },
+        "zoom": {
+          "parent": "controls"
+        },
+        "button-zoom": {
+          "parent": "zoom"
+        },
+        "webseparator": {
+          "parent": "zoom"
+        },
+        "webmap-pointer": {
+          "styles": {
+            "x": 341,
+            "y": 333.16
+          },
+          "propConfigurations": {
+            "brand-logo": "false"
+          }
+        },
+        "webbutton": {
+          "styles": {
+            "x": 422,
+            "y": 325.16
+          },
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webmedia-fixed",
+            "controls",
+            "webbutton",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer"
+          ],
+          "styles": {
+            "width": 1340
+          }
+        },
+        "webmedia-fixed": {
+          "propConfigurations": {
+            "caption": "false",
+            "overlay": "false",
+            "controllers": "false",
+            "placeholder": "true"
+          }
+        },
+        "controls": {
+          "children": [
+            "enlarge",
+            "layer",
+            "zoom"
+          ],
+          "styles": {
+            "x": 1276
+          }
+        },
+        "layer": {
+          "propConfigurations": {
+            "tooltip": "true"
+          }
+        },
+        "zoom": {
+          "parent": "controls"
+        },
+        "button-zoom": {
+          "parent": "zoom"
+        },
+        "webseparator": {
+          "parent": "zoom"
+        },
+        "webbutton": {
+          "styles": {
+            "x": 580,
+            "y": 447.31
+          },
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        },
+        "webmap-pointer": {
+          "styles": {
+            "x": 815,
+            "y": 154.31
+          },
+          "propConfigurations": {
+            "brand-logo": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

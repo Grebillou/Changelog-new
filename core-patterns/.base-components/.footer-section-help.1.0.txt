@@ -1,0 +1,290 @@
+{
+  "title": ".footer-section-help",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "help-menu": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "menu": {
+      "type": "container"
+    },
+    "manage-bookings": {
+      "type": "text"
+    },
+    "faq": {
+      "type": "text"
+    },
+    "footer-reservation": {
+      "type": "instance",
+      "instanceOf": "footer-reservation"
+    },
+    "webseparator": {
+      "type": "instance",
+      "instanceOf": "webseparator"
+    },
+    "content": {
+      "type": "container",
+      "detectedIn": "breakpoint=desktop-md (1280-1439)"
+    }
+  },
+  "props": {
+    "divider": {
+      "type": "boolean",
+      "default": true
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "desktop-md (1280-1439)",
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767)",
+    "elements": {
+      "root": {
+        "children": [
+          "wrapper"
+        ],
+        "styles": {
+          "width": 375,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "paddingLeft": "breakpoints/wel/sem/sizing/grid/margins",
+          "paddingRight": "breakpoints/wel/sem/sizing/grid/margins"
+        }
+      },
+      "wrapper": {
+        "parent": "root",
+        "children": [
+          "help-menu",
+          "footer-reservation",
+          "webseparator"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/withinSection/3xl"
+        }
+      },
+      "help-menu": {
+        "parent": "wrapper",
+        "children": [
+          "title",
+          "menu"
+        ],
+        "styles": {
+          "height": 124,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/lg"
+        }
+      },
+      "title": {
+        "parent": "help-menu",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-01"
+        }
+      },
+      "menu": {
+        "parent": "help-menu",
+        "children": [
+          "manage-bookings",
+          "faq"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/sm"
+        }
+      },
+      "manage-bookings": {
+        "parent": "menu",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "link-alternative-02"
+        }
+      },
+      "faq": {
+        "parent": "menu",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "link-alternative-02"
+        }
+      },
+      "footer-reservation": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "type": "default"
+        }
+      },
+      "webseparator": {
+        "parent": "wrapper",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "layoutSizingHorizontal": "FILL",
+          "height": 1
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/divider"
+          }
+        }
+      },
+      "content": {
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1212,
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg",
+            "counterAxisSpacing": 24
+          }
+        },
+        "wrapper": {
+          "children": [
+            "content",
+            "webseparator"
+          ]
+        },
+        "content": {
+          "parent": "wrapper"
+        },
+        "help-menu": {
+          "parent": "content",
+          "styles": {
+            "layoutSizingVertical": "HUG",
+            "counterAxisSpacing": 24
+          }
+        },
+        "footer-reservation": {
+          "parent": "content"
+        }
+      }
+    },
+    {
+      "name": "breakpoint=tablet (768-1023)",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 768,
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "wrapper": {
+          "children": [
+            "content",
+            "webseparator"
+          ]
+        },
+        "content": {
+          "parent": "wrapper",
+          "styles": {
+            "counterAxisAlignItems": "MIN"
+          }
+        },
+        "help-menu": {
+          "parent": "content"
+        },
+        "footer-reservation": {
+          "parent": "content"
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279)",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 960,
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg",
+            "counterAxisSpacing": 24
+          }
+        },
+        "wrapper": {
+          "children": [
+            "content",
+            "webseparator"
+          ]
+        },
+        "content": {
+          "parent": "wrapper"
+        },
+        "help-menu": {
+          "parent": "content",
+          "styles": {
+            "layoutSizingVertical": "HUG",
+            "counterAxisSpacing": 24
+          }
+        },
+        "footer-reservation": {
+          "parent": "content"
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-05T15:11:23.837Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "14318:74564",
+      "nodeId": "14318:75079"
+    }
+  }
+}

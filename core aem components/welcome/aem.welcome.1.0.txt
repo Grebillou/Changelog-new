@@ -1,0 +1,384 @@
+{
+  "title": "aemwelcome",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "aemheading-section-primary": {
+      "type": "instance",
+      "instanceOf": "aemheading-section-primary"
+    },
+    "content": {
+      "type": "container"
+    },
+    "signature": {
+      "type": "text"
+    },
+    "aemtop-informations": {
+      "type": "instance",
+      "instanceOf": "aemtop-informations"
+    },
+    "actions": {
+      "type": "container"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    },
+    "webbutton-1": {
+      "type": "instance",
+      "detectedIn": "breakpoint=desktop+",
+      "instanceOf": "webbutton"
+    },
+    "webbutton-2": {
+      "type": "instance",
+      "detectedIn": "breakpoint=desktop+",
+      "instanceOf": "webbutton"
+    }
+  },
+  "props": {
+    "signature": {
+      "type": "boolean",
+      "default": true
+    },
+    "actions": {
+      "type": "boolean",
+      "default": true
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile",
+      "enum": [
+        "mobile",
+        "desktop",
+        "desktop+",
+        "tablet"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "default": "INSERT HOTEL MANAGER NAME"
+    },
+    "top-informations": {
+      "type": "boolean",
+      "default": true
+    },
+    "button-2": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile",
+    "elements": {
+      "root": {
+        "children": [
+          "aemheading-section-primary",
+          "content"
+        ],
+        "styles": {
+          "width": 375,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/withinSection/lg"
+        }
+      },
+      "aemheading-section-primary": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "subtitle": "true",
+          "action": "true",
+          "kicker": "true",
+          "breakpoint": "mobile-320-767",
+          "watermark": "false"
+        }
+      },
+      "content": {
+        "parent": "root",
+        "children": [
+          "signature",
+          "aemtop-informations",
+          "actions"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "signature": {
+        "parent": "signature",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "details",
+          "textAlignHorizontal": "CENTER"
+        },
+        "propReferences": {
+          "characters": {
+            "$ref": "#/props/-> text"
+          }
+        }
+      },
+      "aemtop-informations": {
+        "parent": "content",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "info-2": "true",
+          "info-3": "true",
+          "info-4": "false",
+          "breakpoint": "mobile"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/top informations"
+          }
+        }
+      },
+      "actions": {
+        "parent": "content",
+        "children": [
+          "webbutton",
+          "webbutton"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "paddingLeft": "breakpoints/wel/sem/sizing/grid/margins",
+          "paddingRight": "breakpoints/wel/sem/sizing/grid/margins",
+          "paddingTop": "breakpoints/wel/sem/spacingDynamic/stack/lg"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/actions"
+          }
+        }
+      },
+      "webbutton": {
+        "parent": "actions",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "right-icon": "false",
+          "left-icon": "false",
+          "label": "button-label",
+          "size": "md",
+          "function": "tertiary",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/-> button 2"
+          }
+        }
+      },
+      "webbutton-1": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "false",
+          "right-icon": "false",
+          "label": "button-label",
+          "size": "md",
+          "function": "secondary",
+          "state": "default"
+        }
+      },
+      "webbutton-2": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "18234176753",
+          "right-icon": "18234176753",
+          "label": "button-label",
+          "size": "md",
+          "function": "tertiary",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/-> button 2"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=desktop",
+      "configuration": {
+        "breakpoint": "desktop"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1024
+          }
+        },
+        "aemheading-section-primary": {
+          "propConfigurations": {
+            "breakpoint": "desktop-sm-1024-1279"
+          }
+        },
+        "aemtop-informations": {
+          "propConfigurations": {
+            "info-4": "true",
+            "breakpoint": "desktop"
+          }
+        },
+        "actions": {
+          "styles": {
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "MIN",
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "webbutton": {
+          "styles": {
+            "layoutSizingHorizontal": "HUG"
+          },
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop+",
+      "configuration": {
+        "breakpoint": "desktop+"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1340
+          }
+        },
+        "aemheading-section-primary": {
+          "propConfigurations": {
+            "breakpoint": "desktop-md-1280-1439"
+          }
+        },
+        "aemtop-informations": {
+          "propConfigurations": {
+            "info-4": "true",
+            "breakpoint": "desktop"
+          }
+        },
+        "actions": {
+          "children": [
+            "webbutton-1",
+            "webbutton-2"
+          ],
+          "styles": {
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "MIN",
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg",
+            "paddingLeft": 64,
+            "paddingRight": 64,
+            "paddingTop": 48
+          }
+        },
+        "webbutton-1": {
+          "parent": "actions",
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        },
+        "webbutton-2": {
+          "parent": "actions",
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=tablet",
+      "configuration": {
+        "breakpoint": "tablet"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 768
+          }
+        },
+        "aemheading-section-primary": {
+          "propConfigurations": {
+            "breakpoint": "tablet-768-1023"
+          }
+        },
+        "aemtop-informations": {
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 768
+          },
+          "propConfigurations": {
+            "info-4": "true",
+            "breakpoint": "tablet"
+          }
+        },
+        "actions": {
+          "styles": {
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "MIN",
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "webbutton": {
+          "styles": {
+            "layoutSizingHorizontal": "HUG"
+          },
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        },
+        "webbutton-1": {
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        },
+        "webbutton-2": {
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

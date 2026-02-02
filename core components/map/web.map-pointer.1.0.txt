@@ -1,0 +1,845 @@
+{
+  "title": "webmap-pointer",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "brand-logo": {
+      "type": "instance",
+      "instanceOf": "mondrian"
+    },
+    "rate": {
+      "type": "text"
+    },
+    "tip": {
+      "type": "vector"
+    },
+    "mask": {
+      "type": "vector"
+    },
+    "focus": {
+      "type": "container",
+      "detectedIn": "type=rate, :state=focus"
+    },
+    "left": {
+      "type": "vector",
+      "detectedIn": "type=rate, :state=focus"
+    },
+    "right": {
+      "type": "vector",
+      "detectedIn": "type=rate, :state=focus"
+    },
+    "top": {
+      "type": "vector",
+      "detectedIn": "type=rate, :state=focus"
+    },
+    "icon": {
+      "type": "icon",
+      "detectedIn": "type=rate, :state=unavailable"
+    },
+    "bg": {
+      "type": "vector",
+      "detectedIn": "type=small, :state=default"
+    },
+    "vector": {
+      "type": "vector",
+      "detectedIn": "type=small, :state=default"
+    }
+  },
+  "props": {
+    "rate": {
+      "type": "string",
+      "default": "789 €"
+    },
+    "location": {
+      "type": "string",
+      "default": "Paris - France"
+    },
+    "type": {
+      "type": "string",
+      "default": "rate",
+      "enum": [
+        "rate",
+        "rate-current",
+        "rate-seen",
+        "icon",
+        "brand",
+        "brand-seen",
+        "small",
+        "cluster",
+        "search-area-center",
+        "offer",
+        "offer-current"
+      ]
+    },
+    "brand-logo": {
+      "type": "boolean",
+      "default": false
+    },
+    "logo": {
+      "type": "string",
+      "default": "160402:83860"
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "pressed",
+        "active",
+        "focus",
+        "unavailable",
+        "unavailable-hover"
+      ]
+    }
+  },
+  "default": {
+    "name": "type=rate, :state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "brand-logo",
+          "rate",
+          "tip"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "cornerRadius": "radius/wel/sem/borderRadius/xl",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/primary",
+          "strokeWeight": 1,
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xs",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetSquish/2xs-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetSquish/2xs-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/2xs-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/2xs-v"
+        }
+      },
+      "brand-logo": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "width": "breakpoints/wel/sem/sizing/icon/xs",
+          "height": "breakpoints/wel/sem/sizing/icon/xs"
+        },
+        "propConfigurations": {
+          "display": "icon-color"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/brand logo"
+          }
+        }
+      },
+      "rate": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-strong-02",
+          "textAlignHorizontal": "CENTER"
+        },
+        "propReferences": {
+          "characters": {
+            "$ref": "#/props/rate"
+          }
+        }
+      },
+      "tip": {
+        "parent": "tip",
+        "styles": {
+          "rotation": 180,
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "width": 10,
+          "height": 5,
+          "x": 10,
+          "y": 7,
+          "strokes": "colorModes/wel/sem/color/primary",
+          "strokeWeight": 1
+        }
+      },
+      "mask": {
+        "parent": "tip",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "width": 10,
+          "height": 2,
+          "y": 1
+        }
+      },
+      "focus": {
+        "styles": {
+          "width": 60,
+          "height": 36,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutPositioning": "ABSOLUTE",
+          "x": -4,
+          "y": -4,
+          "itemSpacing": 8
+        }
+      },
+      "left": {
+        "styles": {
+          "rotation": -180,
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL",
+          "strokes": "colorModes/wel/sem/color/focus/outline",
+          "strokeWeight": 2
+        }
+      },
+      "right": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL",
+          "strokes": "colorModes/wel/sem/color/focus/outline",
+          "strokeWeight": 2
+        }
+      },
+      "top": {
+        "styles": {
+          "width": 10,
+          "x": 25,
+          "y": 1,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/focus/outline",
+          "strokeAlign": "CENTER",
+          "strokeWeight": 2
+        }
+      },
+      "icon": {
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        }
+      },
+      "bg": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "width": 16,
+          "height": 17.59
+        }
+      },
+      "vector": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-primary",
+          "width": 16,
+          "height": 17.59
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "type=rate, :state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "rate": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-accent",
+            "fontSize": 14,
+            "fontFamily": "Roboto",
+            "lineHeight": 20,
+            "textStyleId": null,
+            "fontWeight": "Medium",
+            "letterSpacing": null,
+            "textDecoration": "NONE",
+            "textCase": "ORIGINAL",
+            "paragraphIndent": 0,
+            "paragraphSpacing": 0,
+            "leadingTrim": "NONE",
+            "listSpacing": 0,
+            "hangingPunctuation": false,
+            "hangingList": false
+          }
+        },
+        "tip": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent",
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "mask": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=rate, :state=pressed",
+      "configuration": {
+        ":state": "pressed"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "rate": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-accent",
+            "fontSize": 14,
+            "fontFamily": "Roboto",
+            "lineHeight": 20,
+            "textStyleId": null,
+            "fontWeight": "Medium",
+            "letterSpacing": null,
+            "textDecoration": "NONE",
+            "textCase": "ORIGINAL",
+            "paragraphIndent": 0,
+            "paragraphSpacing": 0,
+            "leadingTrim": "NONE",
+            "listSpacing": 0,
+            "hangingPunctuation": false,
+            "hangingList": false
+          }
+        },
+        "tip": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent",
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "mask": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=rate, :state=active",
+      "configuration": {
+        ":state": "active"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "rate": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-accent",
+            "fontSize": 14,
+            "fontFamily": "Roboto",
+            "lineHeight": 20,
+            "textStyleId": null,
+            "fontWeight": "Medium",
+            "letterSpacing": null,
+            "textDecoration": "NONE",
+            "textCase": "ORIGINAL",
+            "paragraphIndent": 0,
+            "paragraphSpacing": 0,
+            "leadingTrim": "NONE",
+            "listSpacing": 0,
+            "hangingPunctuation": false,
+            "hangingList": false
+          }
+        },
+        "tip": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent",
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "mask": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=rate, :state=focus",
+      "configuration": {
+        ":state": "focus"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "brand-logo",
+            "rate",
+            "tip",
+            "focus"
+          ],
+          "styles": {
+            "itemReverseZIndex": true
+          }
+        },
+        "tip": {
+          "parent": "focus",
+          "styles": {
+            "rotation": 0,
+            "fills": "colorModes/wel/sem/color/focus/outline",
+            "height": 4.28,
+            "x": 25,
+            "y": 34,
+            "layoutPositioning": "ABSOLUTE",
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "focus": {
+          "parent": "root"
+        },
+        "left": {
+          "parent": "focus"
+        },
+        "right": {
+          "parent": "focus"
+        },
+        "top": {
+          "parent": "focus"
+        }
+      }
+    },
+    {
+      "name": "type=rate, :state=unavailable",
+      "configuration": {
+        ":state": "unavailable"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "icon",
+            "tip"
+          ],
+          "styles": {
+            "fills": "colorModes/wel/sem/color/inverse",
+            "cornerRadius": "radius/wel/sem/borderRadius/sm",
+            "width": 32,
+            "counterAxisAlignItems": "CENTER",
+            "layoutMode": "VERTICAL",
+            "strokes": "colorModes/wel/sem/color/on-inverse",
+            "strokeWeight": "borders/wel/sem/borderWidth/default",
+            "itemSpacing": 0,
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/2xs"
+          }
+        },
+        "icon": {
+          "parent": "root"
+        },
+        "tip": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/inverse",
+            "strokes": "colorModes/wel/sem/color/on-inverse"
+          }
+        },
+        "mask": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/inverse"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=rate, :state=unavailable-hover",
+      "configuration": {
+        ":state": "unavailable-hover"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "icon",
+            "tip"
+          ],
+          "styles": {
+            "fills": "colorModes/wel/sem/color/hover/inverse",
+            "cornerRadius": "radius/wel/sem/borderRadius/sm",
+            "width": 32,
+            "counterAxisAlignItems": "CENTER",
+            "layoutMode": "VERTICAL",
+            "strokes": "colorModes/wel/sem/color/on-inverse",
+            "strokeWeight": "borders/wel/sem/borderWidth/default",
+            "itemSpacing": 0,
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/2xs"
+          }
+        },
+        "icon": {
+          "parent": "root"
+        },
+        "tip": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/hover/inverse",
+            "strokes": "colorModes/wel/sem/color/on-inverse"
+          }
+        },
+        "mask": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/hover/inverse"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=rate-current, :state=default",
+      "configuration": {
+        "type": "rate-current"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary",
+            "primaryAxisAlignItems": "CENTER",
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "rate": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-primary",
+            "textStyleId": "title-03"
+          }
+        },
+        "tip": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary"
+          }
+        },
+        "mask": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=rate-seen, :state=default",
+      "configuration": {
+        "type": "rate-seen"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary-container-hi"
+          }
+        },
+        "rate": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-primary-container"
+          }
+        },
+        "tip": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary-container-hi"
+          }
+        },
+        "mask": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary-container-hi"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=icon, :state=default",
+      "configuration": {
+        "type": "icon"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "icon",
+            "tip"
+          ],
+          "styles": {
+            "cornerRadius": "radius/wel/sem/borderRadius/sm",
+            "width": 32,
+            "counterAxisAlignItems": "CENTER",
+            "layoutMode": "VERTICAL",
+            "strokeWeight": "borders/wel/sem/borderWidth/default",
+            "itemSpacing": 0,
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/2xs"
+          }
+        },
+        "icon": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": "type=brand, :state=default",
+      "configuration": {
+        "type": "brand"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "icon",
+            "tip"
+          ],
+          "styles": {
+            "cornerRadius": "radius/wel/sem/borderRadius/sm",
+            "width": 32,
+            "counterAxisAlignItems": "CENTER",
+            "layoutMode": "VERTICAL",
+            "strokeWeight": "borders/wel/sem/borderWidth/default",
+            "itemSpacing": 0,
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/2xs"
+          }
+        },
+        "icon": {
+          "parent": "root",
+          "propConfigurations": {
+            "display": "icon-color"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=brand-seen, :state=default",
+      "configuration": {
+        "type": "brand-seen"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "icon",
+            "tip"
+          ],
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary-container-hi",
+            "cornerRadius": "radius/wel/sem/borderRadius/sm",
+            "width": 32,
+            "counterAxisAlignItems": "CENTER",
+            "layoutMode": "VERTICAL",
+            "strokeWeight": "borders/wel/sem/borderWidth/default",
+            "itemSpacing": 0,
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/2xs",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/2xs"
+          }
+        },
+        "icon": {
+          "parent": "root",
+          "propConfigurations": {
+            "display": "icon-color"
+          }
+        },
+        "tip": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary-container-hi"
+          }
+        },
+        "mask": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary-container-hi"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=small, :state=default",
+      "configuration": {
+        "type": "small"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "bg",
+            "vector"
+          ],
+          "styles": {
+            "fills": null,
+            "cornerRadius": 0,
+            "width": 16,
+            "height": 18,
+            "layoutMode": "NONE",
+            "strokes": null,
+            "strokeWeight": null,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0
+          }
+        },
+        "bg": {
+          "parent": "root"
+        },
+        "vector": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": "type=cluster, :state=default",
+      "configuration": {
+        "type": "cluster"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "vector"
+          ],
+          "styles": {
+            "fills": null,
+            "cornerRadius": 0,
+            "width": 16,
+            "height": 16,
+            "layoutMode": "NONE",
+            "strokes": null,
+            "strokeWeight": null,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0
+          }
+        },
+        "vector": {
+          "parent": "root",
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary",
+            "height": 16,
+            "strokes": "colorModes/wel/sem/color/on-primary",
+            "strokeWeight": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "type=search-area-center, :state=default",
+      "configuration": {
+        "type": "search-area-center"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "vector"
+          ],
+          "styles": {
+            "fills": null,
+            "cornerRadius": 0,
+            "width": 24,
+            "height": 27,
+            "layoutMode": "NONE",
+            "strokes": null,
+            "strokeWeight": null,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0
+          }
+        },
+        "vector": {
+          "parent": "root",
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent",
+            "width": 24,
+            "height": 26.59,
+            "strokes": "colorModes/wel/sem/color/on-accent",
+            "strokeWeight": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "type=offer, :state=default",
+      "configuration": {
+        "type": "offer"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/offer",
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "rate": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-offer"
+          }
+        },
+        "tip": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/offer",
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "mask": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/offer"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=offer-current, :state=default",
+      "configuration": {
+        "type": "offer-current"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/offer",
+            "primaryAxisAlignItems": "CENTER",
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "rate": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-offer",
+            "textStyleId": "title-03"
+          }
+        },
+        "tip": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/offer",
+            "strokes": "colorModes/wel/sem/color/offer"
+          }
+        },
+        "mask": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/offer"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

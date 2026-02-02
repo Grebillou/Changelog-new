@@ -1,0 +1,86 @@
+{
+  "title": "contentopen",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "slot": {
+      "type": "slot"
+    },
+    "here-is-the-place-for-content-paragraphs-and-listingslisting-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore-magnaaliqua-ut-enid-minim-veniam-quis-nostrud-exercitation-ullamco-laboris-nisi-ut-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore": {
+      "type": "text",
+      "detectedIn": "state=text filed"
+    }
+  },
+  "props": {
+    "state": {
+      "type": "string",
+      "default": "slot",
+      "enum": [
+        "slot",
+        "text filed"
+      ]
+    }
+  },
+  "default": {
+    "name": "state=slot",
+    "elements": {
+      "root": {
+        "children": [
+          "slot"
+        ],
+        "styles": {
+          "width": 257,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 10,
+          "paddingRight": 32
+        }
+      },
+      "slot": {
+        "parent": "root",
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "description": "true"
+        }
+      },
+      "here-is-the-place-for-content-paragraphs-and-listingslisting-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore-magnaaliqua-ut-enid-minim-veniam-quis-nostrud-exercitation-ullamco-laboris-nisi-ut-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "fontSize": 14,
+          "fontFamily": "Roboto",
+          "fontWeight": "Regular",
+          "lineHeight": 20,
+          "textAlignVertical": "CENTER"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "state=text filed",
+      "configuration": {
+        "state": "text filed"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "here-is-the-place-for-content-paragraphs-and-listingslisting-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore-magnaaliqua-ut-enid-minim-veniam-quis-nostrud-exercitation-ullamco-laboris-nisi-ut-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore"
+          ],
+          "styles": {
+            "width": 343
+          }
+        },
+        "here-is-the-place-for-content-paragraphs-and-listingslisting-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore-magnaaliqua-ut-enid-minim-veniam-quis-nostrud-exercitation-ullamco-laboris-nisi-ut-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

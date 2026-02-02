@@ -1,0 +1,187 @@
+{
+  "title": "webrating-tripadvisor",
+  "anatomy": {
+    "40": {
+      "type": "text"
+    },
+    "root": {
+      "type": "container"
+    },
+    "uitripadvisor24-1": {
+      "type": "instance",
+      "instanceOf": "socialtripadvisor-24"
+    },
+    "dots": {
+      "type": "container"
+    },
+    "baserating-user-dots": {
+      "type": "instance",
+      "instanceOf": "baserating-user-dots"
+    },
+    "reviews-1855": {
+      "type": "text"
+    },
+    "howl": {
+      "type": "vector",
+      "detectedIn": "size=sm"
+    },
+    "rate": {
+      "type": "text",
+      "detectedIn": "size=sm"
+    },
+    "reviews": {
+      "type": "text",
+      "detectedIn": "size=sm"
+    }
+  },
+  "props": {
+    "size": {
+      "type": "string",
+      "default": "md",
+      "enum": [
+        "md",
+        "sm"
+      ]
+    }
+  },
+  "default": {
+    "name": "size=md",
+    "elements": {
+      "40": {
+        "parent": "root",
+        "styles": {
+          "fills": "#3E3D48",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "fontSize": 14,
+          "fontFamily": "Roboto",
+          "fontWeight": "Regular",
+          "lineHeight": 20
+        }
+      },
+      "root": {
+        "children": [
+          "40",
+          "uitripadvisor24-1",
+          "dots",
+          "reviews-1855"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xs"
+        }
+      },
+      "uitripadvisor24-1": {
+        "parent": "root",
+        "styles": {
+          "width": 24,
+          "height": 24
+        }
+      },
+      "dots": {
+        "parent": "root",
+        "children": [
+          "baserating-user-dots",
+          "baserating-user-dots",
+          "baserating-user-dots",
+          "baserating-user-dots",
+          "baserating-user-dots"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 2
+        }
+      },
+      "baserating-user-dots": {
+        "parent": "dots",
+        "styles": {
+          "width": 12,
+          "height": 12
+        },
+        "propConfigurations": {
+          "state": "empty",
+          "brand": "tripadvisor",
+          "version": "new"
+        }
+      },
+      "reviews-1855": {
+        "parent": "root",
+        "styles": {
+          "fills": "#1264A3",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "fontSize": 14,
+          "fontFamily": "Roboto",
+          "fontWeight": "Regular",
+          "lineHeight": 20
+        }
+      },
+      "howl": {
+        "styles": {
+          "fills": "#000000",
+          "width": 16,
+          "height": 10
+        }
+      },
+      "rate": {
+        "styles": {
+          "fills": "#3E3D48",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "fontSize": 12,
+          "fontFamily": "Roboto",
+          "fontWeight": "Medium",
+          "lineHeight": 16
+        }
+      },
+      "reviews": {
+        "styles": {
+          "fills": "#3E3D48",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "fontSize": 12,
+          "fontFamily": "Roboto",
+          "fontWeight": "Regular",
+          "lineHeight": 16
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "size=sm",
+      "configuration": {
+        "size": "sm"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "howl",
+            "dots",
+            "rate",
+            "reviews"
+          ]
+        },
+        "howl": {
+          "parent": "root"
+        },
+        "dots": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/3xs"
+          }
+        },
+        "rate": {
+          "parent": "root"
+        },
+        "reviews": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

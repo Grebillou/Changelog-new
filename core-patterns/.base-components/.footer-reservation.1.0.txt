@@ -1,0 +1,130 @@
+{
+  "title": ".footer-reservation",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "phone-number": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "webcall-center": {
+      "type": "instance",
+      "detectedIn": "type=special rate",
+      "instanceOf": "webcall-center"
+    }
+  },
+  "props": {
+    "type": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "special rate"
+      ]
+    }
+  },
+  "default": {
+    "name": "type=default",
+    "elements": {
+      "root": {
+        "children": [
+          "title",
+          "phone-number"
+        ],
+        "styles": {
+          "width": 334,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+        }
+      },
+      "title": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-01"
+        }
+      },
+      "phone-number": {
+        "parent": "phone-number",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-03"
+        }
+      },
+      "description": {
+        "parent": "phone-number",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-01"
+        }
+      },
+      "webcall-center": {
+        "styles": {
+          "fills": "#FFFFFF",
+          "layoutSizingVertical": "HUG",
+          "width": 258
+        },
+        "propConfigurations": {
+          "border": "false",
+          "variant": "overcharged",
+          "display": "inline"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "type=special rate",
+      "configuration": {
+        "type": "special rate"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "title",
+            "webcall-center"
+          ],
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/lg"
+          }
+        },
+        "webcall-center": {
+          "parent": "root",
+          "propConfigurations": {
+            "border": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-05T15:10:57.172Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "14318:74564",
+      "nodeId": "14318:74899"
+    }
+  }
+}

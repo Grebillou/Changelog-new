@@ -1,0 +1,464 @@
+{
+  "title": "webmodal",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "header": {
+      "type": "instance",
+      "instanceOf": "baseheader"
+    },
+    "content": {
+      "type": "instance",
+      "instanceOf": "basecontent"
+    },
+    "footer": {
+      "type": "container"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    },
+    "webbutton-icon": {
+      "type": "instance",
+      "detectedIn": "breakpoint=mobile (320-767), type=slot",
+      "instanceOf": "webbutton-icon"
+    },
+    "modal": {
+      "type": "container",
+      "detectedIn": "breakpoint=tablet (768-1023), type=action"
+    },
+    "baseheader": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023), type=action",
+      "instanceOf": "baseheader"
+    }
+  },
+  "props": {
+    "buttons": {
+      "type": "boolean",
+      "default": true
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    },
+    "type": {
+      "type": "string",
+      "default": "action",
+      "enum": [
+        "action",
+        "information",
+        "slot"
+      ]
+    },
+    "button-2": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767), type=action",
+    "elements": {
+      "root": {
+        "children": [
+          "header",
+          "content",
+          "footer"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface",
+          "width": 375,
+          "height": 667,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "paddingLeft": "breakpoints/wel/sem/spacingDynamic/inset/xl",
+          "paddingRight": "breakpoints/wel/sem/spacingDynamic/inset/xl",
+          "paddingTop": "breakpoints/wel/sem/spacingDynamic/inset/xl",
+          "paddingBottom": "breakpoints/wel/sem/spacingDynamic/inset/xl"
+        }
+      },
+      "header": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "back": "false",
+          "title": "true",
+          "close": "true",
+          "condensed": "false"
+        }
+      },
+      "content": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingVertical": "HUG",
+          "width": 343
+        },
+        "propConfigurations": {
+          "custom": "15458567973",
+          "type": "custom"
+        }
+      },
+      "footer": {
+        "parent": "root",
+        "children": [
+          "webbutton",
+          "webbutton"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/md",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/scale/3xl"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/buttons"
+          }
+        }
+      },
+      "webbutton": {
+        "parent": "footer",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "right-icon": "false",
+          "left-icon": "false",
+          "label": "button-label",
+          "size": "md",
+          "function": "tertiary",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/-> button-2"
+          }
+        }
+      },
+      "webbutton-icon": {
+        "styles": {
+          "opacity": 0.9,
+          "fills": "colorModes/wel/sem/color/surface",
+          "x": 327,
+          "y": 16,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propConfigurations": {
+          "icon": "161764143257",
+          "size": "xs",
+          "function": "tertiary",
+          "state": "default"
+        }
+      },
+      "modal": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface",
+          "cornerRadius": "radius/wel/sem/borderRadius/sm",
+          "width": 640,
+          "minWidth": 640,
+          "maxWidth": 1280,
+          "counterAxisAlignItems": "MAX",
+          "layoutMode": "VERTICAL",
+          "layoutSizingVertical": "HUG",
+          "paddingLeft": "breakpoints/wel/sem/spacingDynamic/inset/xl",
+          "paddingRight": "breakpoints/wel/sem/spacingDynamic/inset/xl",
+          "paddingTop": "breakpoints/wel/sem/spacingDynamic/inset/xl",
+          "paddingBottom": "breakpoints/wel/sem/spacingDynamic/inset/xl"
+        }
+      },
+      "baseheader": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "back": "false",
+          "title": "true",
+          "close": "true",
+          "condensed": "false"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=mobile (320-767), type=information",
+      "configuration": {
+        "type": "information"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "header",
+            "content"
+          ],
+          "styles": {
+            "paddingBottom": 0
+          }
+        },
+        "header": {
+          "propConfigurations": {
+            "back": "false"
+          }
+        },
+        "content": {
+          "styles": {
+            "layoutSizingVertical": "FILL"
+          }
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=mobile (320-767), type=slot",
+      "configuration": {
+        "type": "slot"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "content",
+            "webbutton-icon"
+          ],
+          "styles": {
+            "counterAxisAlignItems": "MIN",
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0
+          }
+        },
+        "content": {
+          "styles": {
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "FILL"
+          }
+        },
+        "webbutton-icon": {
+          "parent": "root"
+        },
+        "header": {
+          "propConfigurations": {
+            "back": "false"
+          }
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=tablet (768-1023), type=action",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "modal"
+          ],
+          "styles": {
+            "fills": "colorModes/wel/sem/color/overlay-hi",
+            "width": 768,
+            "height": 1024,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/lg",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/pinchVertical/lg"
+          }
+        },
+        "modal": {
+          "parent": "root"
+        },
+        "baseheader": {
+          "parent": "modal",
+          "propConfigurations": {
+            "back": "false"
+          }
+        },
+        "content": {
+          "parent": "modal",
+          "styles": {
+            "layoutSizingHorizontal": "FILL"
+          }
+        },
+        "footer": {
+          "parent": "modal",
+          "styles": {
+            "primaryAxisAlignItems": "MAX",
+            "counterAxisAlignItems": "MAX",
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/scale/6xl"
+          }
+        },
+        "webbutton": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary",
+            "layoutSizingHorizontal": "HUG"
+          },
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false",
+            "function": "secondary"
+          },
+          "propReferences": {
+            "visible": null
+          }
+        },
+        "header": {
+          "propConfigurations": {
+            "back": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279), type=action",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "modal"
+          ],
+          "styles": {
+            "fills": "colorModes/wel/sem/color/overlay-hi",
+            "width": 1024,
+            "height": 768,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/lg",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/pinchVertical/lg"
+          }
+        },
+        "modal": {
+          "parent": "root"
+        },
+        "baseheader": {
+          "parent": "modal",
+          "propConfigurations": {
+            "back": "false"
+          }
+        },
+        "content": {
+          "parent": "modal"
+        },
+        "footer": {
+          "parent": "modal",
+          "styles": {
+            "primaryAxisAlignItems": "MAX",
+            "counterAxisAlignItems": "MAX",
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/scale/6xl"
+          }
+        },
+        "webbutton": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary",
+            "layoutSizingHorizontal": "HUG"
+          },
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false",
+            "function": "secondary"
+          },
+          "propReferences": {
+            "visible": null
+          }
+        },
+        "header": {
+          "propConfigurations": {
+            "back": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-md (1280-1439), type=action",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "modal"
+          ],
+          "styles": {
+            "fills": "colorModes/wel/sem/color/overlay-hi",
+            "width": 1340,
+            "height": 800,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/lg",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/pinchVertical/lg"
+          }
+        },
+        "modal": {
+          "parent": "root"
+        },
+        "baseheader": {
+          "parent": "modal",
+          "propConfigurations": {
+            "back": "false"
+          }
+        },
+        "content": {
+          "parent": "modal"
+        },
+        "footer": {
+          "parent": "modal",
+          "styles": {
+            "primaryAxisAlignItems": "MAX",
+            "counterAxisAlignItems": "MAX",
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/scale/6xl"
+          }
+        },
+        "webbutton": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary",
+            "layoutSizingHorizontal": "HUG"
+          },
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false",
+            "function": "secondary"
+          },
+          "propReferences": {
+            "visible": null
+          }
+        },
+        "header": {
+          "propConfigurations": {
+            "back": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

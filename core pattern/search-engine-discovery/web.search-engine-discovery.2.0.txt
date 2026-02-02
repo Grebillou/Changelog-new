@@ -1,0 +1,165 @@
+{
+  "title": "💠 web.search-engine-discovery",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "search-engine": {
+      "type": "instance",
+      "instanceOf": "search-engine"
+    }
+  },
+  "props": {
+    "display": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "condensed"
+      ]
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "desktop-md (1280-1439)",
+      "enum": [
+        "desktop-md (1280-1439)",
+        "desktop-sm (1024-1279)",
+        "tablet (768-1023)",
+        "mobile (320-767)"
+      ]
+    }
+  },
+  "default": {
+    "name": "display=default, breakpoint=desktop-md (1280-1439)",
+    "elements": {
+      "root": {
+        "children": [
+          "search-engine"
+        ],
+        "styles": {
+          "minWidth": 1152,
+          "maxWidth": 1312,
+          "primaryAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "search-engine": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface",
+          "effectStyleId": "default-bottom",
+          "layoutSizingHorizontal": "FILL",
+          "height": 72
+        },
+        "propConfigurations": {
+          "special-rates": "true",
+          "room": "true",
+          "date-picker": "true",
+          "type": "search",
+          "display": "default",
+          "breakpoint": "desktop-md-1280-1439"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "display=default, breakpoint=desktop-sm (1024-1279)",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 960,
+            "minWidth": 960,
+            "maxWidth": null
+          }
+        },
+        "search-engine": {
+          "styles": {
+            "layoutSizingVertical": "HUG"
+          },
+          "propConfigurations": {
+            "breakpoint": "desktop-sm-1024-1279"
+          }
+        }
+      }
+    },
+    {
+      "name": "display=default, breakpoint=tablet (768-1023)",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 704,
+            "minWidth": 704,
+            "maxWidth": 1023
+          }
+        },
+        "search-engine": {
+          "propConfigurations": {
+            "breakpoint": "tablet-768-1023"
+          }
+        }
+      }
+    },
+    {
+      "name": "display=default, breakpoint=mobile (320-767)",
+      "configuration": {
+        "breakpoint": "mobile (320-767)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 343,
+            "minWidth": 288,
+            "maxWidth": 735
+          }
+        },
+        "search-engine": {
+          "propConfigurations": {
+            "breakpoint": "mobile-320-767"
+          }
+        }
+      }
+    },
+    {
+      "name": "display=condensed, breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "display": "condensed"
+      },
+      "elements": {
+        "search-engine": {
+          "styles": {
+            "layoutSizingVertical": "HUG"
+          },
+          "propConfigurations": {
+            "special-rates": "true",
+            "display": "condensed"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-05T15:42:09.096Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "11182:1878",
+      "nodeId": "11035:113683"
+    }
+  }
+}

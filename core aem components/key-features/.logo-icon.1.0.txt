@@ -1,0 +1,67 @@
+{
+  "title": "logo-icon",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "vector": {
+      "type": "vector"
+    }
+  },
+  "props": {
+    "color": {
+      "type": "string",
+      "default": "white",
+      "enum": [
+        "white",
+        "color"
+      ]
+    }
+  },
+  "default": {
+    "name": "color=white",
+    "elements": {
+      "root": {
+        "children": [
+          "vector"
+        ],
+        "styles": {
+          "width": 40,
+          "height": 40,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 10,
+          "paddingLeft": 2,
+          "paddingRight": 2,
+          "paddingTop": 2,
+          "paddingBottom": 2
+        }
+      },
+      "vector": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-inverse",
+          "width": 36,
+          "height": 21
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "color=color",
+      "configuration": {
+        "color": "color"
+      },
+      "elements": {
+        "vector": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-primary-container"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

@@ -1,0 +1,157 @@
+{
+  "title": "phone-country",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "country-flag": {
+      "type": "instance",
+      "instanceOf": "country-flag"
+    },
+    "dropdown-section": {
+      "type": "container"
+    },
+    "country-code": {
+      "type": "text"
+    },
+    "chevron-down-18": {
+      "type": "instance",
+      "instanceOf": "chevron-down-18"
+    },
+    "chevron-up-18": {
+      "type": "instance",
+      "detectedIn": ":state=default, open=True",
+      "instanceOf": "chevron-up-18"
+    }
+  },
+  "props": {
+    "open": {
+      "type": "boolean",
+      "default": false
+    },
+    "country-code": {
+      "type": "string",
+      "default": "FR"
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "disabled"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default, open=False",
+    "elements": {
+      "root": {
+        "children": [
+          "country-flag",
+          "dropdown-section"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "height": 48,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/outline-hi",
+          "strokeWeight": "borders/wel/sem/borderWidth/default",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xs",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v",
+          "topLeftRadius": "radius/wel/sem/borderRadius/sm",
+          "bottomLeftRadius": "radius/wel/sem/borderRadius/sm"
+        }
+      },
+      "country-flag": {
+        "parent": "root",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        }
+      },
+      "dropdown-section": {
+        "parent": "root",
+        "children": [
+          "country-code",
+          "chevron-down-18"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "country-code": {
+        "parent": "dropdown-section",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "input-regular-03"
+        },
+        "propReferences": {
+          "characters": {
+            "$ref": "#/props/country code"
+          }
+        }
+      },
+      "chevron-down-18": {
+        "parent": "dropdown-section",
+        "styles": {
+          "width": 18,
+          "height": 18
+        }
+      },
+      "chevron-up-18": {
+        "styles": {
+          "width": 18,
+          "height": 18
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=default, open=True",
+      "configuration": {
+        "open": true
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/focus",
+            "strokeWeight": "borders/wel/sem/borderWidth/strong"
+          }
+        },
+        "dropdown-section": {
+          "children": [
+            "country-code",
+            "chevron-up-18"
+          ]
+        },
+        "chevron-up-18": {
+          "parent": "dropdown-section"
+        }
+      }
+    },
+    {
+      "name": ":state=disabled, open=False",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "opacity": 0.38
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

@@ -1,0 +1,113 @@
+{
+  "title": "🧰 logo-brand",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "fairmont": {
+      "type": "vector"
+    },
+    "vector": {
+      "type": "vector",
+      "detectedIn": "breakpoint=—, display=navigation-bar-icon"
+    }
+  },
+  "props": {
+    "breakpoint": {
+      "type": "string",
+      "default": "—",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop (1024+)",
+        "—"
+      ]
+    },
+    "display": {
+      "type": "string",
+      "default": "navigation-bar-full",
+      "enum": [
+        "footer",
+        "navigation-bar-full",
+        "navigation-bar-icon"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=—, display=navigation-bar-full",
+    "elements": {
+      "root": {
+        "children": [
+          "fairmont"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "fairmont": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/brandLogos",
+          "width": 129.65,
+          "height": 40
+        }
+      },
+      "vector": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/brandLogos",
+          "width": 58.09,
+          "height": 40
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=—, display=navigation-bar-icon",
+      "configuration": {
+        "display": "navigation-bar-icon"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "vector"
+          ]
+        },
+        "vector": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [
+    {
+      "display": "footer"
+    },
+    {
+      "breakpoint": "mobile (320-767)"
+    },
+    {
+      "breakpoint": "tablet (768-1023)"
+    },
+    {
+      "breakpoint": "desktop (1024+)"
+    }
+  ],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-08T12:36:55.321Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "2187:10836",
+      "nodeId": "2054:80135"
+    }
+  }
+}

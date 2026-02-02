@@ -1,0 +1,416 @@
+{
+  "title": "aemfaq",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "questions": {
+      "type": "container"
+    },
+    "accordions": {
+      "type": "container"
+    },
+    "webaccordion": {
+      "type": "instance",
+      "instanceOf": "webaccordion"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    },
+    "weblink": {
+      "type": "instance",
+      "instanceOf": "weblink"
+    },
+    "content": {
+      "type": "container",
+      "detectedIn": "breakpoint=tablet (768-1023), display=stack"
+    },
+    "col": {
+      "type": "container",
+      "detectedIn": "breakpoint=tablet (768-1023), display=stack"
+    }
+  },
+  "props": {
+    "link": {
+      "type": "boolean",
+      "default": true
+    },
+    "button": {
+      "type": "boolean",
+      "default": true
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    },
+    "display": {
+      "type": "string",
+      "default": "stack",
+      "enum": [
+        "stack",
+        "inline"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767), display=stack",
+    "elements": {
+      "root": {
+        "children": [
+          "wrapper"
+        ],
+        "styles": {
+          "width": 375,
+          "minWidth": 320,
+          "maxWidth": 767,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter",
+          "paddingLeft": "breakpoints/wel/sem/sizing/grid/margins",
+          "paddingRight": "breakpoints/wel/sem/sizing/grid/margins"
+        }
+      },
+      "wrapper": {
+        "parent": "root",
+        "children": [
+          "title",
+          "questions"
+        ],
+        "styles": {
+          "minWidth": 288,
+          "maxWidth": 735,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/withinSection/md"
+        }
+      },
+      "title": {
+        "parent": "wrapper",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "display-03"
+        }
+      },
+      "questions": {
+        "parent": "wrapper",
+        "children": [
+          "accordions",
+          "webbutton",
+          "weblink"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/sm"
+        }
+      },
+      "accordions": {
+        "parent": "questions",
+        "children": [
+          "webaccordion",
+          "webaccordion",
+          "webaccordion",
+          "webaccordion",
+          "webaccordion"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "webaccordion": {
+        "parent": "accordions",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "appendix": "true",
+          "emphasis": "default",
+          "state": "default"
+        }
+      },
+      "webbutton": {
+        "parent": "questions",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "18234176753",
+          "right-icon": "18234176753",
+          "label": "see-all-questions",
+          "size": "md",
+          "function": "tertiary",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/button"
+          }
+        }
+      },
+      "weblink": {
+        "parent": "questions",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "label": "link-label",
+          "left-icon": "false",
+          "right-icon": "true",
+          "variant": "icon",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/link"
+          }
+        }
+      },
+      "content": {
+        "styles": {
+          "minWidth": 460,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+        }
+      },
+      "col": {
+        "styles": {
+          "minWidth": 37,
+          "maxWidth": 58,
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=tablet (768-1023), display=stack",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 768,
+            "minWidth": 768,
+            "maxWidth": 1023,
+            "itemSpacing": 0
+          }
+        },
+        "wrapper": {
+          "children": [
+            "content",
+            "col",
+            "col",
+            "col",
+            "col"
+          ],
+          "styles": {
+            "minWidth": null,
+            "maxWidth": null,
+            "counterAxisAlignItems": "CENTER",
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "content": {
+          "parent": "wrapper"
+        },
+        "title": {
+          "parent": "content"
+        },
+        "questions": {
+          "parent": "content",
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/lg"
+          }
+        },
+        "webbutton": {
+          "styles": {
+            "layoutSizingHorizontal": "HUG"
+          },
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        },
+        "weblink": {
+          "propConfigurations": {
+            "left-icon": "false"
+          }
+        },
+        "col": {
+          "parent": "wrapper"
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279), display=stack",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1024,
+            "minWidth": 1024,
+            "maxWidth": 1279,
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": 0
+          }
+        },
+        "wrapper": {
+          "children": [
+            "content",
+            "col",
+            "col",
+            "col",
+            "col"
+          ],
+          "styles": {
+            "minWidth": null,
+            "maxWidth": null,
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "content": {
+          "parent": "wrapper",
+          "styles": {
+            "minWidth": 632,
+            "maxWidth": 802,
+            "itemSpacing": 56
+          }
+        },
+        "title": {
+          "parent": "content"
+        },
+        "questions": {
+          "parent": "content",
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/lg"
+          }
+        },
+        "webbutton": {
+          "styles": {
+            "layoutSizingHorizontal": "HUG"
+          },
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        },
+        "weblink": {
+          "propConfigurations": {
+            "left-icon": "false"
+          }
+        },
+        "col": {
+          "parent": "wrapper",
+          "styles": {
+            "minWidth": 58
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-md (1280-1439), display=stack",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1280,
+            "minWidth": 1280,
+            "maxWidth": 1440,
+            "counterAxisAlignItems": "CENTER",
+            "itemSpacing": 0
+          }
+        },
+        "wrapper": {
+          "children": [
+            "content",
+            "col",
+            "col",
+            "col",
+            "col"
+          ],
+          "styles": {
+            "minWidth": null,
+            "maxWidth": 1311,
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "content": {
+          "parent": "wrapper",
+          "styles": {
+            "minWidth": 760,
+            "maxWidth": 867,
+            "itemSpacing": 56
+          }
+        },
+        "title": {
+          "parent": "content"
+        },
+        "questions": {
+          "parent": "content",
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/lg"
+          }
+        },
+        "webbutton": {
+          "styles": {
+            "layoutSizingHorizontal": "HUG"
+          },
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        },
+        "weblink": {
+          "propConfigurations": {
+            "left-icon": "false"
+          }
+        },
+        "col": {
+          "parent": "wrapper",
+          "styles": {
+            "minWidth": 74,
+            "maxWidth": 74
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": [
+    {
+      "display": "inline"
+    }
+  ]
+}

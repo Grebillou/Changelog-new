@@ -1,0 +1,150 @@
+{
+  "title": ".content.input-text",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "input-text": {
+      "type": "text",
+      "detectedIn": ":state=typing"
+    }
+  },
+  "props": {
+    "input": {
+      "type": "string",
+      "default": "input text"
+    },
+    "placeholder": {
+      "type": "string",
+      "default": "placeholder text"
+    },
+    "typing": {
+      "type": "string",
+      "default": "input text typ|"
+    },
+    "state": {
+      "type": "string",
+      "default": "empty",
+      "enum": [
+        "empty",
+        "typing",
+        "input",
+        "placeholder"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=empty",
+    "elements": {
+      "root": {
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8
+        }
+      },
+      "input-text": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "input-02"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/-> typing"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=typing",
+      "configuration": {
+        ":state": "typing"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "input-text"
+          ],
+          "styles": {
+            "itemSpacing": 0
+          }
+        },
+        "input-text": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": ":state=input",
+      "configuration": {
+        ":state": "input"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "input-text"
+          ],
+          "styles": {
+            "itemSpacing": 0
+          }
+        },
+        "input-text": {
+          "parent": "root",
+          "propReferences": {
+            "content": {
+              "$ref": "#/props/-> input"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=placeholder",
+      "configuration": {
+        ":state": "placeholder"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "input-text"
+          ],
+          "styles": {
+            "itemSpacing": 0
+          }
+        },
+        "input-text": {
+          "parent": "root",
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-surface-low"
+          },
+          "propReferences": {
+            "content": {
+              "$ref": "#/props/-> placeholder"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T16:32:00.682Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "51626:119457",
+      "nodeId": "67054:355386"
+    }
+  }
+}

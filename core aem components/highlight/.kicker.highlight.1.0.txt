@@ -1,0 +1,220 @@
+{
+  "title": "kickerhighlight",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "webbadge": {
+      "type": "instance",
+      "instanceOf": "webbadge"
+    },
+    "kicker": {
+      "type": "text",
+      "detectedIn": "content=text"
+    },
+    "logo-1": {
+      "type": "instance",
+      "detectedIn": "content=logos",
+      "instanceOf": "poli-36"
+    },
+    "logo-2": {
+      "type": "instance",
+      "detectedIn": "content=logos",
+      "instanceOf": "paypal-36"
+    },
+    "logo-3": {
+      "type": "instance",
+      "detectedIn": "content=logos",
+      "instanceOf": "mastercard-36"
+    },
+    "logo": {
+      "type": "instance",
+      "detectedIn": "content=logos",
+      "instanceOf": "slot-horizontal1"
+    }
+  },
+  "props": {
+    "text": {
+      "type": "string",
+      "default": "Kicker"
+    },
+    "content": {
+      "type": "string",
+      "default": "badge",
+      "enum": [
+        "text",
+        "logos",
+        "badge"
+      ]
+    },
+    "more-logos": {
+      "type": "boolean",
+      "default": false
+    },
+    "logo-1": {
+      "type": "string",
+      "default": "2163:44934"
+    },
+    "logo-2": {
+      "type": "string",
+      "default": "7965:87428"
+    },
+    "logo-3": {
+      "type": "string",
+      "default": "7965:87438"
+    },
+    "logos": {
+      "type": "string",
+      "default": "159:3432"
+    }
+  },
+  "default": {
+    "name": "content=badge",
+    "elements": {
+      "root": {
+        "children": [
+          "webbadge"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL"
+        }
+      },
+      "webbadge": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary-container-low",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "right-icon": "false",
+          "left-icon": "true",
+          "label": "label",
+          "size": "md",
+          "function": "default",
+          "emphasis": "low",
+          "style": "filled"
+        }
+      },
+      "kicker": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-strong-01"
+        }
+      },
+      "logo-1": {
+        "styles": {
+          "width": 36,
+          "height": 36
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/logo 1"
+          }
+        }
+      },
+      "logo-2": {
+        "styles": {
+          "width": 36,
+          "height": 36
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/logo 2"
+          }
+        }
+      },
+      "logo-3": {
+        "styles": {
+          "width": 36,
+          "height": 36
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/logo 3"
+          }
+        }
+      },
+      "logo": {
+        "styles": {
+          "visible": false,
+          "layoutSizingHorizontal": "HUG",
+          "height": 48
+        },
+        "propConfigurations": {
+          "has-absolute": "false"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/more logos"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "content=text",
+      "configuration": {
+        "content": "text"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "kicker"
+          ],
+          "styles": {
+            "width": 343
+          }
+        },
+        "kicker": {
+          "parent": "root"
+        },
+        "webbadge": {
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "content=logos",
+      "configuration": {
+        "content": "logos"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "logo-1",
+            "logo-2",
+            "logo-3",
+            "logo"
+          ],
+          "styles": {
+            "itemSpacing": 4
+          }
+        },
+        "logo-1": {
+          "parent": "root"
+        },
+        "logo-2": {
+          "parent": "root"
+        },
+        "logo-3": {
+          "parent": "root"
+        },
+        "logo": {
+          "parent": "root"
+        },
+        "webbadge": {
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

@@ -1,0 +1,89 @@
+{
+  "title": "basecontent",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "swap-me": {
+      "type": "instance",
+      "instanceOf": "slot"
+    },
+    "text": {
+      "type": "text",
+      "detectedIn": "type=text"
+    }
+  },
+  "props": {
+    "type": {
+      "type": "string",
+      "default": "custom",
+      "enum": [
+        "custom",
+        "text"
+      ]
+    },
+    "custom": {
+      "type": "string",
+      "default": "154585:67973"
+    }
+  },
+  "default": {
+    "name": "type=custom",
+    "elements": {
+      "root": {
+        "children": [
+          "swap-me"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL"
+        }
+      },
+      "swap-me": {
+        "parent": "root",
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "description": "true"
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/-> custom"
+          }
+        }
+      },
+      "text": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "type=text",
+      "configuration": {
+        "type": "text"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "text"
+          ],
+          "styles": {
+            "primaryAxisAlignItems": "CENTER"
+          }
+        },
+        "text": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

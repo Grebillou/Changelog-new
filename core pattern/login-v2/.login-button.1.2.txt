@@ -1,0 +1,184 @@
+{
+  "title": "login-button",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    },
+    "webbutton-icon": {
+      "type": "instance",
+      "detectedIn": "content=icon, discreet=false, login=false, :state=default",
+      "instanceOf": "webbutton-icon"
+    }
+  },
+  "props": {
+    "content": {
+      "type": "string",
+      "default": "icon+label",
+      "enum": [
+        "icon",
+        "icon+label"
+      ]
+    },
+    "discreet": {
+      "type": "boolean",
+      "default": false
+    },
+    "login": {
+      "type": "boolean",
+      "default": false
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "pressed",
+        "focus"
+      ]
+    }
+  },
+  "default": {
+    "name": "content=icon+label, discreet=false, login=false, :state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "webbutton"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL"
+        }
+      },
+      "webbutton": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "1333975785",
+          "right-icon": "1333975809",
+          "label": "sign-in-sign-up",
+          "size": "md",
+          "function": "secondary",
+          "state": "default"
+        }
+      },
+      "webbutton-icon": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary"
+        },
+        "propConfigurations": {
+          "icon": "1333975785",
+          "size": "sm",
+          "function": "secondary",
+          "state": "default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "content=icon+label, discreet=false, login=false, :state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "webbutton": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/hover/primary"
+          },
+          "propConfigurations": {
+            "right-icon": "false",
+            "state": "hover"
+          }
+        }
+      }
+    },
+    {
+      "name": "content=icon+label, discreet=false, login=false, :state=pressed",
+      "configuration": {
+        ":state": "pressed"
+      },
+      "elements": {
+        "webbutton": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/pressed/primary"
+          },
+          "propConfigurations": {
+            "right-icon": "false",
+            "state": "pressed"
+          }
+        }
+      }
+    },
+    {
+      "name": "content=icon+label, discreet=false, login=false, :state=focus",
+      "configuration": {
+        ":state": "focus"
+      },
+      "elements": {
+        "webbutton": {
+          "propConfigurations": {
+            "right-icon": "false",
+            "state": "focus"
+          }
+        }
+      }
+    },
+    {
+      "name": "content=icon+label, discreet=true, login=false, :state=default",
+      "configuration": {
+        "discreet": true
+      },
+      "elements": {
+        "webbutton": {
+          "styles": {
+            "fills": null
+          },
+          "propConfigurations": {
+            "left-icon": "1333975809",
+            "right-icon": "false",
+            "function": "tertiary"
+          }
+        }
+      }
+    },
+    {
+      "name": "content=icon, discreet=false, login=false, :state=default",
+      "configuration": {
+        "content": "icon"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webbutton-icon"
+          ],
+          "styles": {
+            "width": 40,
+            "height": 40,
+            "layoutMode": "NONE"
+          }
+        },
+        "webbutton-icon": {
+          "parent": "root"
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": [
+    {
+      "login": true
+    }
+  ]
+}

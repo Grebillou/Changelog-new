@@ -1,0 +1,172 @@
+{
+  "title": "💠 web.pagination-condensed",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "webbutton-icon": {
+      "type": "instance",
+      "instanceOf": "webbutton-icon"
+    },
+    "counter": {
+      "type": "text"
+    }
+  },
+  "props": {
+    "step": {
+      "type": "string",
+      "default": "1 / 4"
+    },
+    "counter": {
+      "type": "boolean",
+      "default": true
+    },
+    "size": {
+      "type": "string",
+      "default": "md",
+      "enum": [
+        "sm",
+        "md"
+      ]
+    },
+    "align": {
+      "type": "string",
+      "default": "right",
+      "enum": [
+        "right",
+        "center",
+        "left"
+      ]
+    },
+    "loop": {
+      "type": "boolean",
+      "default": false,
+      "x-platform": {
+        "FIGMA": {
+          "type": "VARIANT"
+        }
+      }
+    }
+  },
+  "default": {
+    "name": "size=md, align=right, loop=false",
+    "elements": {
+      "root": {
+        "children": [
+          "webbutton-icon",
+          "counter",
+          "webbutton-icon"
+        ],
+        "styles": {
+          "width": 640,
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md"
+        }
+      },
+      "webbutton-icon": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "16373116540",
+          "size": "sm",
+          "function": "secondary",
+          "state": "default"
+        }
+      },
+      "counter": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02",
+          "textAlignHorizontal": "CENTER"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/counter"
+          },
+          "content": {
+            "$ref": "#/props/step"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "size=md, align=right, loop=true",
+      "configuration": {
+        "loop": true
+      }
+    },
+    {
+      "name": "size=md, align=center, loop=false",
+      "configuration": {
+        "align": "center"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "primaryAxisAlignItems": "CENTER"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=md, align=left, loop=false",
+      "configuration": {
+        "align": "left"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "primaryAxisAlignItems": "MIN"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=sm, align=right, loop=false",
+      "configuration": {
+        "size": "sm"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 343
+          }
+        },
+        "webbutton-icon": {
+          "propConfigurations": {
+            "size": "xs"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T18:29:32.274Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "3953:0",
+      "nodeId": "60151:240110"
+    }
+  }
+}

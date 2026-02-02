@@ -1,0 +1,100 @@
+{
+  "title": "heading-section-secondary-action",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "weblink": {
+      "type": "instance",
+      "instanceOf": "weblink"
+    },
+    "webbutton": {
+      "type": "instance",
+      "detectedIn": "type=button",
+      "instanceOf": "webbutton"
+    }
+  },
+  "props": {
+    "type": {
+      "type": "string",
+      "default": "link",
+      "enum": [
+        "button",
+        "link"
+      ]
+    }
+  },
+  "default": {
+    "name": "type=link",
+    "elements": {
+      "root": {
+        "children": [
+          "weblink"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inline/xs"
+        }
+      },
+      "weblink": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "label": "link-label",
+          "left-icon": "false",
+          "right-icon": "true",
+          "variant": "icon",
+          "state": "default"
+        }
+      },
+      "webbutton": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "right-icon": "false",
+          "left-icon": "false",
+          "label": "button-label",
+          "size": "md",
+          "function": "tertiary",
+          "state": "default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "type=button",
+      "configuration": {
+        "type": "button"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webbutton"
+          ],
+          "styles": {
+            "paddingTop": 0
+          }
+        },
+        "webbutton": {
+          "parent": "root",
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        },
+        "weblink": {
+          "propConfigurations": {
+            "left-icon": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

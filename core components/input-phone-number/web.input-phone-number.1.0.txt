@@ -1,0 +1,223 @@
+{
+  "title": "webinput-phone-number",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "webselect": {
+      "type": "instance",
+      "instanceOf": "webselect"
+    },
+    "phone": {
+      "type": "instance",
+      "instanceOf": "baseinput"
+    },
+    "wrapper": {
+      "type": "container",
+      "detectedIn": ":state=error"
+    },
+    "message": {
+      "type": "text",
+      "detectedIn": ":state=error"
+    }
+  },
+  "props": {
+    "message": {
+      "type": "string",
+      "default": "Your mobile number looks incorrect"
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "open",
+        "filled",
+        "success",
+        "disabled",
+        "error"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "webselect",
+          "phone"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "itemReverseZIndex": true
+        }
+      },
+      "webselect": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "label": "phone-number",
+          "assistive-text": "true",
+          "optional": "false",
+          "assist-txt": "select-your-country-and-enter-your-phone-number",
+          "message": "message",
+          "state": "filled"
+        }
+      },
+      "phone": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "16040482238",
+          "value": "placeholder-text",
+          "icon-action": "16040482095",
+          "size": "default"
+        }
+      },
+      "wrapper": {
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/stack/sm"
+        }
+      },
+      "message": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/danger",
+          "layoutSizingHorizontal": "FILL",
+          "textStyleId": "Remote, read only style",
+          "height": 16
+        },
+        "propReferences": {
+          "characters": {
+            "$ref": "#/props/message"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=open",
+      "configuration": {
+        ":state": "open"
+      },
+      "elements": {
+        "webselect": {
+          "propConfigurations": {
+            "optional": "false",
+            "state": "open"
+          }
+        },
+        "phone": {
+          "propConfigurations": {
+            "icon-action": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=filled",
+      "configuration": {
+        ":state": "filled"
+      },
+      "elements": {
+        "webselect": {
+          "propConfigurations": {
+            "optional": "false"
+          }
+        },
+        "phone": {
+          "propConfigurations": {
+            "value": "06-12-12-24-24",
+            "icon-action": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=success",
+      "configuration": {
+        ":state": "success"
+      },
+      "elements": {
+        "webselect": {
+          "propConfigurations": {
+            "optional": "false"
+          }
+        },
+        "phone": {
+          "propConfigurations": {
+            "value": "06-12-12-24-24",
+            "icon-action": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=disabled",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "webselect": {
+          "propConfigurations": {
+            "optional": "false"
+          }
+        },
+        "phone": {
+          "styles": {
+            "opacity": 0.38
+          },
+          "propConfigurations": {
+            "icon-action": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=error",
+      "configuration": {
+        ":state": "error"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webselect",
+            "phone",
+            "wrapper"
+          ]
+        },
+        "webselect": {
+          "propConfigurations": {
+            "optional": "false"
+          }
+        },
+        "phone": {
+          "propConfigurations": {
+            "value": "3211",
+            "icon-action": "false"
+          }
+        },
+        "wrapper": {
+          "parent": "root"
+        },
+        "message": {
+          "parent": "wrapper"
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

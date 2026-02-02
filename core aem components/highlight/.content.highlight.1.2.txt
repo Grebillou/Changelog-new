@@ -1,0 +1,296 @@
+{
+  "title": ".content.highlight",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "description": {
+      "type": "text"
+    },
+    "contenthighlight": {
+      "type": "instance",
+      "detectedIn": "variants=list+desc",
+      "instanceOf": "contenthighlight"
+    },
+    "aemlist-item-v3": {
+      "type": "instance",
+      "detectedIn": "variants=list",
+      "instanceOf": "aemlist-item-v3"
+    }
+  },
+  "props": {
+    "text": {
+      "type": "string",
+      "default": "Description 260 characters max, consectetur adipisicing elit, sed do eiusmod tempor incidunt ut labore et dolore magna. Maximus prius torti colim ipsum dolor sit amen conjecture, cour adipisicing elit, sed "
+    },
+    "variants": {
+      "type": "string",
+      "default": "desc",
+      "enum": [
+        "desc",
+        "list+desc",
+        "list",
+        "list-highlight",
+        "desc+list"
+      ]
+    },
+    "list-6": {
+      "type": "boolean",
+      "default": false
+    },
+    "list-1": {
+      "type": "boolean",
+      "default": true
+    },
+    "list-4": {
+      "type": "boolean",
+      "default": true
+    },
+    "list-5": {
+      "type": "boolean",
+      "default": false
+    },
+    "list-2": {
+      "type": "boolean",
+      "default": true
+    },
+    "list-3": {
+      "type": "boolean",
+      "default": true
+    },
+    "highlight-1": {
+      "type": "boolean",
+      "default": true
+    },
+    "highlight-4": {
+      "type": "boolean",
+      "default": true
+    },
+    "highlight-3": {
+      "type": "boolean",
+      "default": true
+    },
+    "highlight-2": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "variants=desc",
+    "elements": {
+      "root": {
+        "children": [
+          "description"
+        ],
+        "styles": {
+          "width": 322,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10
+        }
+      },
+      "description": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-01"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/text"
+          }
+        }
+      },
+      "contenthighlight": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "text": "description-260-characters-max-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incidunt-ut-labore-et-dolore-magna-maximus-prius-torti-colim-ipsum-dolor-sit-amen-conjecture-cour-adipisicing-elit-sed",
+          "highlight-3": "true",
+          "highlight-1": "true",
+          "highlight-4": "true",
+          "highlight-2": "true",
+          "list-6": "false",
+          "list-2": "true",
+          "list-5": "false",
+          "list-1": "true",
+          "list-4": "true",
+          "list-3": "true",
+          "variants": "list"
+        }
+      },
+      "aemlist-item-v3": {
+        "styles": {
+          "visible": false,
+          "layoutSizingVertical": "HUG",
+          "width": 768
+        },
+        "propConfigurations": {
+          "description": "true",
+          "subtitle": "true",
+          "icon-top": "true",
+          "link": "true",
+          "icon-left": "true",
+          "alignment": "left",
+          "content": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/list 6"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "variants=list+desc",
+      "configuration": {
+        "variants": "list+desc"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "contenthighlight",
+            "description"
+          ],
+          "styles": {
+            "layoutMode": "VERTICAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg"
+          }
+        },
+        "contenthighlight": {
+          "parent": "root",
+          "propConfigurations": {
+            "list-6": "false",
+            "list-5": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "variants=list",
+      "configuration": {
+        "variants": "list"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "aemlist-item-v3",
+            "aemlist-item-v3",
+            "aemlist-item-v3",
+            "aemlist-item-v3",
+            "aemlist-item-v3",
+            "aemlist-item-v3"
+          ],
+          "styles": {
+            "width": 343,
+            "layoutMode": "VERTICAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/md",
+            "paddingTop": 8
+          }
+        },
+        "aemlist-item-v3": {
+          "parent": "root"
+        },
+        "contenthighlight": {
+          "propConfigurations": {
+            "list-6": "false",
+            "list-5": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "variants=list-highlight",
+      "configuration": {
+        "variants": "list-highlight"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "aemlist-item-v3",
+            "aemlist-item-v3",
+            "aemlist-item-v3",
+            "aemlist-item-v3"
+          ],
+          "styles": {
+            "width": 343,
+            "layoutMode": "VERTICAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xl",
+            "paddingTop": 8
+          }
+        },
+        "aemlist-item-v3": {
+          "parent": "root",
+          "styles": {
+            "visible": true,
+            "layoutSizingHorizontal": "FILL"
+          },
+          "propConfigurations": {
+            "subtitle": "true",
+            "icon-top": "true",
+            "content": "rich"
+          },
+          "propReferences": {
+            "visible": {
+              "$ref": "#/props/highlight 4"
+            }
+          }
+        },
+        "contenthighlight": {
+          "propConfigurations": {
+            "list-6": "false",
+            "list-5": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "variants=desc+list",
+      "configuration": {
+        "variants": "desc+list"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "description",
+            "contenthighlight"
+          ],
+          "styles": {
+            "layoutMode": "VERTICAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "contenthighlight": {
+          "parent": "root",
+          "propConfigurations": {
+            "list-6": "false",
+            "list-5": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-05T08:40:24.877Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "2163:44933",
+      "nodeId": "2163:45554"
+    }
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "title": "callout-product-v3",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "top": {
+      "type": "container"
+    },
+    "webmedia-fixed": {
+      "type": "instance",
+      "instanceOf": "webmedia-fixed"
+    },
+    "weblogo-slot": {
+      "type": "slot"
+    },
+    "webbadge": {
+      "type": "instance",
+      "instanceOf": "webbadge"
+    },
+    "content": {
+      "type": "container"
+    },
+    "kicker": {
+      "type": "text"
+    },
+    "title": {
+      "type": "text"
+    },
+    "badges": {
+      "type": "container"
+    },
+    "key-informations": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "user-rating": {
+      "type": "instance",
+      "instanceOf": "webrating"
+    },
+    "product-price": {
+      "type": "instance",
+      "instanceOf": "product-price"
+    },
+    "cta": {
+      "type": "instance",
+      "instanceOf": "callout-product-cta"
+    }
+  },
+  "props": {
+    "badges": {
+      "type": "boolean",
+      "default": true
+    },
+    "cta": {
+      "type": "boolean",
+      "default": true
+    },
+    "description": {
+      "type": "boolean",
+      "default": true
+    },
+    "kicker": {
+      "type": "string",
+      "default": "Kicker"
+    },
+    "key-informations": {
+      "type": "boolean",
+      "default": true
+    },
+    "user-rating": {
+      "type": "boolean",
+      "default": true
+    },
+    "pricing": {
+      "type": "boolean",
+      "default": false
+    },
+    "background": {
+      "type": "string",
+      "default": "no",
+      "enum": [
+        "no",
+        "yes"
+      ]
+    },
+    "badge-2": {
+      "type": "boolean",
+      "default": true
+    },
+    "badge-3": {
+      "type": "boolean",
+      "default": true
+    },
+    "logo-on-image": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "background=no",
+    "elements": {
+      "root": {
+        "children": [
+          "top",
+          "content"
+        ],
+        "styles": {
+          "width": 320,
+          "minWidth": 288,
+          "maxWidth": 735,
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "top": {
+        "parent": "root",
+        "children": [
+          "webmedia-fixed",
+          "weblogo-slot",
+          "webbadge"
+        ],
+        "styles": {
+          "cornerRadius": "radius/wel/sem/borderRadius/sm",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "webmedia-fixed": {
+        "parent": "top",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/inverse",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "controllers": "false",
+          "placeholder": "false",
+          "overlay": "false",
+          "gradient-overlay": "false",
+          "caption": "false",
+          "type": "image"
+        }
+      },
+      "weblogo-slot": {
+        "parent": "top",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "x": 16,
+          "y": 16,
+          "layoutPositioning": "ABSOLUTE",
+          "height": 40
+        },
+        "propConfigurations": {
+          "appendix": "false",
+          "logo-icon": "2005270872",
+          "logo": "2005270869",
+          "display": "nested",
+          "logo-shape": "rectangle",
+          "size": "sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/logo on image"
+          }
+        }
+      },
+      "webbadge": {
+        "parent": "badges",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary-container-low",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "true",
+          "right-icon": "false",
+          "label": "label",
+          "size": "sm",
+          "function": "default",
+          "emphasis": "low",
+          "style": "filled"
+        }
+      },
+      "content": {
+        "parent": "root",
+        "children": [
+          "kicker",
+          "title",
+          "badges",
+          "key-informations",
+          "description",
+          "user-rating",
+          "product-price",
+          "cta"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "primaryAxisAlignItems": "MAX",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/md"
+        }
+      },
+      "kicker": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "details"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/kicker"
+          }
+        }
+      },
+      "title": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-03"
+        }
+      },
+      "badges": {
+        "parent": "content",
+        "children": [
+          "webbadge",
+          "webbadge",
+          "webbadge"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "MAX",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/badges"
+          }
+        }
+      },
+      "key-informations": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/key-informations"
+          }
+        }
+      },
+      "description": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/description"
+          }
+        }
+      },
+      "user-rating": {
+        "parent": "content",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "count": "24-reviews",
+          "review-count": "false",
+          "size": "md",
+          "score": "45"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/user-rating"
+          }
+        }
+      },
+      "product-price": {
+        "parent": "content",
+        "styles": {
+          "visible": false,
+          "layoutSizingVertical": "HUG",
+          "width": 320
+        },
+        "propConfigurations": {
+          "snu": "true",
+          "price-promo": "true",
+          "price-member": "false",
+          "rate-strikethrough": "true",
+          "price-default": "false",
+          "badge-member": "true",
+          "rate-public": "true",
+          "badges": "true",
+          "badge-meal": "true",
+          "badge-promo": "true"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/pricing"
+          }
+        }
+      },
+      "cta": {
+        "parent": "content",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "type": "link"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/cta"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "background=yes",
+      "configuration": {
+        "background": "yes"
+      },
+      "elements": {
+        "top": {
+          "styles": {
+            "topLeftRadius": "radius/wel/sem/borderRadius/sm",
+            "topRightRadius": "radius/wel/sem/borderRadius/sm",
+            "bottomLeftRadius": 0,
+            "bottomRightRadius": 0
+          }
+        },
+        "webmedia-fixed": {
+          "propConfigurations": {
+            "controllers": "false",
+            "placeholder": "true",
+            "overlay": "false",
+            "gradient-overlay": "false",
+            "caption": "false"
+          }
+        },
+        "weblogo-slot": {
+          "propConfigurations": {
+            "appendix": "false"
+          }
+        },
+        "webbadge": {
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        },
+        "content": {
+          "styles": {
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-h",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-h",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-v",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-v",
+            "topLeftRadius": 0,
+            "topRightRadius": 0,
+            "bottomLeftRadius": 6,
+            "bottomRightRadius": 6
+          }
+        },
+        "user-rating": {
+          "propConfigurations": {
+            "review-count": "true"
+          }
+        },
+        "product-price": {
+          "propConfigurations": {
+            "price-member": "false",
+            "price-default": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

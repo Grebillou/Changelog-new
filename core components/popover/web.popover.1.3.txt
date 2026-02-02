@@ -1,0 +1,151 @@
+{
+  "title": "webpopover",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "focus": {
+      "type": "vector"
+    },
+    "content": {
+      "type": "instance",
+      "instanceOf": "slot"
+    },
+    "border-focus": {
+      "type": "vector",
+      "detectedIn": "content=list-option"
+    },
+    "weblist-option": {
+      "type": "instance",
+      "detectedIn": "content=list-option",
+      "instanceOf": "weblist-option"
+    }
+  },
+  "props": {
+    "focus": {
+      "type": "boolean",
+      "default": false
+    },
+    "content": {
+      "type": "string",
+      "default": "slot",
+      "enum": [
+        "slot",
+        "list-option"
+      ]
+    },
+    "custom-content": {
+      "type": "string",
+      "default": "154585:67973"
+    }
+  },
+  "default": {
+    "name": "content=slot",
+    "elements": {
+      "root": {
+        "children": [
+          "focus",
+          "content"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "cornerRadius": "radius/wel/sem/borderRadius/sm",
+          "width": 360,
+          "minWidth": 160,
+          "maxWidth": 360,
+          "layoutMode": "VERTICAL",
+          "itemReverseZIndex": true
+        }
+      },
+      "focus": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "width": 360,
+          "height": 102,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/focus",
+          "strokeWeight": 2
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/focus"
+          }
+        }
+      },
+      "content": {
+        "parent": "root",
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "description": "true"
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/custom content"
+          }
+        }
+      },
+      "border-focus": {
+        "styles": {
+          "visible": false,
+          "width": 360,
+          "height": 374,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/focus",
+          "strokeWeight": "borders/wel/sem/borderWidth/strong"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/focus"
+          }
+        }
+      },
+      "weblist-option": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "action-link": "true",
+          "options": "false",
+          "group-title": "false",
+          "message": "false",
+          "state": "default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "content=list-option",
+      "configuration": {
+        "content": "list-option"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "border-focus",
+            "weblist-option"
+          ]
+        },
+        "border-focus": {
+          "parent": "root"
+        },
+        "weblist-option": {
+          "parent": "root",
+          "propConfigurations": {
+            "options": "false",
+            "group-title": "false",
+            "message": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

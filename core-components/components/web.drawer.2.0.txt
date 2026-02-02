@@ -1,0 +1,258 @@
+{
+  "title": "💠 web.drawer",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "webbutton-icon": {
+      "type": "instance",
+      "instanceOf": "webbutton-icon"
+    },
+    "title": {
+      "type": "text"
+    },
+    "content": {
+      "type": "instance",
+      "instanceOf": "slot"
+    }
+  },
+  "props": {
+    "title": {
+      "type": "string",
+      "default": "Optional drawer title"
+    },
+    "content": {
+      "type": "string",
+      "default": "154585:67973"
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "desktop-md (1280-1439)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    },
+    "size": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "small",
+        "slot"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=desktop-md (1280-1439), size=default",
+    "elements": {
+      "root": {
+        "children": [
+          "wrapper",
+          "title",
+          "content"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "width": 460,
+          "height": 800,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/md",
+          "paddingLeft": "breakpoints/wel/sem/spacingDynamic/inset/xl",
+          "paddingRight": "breakpoints/wel/sem/spacingDynamic/inset/xl",
+          "paddingTop": "breakpoints/wel/sem/spacingDynamic/inset/xl",
+          "paddingBottom": "breakpoints/wel/sem/spacingDynamic/inset/xl"
+        }
+      },
+      "wrapper": {
+        "parent": "root",
+        "children": [
+          "webbutton-icon"
+        ],
+        "styles": {
+          "height": 24,
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL"
+        }
+      },
+      "webbutton-icon": {
+        "parent": "wrapper",
+        "styles": {
+          "x": 380,
+          "y": -8,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propConfigurations": {
+          "icon": "16377438561",
+          "size": "sm",
+          "function": "tertiary",
+          "state": "default"
+        }
+      },
+      "title": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-01"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/title"
+          },
+          "content": {
+            "$ref": "#/props/-> title"
+          }
+        }
+      },
+      "content": {
+        "parent": "root",
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "description": "true"
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/content"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=desktop-md (1280-1439), size=small",
+      "configuration": {
+        "size": "small"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 360
+          }
+        },
+        "webbutton-icon": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/surface-container-low",
+            "x": 280
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-md (1280-1439), size=slot",
+      "configuration": {
+        "size": "slot"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "content",
+            "webbutton-icon"
+          ],
+          "styles": {
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0
+          }
+        },
+        "webbutton-icon": {
+          "parent": "root",
+          "styles": {
+            "opacity": 0.9,
+            "fills": "colorModes/wel/sem/color/surface",
+            "effectStyleId": "strong-bottom",
+            "x": 404,
+            "y": 24
+          },
+          "propConfigurations": {
+            "size": "xs"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=mobile (320-767), size=default",
+      "configuration": {
+        "breakpoint": "mobile (320-767)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "cornerRadius": "breakpoints/wel/sem/borderRadius/surface",
+            "width": 375,
+            "height": 704
+          }
+        },
+        "webbutton-icon": {
+          "styles": {
+            "x": 311
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=tablet (768-1023), size=default",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "cornerRadius": "breakpoints/wel/sem/borderRadius/surface",
+            "height": 576
+          }
+        },
+        "webbutton-icon": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/surface-container-low"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279), size=default",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "height": 768
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T14:37:06.591Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "105495:679",
+      "nodeId": "106085:46471"
+    }
+  }
+}

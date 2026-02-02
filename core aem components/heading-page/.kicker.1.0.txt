@@ -1,0 +1,79 @@
+{
+  "title": "kicker",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "logo-icon": {
+      "type": "icon"
+    },
+    "text": {
+      "type": "text"
+    }
+  },
+  "props": {
+    "icon": {
+      "type": "boolean",
+      "default": true
+    },
+    "label": {
+      "type": "boolean",
+      "default": true
+    },
+    "instance": {
+      "type": "string",
+      "default": "18238:64202"
+    },
+    "text": {
+      "type": "string",
+      "default": "KICKER"
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "logo-icon",
+          "text"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "logo-icon": {
+        "parent": "root",
+        "styles": {
+          "width": 52,
+          "height": 52
+        },
+        "propConfigurations": {
+          "display": "icon-monochrome"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon"
+          }
+        }
+      },
+      "text": {
+        "parent": "text",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "details",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "CENTER"
+        },
+        "propReferences": {
+          "characters": {
+            "$ref": "#/props/-> text"
+          }
+        }
+      }
+    }
+  },
+  "invalidConfigurations": []
+}

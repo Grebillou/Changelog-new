@@ -1,0 +1,228 @@
+{
+  "title": "💠 web.tab-stack",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "icon"
+    },
+    "label": {
+      "type": "text"
+    },
+    "label-2": {
+      "type": "text"
+    },
+    "focus": {
+      "type": "vector"
+    }
+  },
+  "props": {
+    "label": {
+      "type": "string",
+      "default": "Tab label"
+    },
+    "icon": {
+      "type": "string",
+      "default": "137719:280455"
+    },
+    "focus": {
+      "type": "boolean",
+      "default": false
+    },
+    "label-2": {
+      "type": "string",
+      "default": "(24)"
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "pressed",
+        "current",
+        "disabled"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "icon",
+          "label",
+          "label-2",
+          "focus"
+        ],
+        "styles": {
+          "width": 146,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+        }
+      },
+      "icon": {
+        "parent": "root",
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon"
+          },
+          "mainComponent": {
+            "$ref": "#/props/-> icon"
+          }
+        }
+      },
+      "label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-default-01"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/label"
+          }
+        }
+      },
+      "label-2": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-default-01",
+          "textAlignHorizontal": "CENTER"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/label 2"
+          },
+          "content": {
+            "$ref": "#/props/-> label 2"
+          }
+        }
+      },
+      "focus": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "width": 154,
+          "height": 32,
+          "x": -4,
+          "y": -4,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/focus",
+          "strokeWeight": 2
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/focus"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/outline-accent",
+            "strokeTopWeight": 0,
+            "strokeBottomWeight": 0,
+            "strokeLeftWeight": 0,
+            "strokeRightWeight": "breakpoints/wel/sem/borderWidth/current"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=pressed",
+      "configuration": {
+        ":state": "pressed"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/pressed/accent",
+            "strokeTopWeight": 0,
+            "strokeBottomWeight": 0,
+            "strokeLeftWeight": 0,
+            "strokeRightWeight": "breakpoints/wel/sem/borderWidth/current"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=current",
+      "configuration": {
+        ":state": "current"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/outline-accent",
+            "strokeTopWeight": 0,
+            "strokeBottomWeight": 0,
+            "strokeLeftWeight": 0,
+            "strokeRightWeight": "breakpoints/wel/sem/borderWidth/current"
+          }
+        },
+        "label": {
+          "styles": {
+            "textStyleId": "label-strong-01"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=disabled",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "icon",
+            "label",
+            "label-2"
+          ],
+          "styles": {
+            "opacity": 0.38
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T09:31:43.847Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "11410:6796",
+      "nodeId": "104277:60814"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "title": "contentinput-text",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "input-text": {
+      "type": "text",
+      "detectedIn": ":state=typing"
+    }
+  },
+  "props": {
+    "input": {
+      "type": "string",
+      "default": "input text"
+    },
+    "placeholder": {
+      "type": "string",
+      "default": "placeholder text"
+    },
+    "typing": {
+      "type": "string",
+      "default": "input text typ|"
+    },
+    "state": {
+      "type": "string",
+      "default": "empty",
+      "enum": [
+        "empty",
+        "typing",
+        "input",
+        "placeholder"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=empty",
+    "elements": {
+      "root": {
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8
+        }
+      },
+      "input-text": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "input-regular-02"
+        },
+        "propReferences": {
+          "characters": {
+            "$ref": "#/props/-> typing"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=typing",
+      "configuration": {
+        ":state": "typing"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "input-text"
+          ]
+        },
+        "input-text": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": ":state=input",
+      "configuration": {
+        ":state": "input"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "input-text"
+          ]
+        },
+        "input-text": {
+          "parent": "root",
+          "propReferences": {
+            "characters": {
+              "$ref": "#/props/-> input"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=placeholder",
+      "configuration": {
+        ":state": "placeholder"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "input-text"
+          ]
+        },
+        "input-text": {
+          "parent": "root",
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-surface-low"
+          },
+          "propReferences": {
+            "characters": {
+              "$ref": "#/props/-> placeholder"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

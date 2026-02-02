@@ -1,0 +1,186 @@
+{
+  "title": "heading",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "kickertitle": {
+      "type": "container"
+    },
+    "kicker": {
+      "type": "instance",
+      "instanceOf": "kicker"
+    },
+    "title": {
+      "type": "text"
+    },
+    "content": {
+      "type": "container"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "action": {
+      "type": "container"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    }
+  },
+  "props": {
+    "action": {
+      "type": "boolean",
+      "default": true
+    },
+    "subtitle": {
+      "type": "boolean",
+      "default": true
+    },
+    "kicker": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "boolean",
+      "default": true
+    },
+    "button-2": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "kickertitle",
+          "content"
+        ],
+        "styles": {
+          "width": 515,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/withinSection/sm"
+        }
+      },
+      "kickertitle": {
+        "parent": "root",
+        "children": [
+          "kicker",
+          "title"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/sm"
+        }
+      },
+      "kicker": {
+        "parent": "kickertitle",
+        "styles": {
+          "visible": false,
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "text": "kicker",
+          "label": "true",
+          "icon": "true",
+          "instance": "1823864202"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/kicker"
+          }
+        }
+      },
+      "title": {
+        "parent": "kickertitle",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "display-02",
+          "textAlignHorizontal": "CENTER"
+        }
+      },
+      "content": {
+        "parent": "root",
+        "children": [
+          "subtitle",
+          "action"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/withinSection/lg"
+        }
+      },
+      "subtitle": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "sub-01",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "BOTTOM"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/subtitle"
+          }
+        }
+      },
+      "action": {
+        "parent": "content",
+        "children": [
+          "webbutton",
+          "webbutton"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg",
+          "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/stack/xl"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/action"
+          }
+        }
+      },
+      "webbutton": {
+        "parent": "action",
+        "styles": {
+          "visible": false,
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "right-icon": "false",
+          "left-icon": "false",
+          "label": "button-label",
+          "size": "md",
+          "function": "tertiary",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/button 2"
+          }
+        }
+      }
+    }
+  },
+  "invalidConfigurations": []
+}

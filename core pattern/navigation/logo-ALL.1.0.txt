@@ -1,0 +1,96 @@
+{
+  "title": "🧰 logo-ALL",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "all-accor": {
+      "type": "instance",
+      "instanceOf": "all-accor"
+    }
+  },
+  "props": {
+    "breakpoint": {
+      "type": "string",
+      "default": "desktop (1024+)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop (1024+)"
+      ]
+    },
+    "display": {
+      "type": "string",
+      "default": "navigation-bar",
+      "enum": [
+        "navigation-bar",
+        "footer"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=desktop (1024+), display=navigation-bar",
+    "elements": {
+      "root": {
+        "children": [
+          "all-accor"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "all-accor": {
+        "parent": "root",
+        "styles": {
+          "width": 64,
+          "height": 54
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=desktop (1024+), display=footer",
+      "configuration": {
+        "display": "footer"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "itemSpacing": 8
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=mobile (320-767), display=navigation-bar",
+      "configuration": {
+        "breakpoint": "mobile (320-767)"
+      }
+    },
+    {
+      "name": "breakpoint=tablet (768-1023), display=navigation-bar",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-08T12:36:32.385Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "2187:10836",
+      "nodeId": "103:25347"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "title": "💠 web.image-product",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "image": {
+      "type": "instance",
+      "instanceOf": "webmedia-fixed"
+    },
+    "counter": {
+      "type": "instance",
+      "instanceOf": "webbadge-counter"
+    },
+    "badge": {
+      "type": "instance",
+      "instanceOf": "webbadge"
+    },
+    "logo": {
+      "type": "instance",
+      "instanceOf": "weblogo-slot"
+    }
+  },
+  "props": {
+    "logo": {
+      "type": "boolean",
+      "default": true
+    },
+    "gallery": {
+      "type": "boolean",
+      "default": true
+    },
+    "badge": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "image",
+          "counter",
+          "badge",
+          "logo"
+        ],
+        "styles": {
+          "cornerRadius": "breakpoints/wel/sem/borderRadius/container-low",
+          "width": 320,
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "image": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/neutral-container",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "controllers": "false",
+          "placeholder": "true",
+          "overlay": "false",
+          "gradient-overlay": "false",
+          "caption": "false",
+          "type": "image"
+        }
+      },
+      "counter": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/overlay-hi",
+          "x": 16,
+          "y": 157.33,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propConfigurations": {
+          "text": "138",
+          "gallery": "true"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/gallery"
+          }
+        }
+      },
+      "badge": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "x": 221,
+          "y": 157.33,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propConfigurations": {
+          "left-icon": "true",
+          "label": "label",
+          "right-icon": "false",
+          "size": "md",
+          "function": "default",
+          "emphasis": "default",
+          "style": "stripped"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/badge"
+          }
+        }
+      },
+      "logo": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "x": 16,
+          "y": 16,
+          "layoutPositioning": "ABSOLUTE",
+          "height": 40
+        },
+        "propConfigurations": {
+          "appendix": "false",
+          "logo-icon": "16389681",
+          "logo": "16389678",
+          "display": "nested",
+          "logo-shape": "rectangle",
+          "size": "sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/logo"
+          }
+        }
+      }
+    }
+  },
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T15:41:57.857Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "57112:156309",
+      "nodeId": "149774:224209"
+    }
+  }
+}

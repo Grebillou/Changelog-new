@@ -1,0 +1,102 @@
+{
+  "title": "base-month-year",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    }
+  },
+  "props": {
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "focus",
+        "selected"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "label"
+        ],
+        "styles": {
+          "cornerRadius": "radius/wel/sem/borderRadius/sm",
+          "width": 100,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/md",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/pinchVertical/md"
+        }
+      },
+      "label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-regular-01",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "CENTER"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/accent",
+            "strokeWeight": "borders/wel/sem/borderWidth/strong"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=focus",
+      "configuration": {
+        ":state": "focus"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/focus/outline",
+            "strokeWeight": "borders/wel/sem/borderWidth/strong"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=selected",
+      "configuration": {
+        ":state": "selected"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent"
+          }
+        },
+        "label": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-accent"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

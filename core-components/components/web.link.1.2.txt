@@ -1,0 +1,227 @@
+{
+  "title": "weblink",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "link-label": {
+      "type": "text"
+    },
+    "left-icon": {
+      "type": "instance",
+      "detectedIn": "variant=icon, :state=default",
+      "instanceOf": "arrow-right-24"
+    },
+    "right-icon": {
+      "type": "icon",
+      "detectedIn": "variant=icon, :state=default"
+    },
+    "icon": {
+      "type": "icon",
+      "detectedIn": "variant=list, :state=default"
+    }
+  },
+  "props": {
+    "left-icon": {
+      "type": "string",
+      "default": "161760:86207"
+    },
+    "right-icon": {
+      "type": "string",
+      "default": "161760:86207"
+    },
+    "label": {
+      "type": "string",
+      "default": "Link label"
+    },
+    "variant": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "icon",
+        "list"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "visited",
+        "disabled"
+      ]
+    }
+  },
+  "default": {
+    "name": "variant=default, :state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "link-label"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4
+        }
+      },
+      "link-label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/link",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "link-default-01"
+        }
+      },
+      "left-icon": {
+        "styles": {
+          "visible": false,
+          "width": 24,
+          "height": 24
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/left-icon"
+          }
+        }
+      },
+      "right-icon": {
+        "styles": {
+          "width": 24,
+          "height": 24
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/right-icon"
+          }
+        }
+      },
+      "icon": {
+        "styles": {
+          "width": 24,
+          "height": 24
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/-> right-icon"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "variant=default, :state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "link-label": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/hover/link"
+          }
+        }
+      }
+    },
+    {
+      "name": "variant=default, :state=visited",
+      "configuration": {
+        ":state": "visited"
+      },
+      "elements": {
+        "link-label": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/pressed/link"
+          }
+        }
+      }
+    },
+    {
+      "name": "variant=default, :state=disabled",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "opacity": 0.38
+          }
+        }
+      }
+    },
+    {
+      "name": "variant=icon, :state=default",
+      "configuration": {
+        "variant": "icon"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "left-icon",
+            "link-label",
+            "right-icon"
+          ],
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xs"
+          }
+        },
+        "left-icon": {
+          "parent": "root"
+        },
+        "link-label": {
+          "styles": {
+            "textStyleId": "link-alternative-01"
+          },
+          "propReferences": {
+            "characters": {
+              "$ref": "#/props/label"
+            }
+          }
+        },
+        "right-icon": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": "variant=list, :state=default",
+      "configuration": {
+        "variant": "list"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "link-label",
+            "icon"
+          ],
+          "styles": {
+            "width": 400,
+            "counterAxisAlignItems": "MIN",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md"
+          }
+        },
+        "link-label": {
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED",
+            "textStyleId": "link-alternative-01",
+            "width": 360,
+            "height": 24
+          },
+          "propReferences": {
+            "characters": {
+              "$ref": "#/props/label"
+            }
+          }
+        },
+        "icon": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

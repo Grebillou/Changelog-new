@@ -1,0 +1,2617 @@
+{
+  "0.0_to_1.0": [
+    {
+      "type": "rename",
+      "from": "sem.breakpointName",
+      "to": "wel.sem.text.breakpointName"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontFamily.body",
+      "to": "wel.sem.fontFamilies.body"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontFamily.headings",
+      "to": "wel.sem.fontFamilies.display"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontFamily.subtitle",
+      "to": "wel.sem.fontFamilies.subtitle"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.body.md",
+      "to": "wel.sem.fontSizes.body.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.body.sm",
+      "to": "wel.sem.fontSizes.body.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.caption.default",
+      "to": "wel.sem.fontSizes.caption"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.detail.default",
+      "to": "wel.sem.fontSizes.detail"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.display.2xl",
+      "to": "wel.sem.fontSizes.display.2xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.display.lg",
+      "to": "wel.sem.fontSizes.display.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.display.md",
+      "to": "wel.sem.fontSizes.display.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.display.sm",
+      "to": "wel.sem.fontSizes.display.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.display.xl",
+      "to": "wel.sem.fontSizes.display.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.display.xs",
+      "to": "wel.sem.fontSizes.display.xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.input.lg",
+      "to": "wel.sem.fontSizes.input.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.input.md",
+      "to": "wel.sem.fontSizes.input.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.input.sm",
+      "to": "wel.sem.fontSizes.input.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.label.lg",
+      "to": "wel.sem.fontSizes.label.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.label.md",
+      "to": "wel.sem.fontSizes.label.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.label.sm",
+      "to": "wel.sem.fontSizes.label.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.subtitle.lg",
+      "to": "wel.sem.fontSizes.subtitle.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.subtitle.md",
+      "to": "wel.sem.fontSizes.subtitle.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.title.lg",
+      "to": "wel.sem.fontSizes.title.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.title.md",
+      "to": "wel.sem.fontSizes.title.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontSize.title.sm",
+      "to": "wel.sem.fontSizes.title.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontWeight.body.default",
+      "to": "wel.sem.fontWeights.body.default"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontWeight.body.strong",
+      "to": "wel.sem.fontWeights.body.strong"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontWeight.display.default",
+      "to": "wel.sem.fontWeights.display"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontWeight.subtitle.alternative",
+      "to": "wel.sem.fontWeights.subtitle.alternative"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontWeight.subtitle.default",
+      "to": "wel.sem.fontWeights.subtitle.default"
+    },
+    {
+      "type": "rename",
+      "from": "sem.fontWeight.title.default",
+      "to": "wel.sem.fontWeights.title"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.accor"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.accorAll"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.accorPlus"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.account"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.accountConnected"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.add"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.arrowDown"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.arrowLeft"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.arrowRight"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.arrowUp"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.avatar"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.bed"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.bulb"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.calendar"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.car"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.check"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.checkbox"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.chevronDown"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.chevronLeft"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.chevronRight"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.chevronUp"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.clear"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.close"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.copyFilled"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.danger"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.earnPoints"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.ecoCertification"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.edit"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.error"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.external"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.eye"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.eyeSlash"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.facebook"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.favorite"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.favoriteFull"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.filter"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.gallery"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.halfMoon"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.help"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.info"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.instagram"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.list"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.listing"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.loading"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.lockdown"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.logoAll"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.logoAllWithCard"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.logoBackground"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.mail"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.map"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.menuDots"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.minus"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.occupantAdult"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.occupantChild"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.padlock"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.phone"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.pin"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.pinterest"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.plane"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.play"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.print"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.search"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.shopping"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.sort"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.space"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.spinner"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.starFilled"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.starOutlined"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.stars0"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.stars1"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.stars2"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.stars3"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.stars4"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.stars5"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.success"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.successOutlined"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.ticket"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.time"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.trash"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.tripadvisor"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.tripadvisorBorder"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.tripadvisorFilled"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.tripadvisorLogo"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.tripadvisorRat"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.twitter"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.warning"
+    },
+    {
+      "type": "remove",
+      "token": "sem.icon.youtube"
+    },
+    {
+      "type": "rename",
+      "from": "sem.letterSpacing.detail.default",
+      "to": "wel.sem.letterSpacing.detail"
+    },
+    {
+      "type": "rename",
+      "from": "sem.letterSpacing.display.condensed",
+      "to": "wel.sem.letterSpacing.display.condensed"
+    },
+    {
+      "type": "rename",
+      "from": "sem.letterSpacing.display.wide",
+      "to": "wel.sem.letterSpacing.display.wide"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.body.md",
+      "to": "wel.sem.lineHeights.body.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.body.sm",
+      "to": "wel.sem.lineHeights.body.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.caption.default",
+      "to": "wel.sem.lineHeights.caption"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.detail.default",
+      "to": "wel.sem.lineHeights.detail"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.display.2xl",
+      "to": "wel.sem.lineHeights.display.2xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.display.lg",
+      "to": "wel.sem.lineHeights.display.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.display.md",
+      "to": "wel.sem.lineHeights.display.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.display.sm",
+      "to": "wel.sem.lineHeights.display.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.display.xl",
+      "to": "wel.sem.lineHeights.display.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.display.xs",
+      "to": "wel.sem.lineHeights.display.xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.input.lg",
+      "to": "wel.sem.lineHeights.input.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.input.md",
+      "to": "wel.sem.lineHeights.input.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.input.sm",
+      "to": "wel.sem.lineHeights.input.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.label.lg",
+      "to": "wel.sem.lineHeights.label.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.label.md",
+      "to": "wel.sem.lineHeights.label.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.label.sm",
+      "to": "wel.sem.lineHeights.label.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.subtitle.md",
+      "to": "wel.sem.lineHeights.subtitle.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.subtitle.sm",
+      "to": "wel.sem.lineHeights.subtitle.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.title.lg",
+      "to": "wel.sem.lineHeights.title.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.title.md",
+      "to": "wel.sem.lineHeights.title.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.lineHeight.title.sm",
+      "to": "wel.sem.lineHeights.title.sm"
+    },
+    {
+      "type": "remove",
+      "token": "sem.size.grid.10-cols"
+    },
+    {
+      "type": "remove",
+      "token": "sem.size.grid.2-cols"
+    },
+    {
+      "type": "remove",
+      "token": "sem.size.grid.3-cols"
+    },
+    {
+      "type": "remove",
+      "token": "sem.size.grid.4-cols"
+    },
+    {
+      "type": "remove",
+      "token": "sem.size.grid.5-cols"
+    },
+    {
+      "type": "remove",
+      "token": "sem.size.grid.7-cols"
+    },
+    {
+      "type": "remove",
+      "token": "sem.size.grid.8-cols"
+    },
+    {
+      "type": "rename",
+      "from": "sem.size.grid.columns",
+      "to": "wel.sem.sizing.grid.columns"
+    },
+    {
+      "type": "remove",
+      "token": "sem.size.grid.fullGrid"
+    },
+    {
+      "type": "remove",
+      "token": "sem.size.grid.fullWidth"
+    },
+    {
+      "type": "rename",
+      "from": "sem.size.grid.gutter",
+      "to": "wel.sem.sizing.grid.gutter"
+    },
+    {
+      "type": "remove",
+      "token": "sem.size.grid.halfGrid"
+    },
+    {
+      "type": "remove",
+      "token": "sem.size.grid.height"
+    },
+    {
+      "type": "rename",
+      "from": "sem.size.grid.margins",
+      "to": "wel.sem.sizing.grid.margins"
+    },
+    {
+      "type": "rename",
+      "from": "sem.size.icon.2xl",
+      "to": "wel.sem.sizing.icon.2xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.size.icon.2xs",
+      "to": "wel.sem.sizing.icon.2xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.size.icon.lg",
+      "to": "wel.sem.sizing.icon.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.size.icon.max",
+      "to": "wel.sem.sizing.icon.3xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.size.icon.md",
+      "to": "wel.sem.sizing.icon.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.size.icon.sm",
+      "to": "wel.sem.sizing.icon.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.size.icon.xl",
+      "to": "wel.sem.sizing.icon.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.size.icon.xs",
+      "to": "wel.sem.sizing.icon.xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.inline.2xl",
+      "to": "wel.sem.spacingDynamic.inline.6xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.inline.lg",
+      "to": "wel.sem.spacingDynamic.inline.3xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.inline.sm",
+      "to": "wel.sem.spacingDynamic.inline.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.inline.xl",
+      "to": "wel.sem.spacingDynamic.inline.4xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.inset.lg",
+      "to": "wel.sem.spacingDynamic.inset.4xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.inset.md",
+      "to": "wel.sem.spacingDynamic.inset.3xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.inset.sm",
+      "to": "wel.sem.spacingDynamic.inset.2xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.inset.xl",
+      "to": "wel.sem.spacingDynamic.inset.5xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.inset.xs",
+      "to": "wel.sem.spacingDynamic.inset.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.insetSquish.lg-h",
+      "to": "wel.sem.spacingDynamic.insetSquish.6xl-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.insetSquish.lg-v",
+      "to": "wel.sem.spacingDynamic.insetSquish.6xl-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.insetSquish.md-h",
+      "to": "wel.sem.spacingDynamic.insetSquish.3xl-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.insetSquish.md-v",
+      "to": "wel.sem.spacingDynamic.insetSquish.3xl-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.insetStretch.lg-h",
+      "to": "wel.sem.spacingDynamic.insetStretch.2xl-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.insetStretch.lg-v",
+      "to": "wel.sem.spacingDynamic.insetStretch.2xl-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.insetStretch.sm-h",
+      "to": "wel.sem.spacingDynamic.insetStretch.xl-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.insetStretch.sm-v",
+      "to": "wel.sem.spacingDynamic.insetStretch.xl-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.insetStretch.xl-h",
+      "to": "wel.sem.spacingDynamic.insetStretch.4xl-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.insetStretch.xl-v",
+      "to": "wel.sem.spacingDynamic.insetStretch.4xl-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.page.afterHeader",
+      "to": "wel.sem.spacingDynamic.page.afterHeader"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.page.beforeFooter",
+      "to": "wel.sem.spacingDynamic.page.beforeFooter"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.page.withinPage",
+      "to": "wel.sem.spacingDynamic.page.withinPage"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.pinchVertical.2xl",
+      "to": "wel.sem.spacingDynamic.pinchVertical.4xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.pinchVertical.3xl",
+      "to": "wel.sem.spacingDynamic.pinchVertical.5xl"
+    },
+    {
+      "type": "remove",
+      "token": "sem.space.dynamic.pinchVertical.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.pinchVertical.md",
+      "to": "wel.sem.spacingDynamic.pinchVertical.2xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.pinchVertical.sm",
+      "to": "wel.sem.spacingDynamic.pinchVertical.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.pinchVertical.xl",
+      "to": "wel.sem.spacingDynamic.pinchVertical.3xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.stack.2xl",
+      "to": "wel.sem.spacingDynamic.stack.5xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.stack.2xs",
+      "to": "wel.sem.spacingDynamic.stack.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.stack.lg",
+      "to": "wel.sem.spacingDynamic.stack.3xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.stack.md",
+      "to": "wel.sem.spacingDynamic.stack.2xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.stack.sm",
+      "to": "wel.sem.spacingDynamic.stack.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.stack.xl",
+      "to": "wel.sem.spacingDynamic.stack.4xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.stack.xs",
+      "to": "wel.sem.spacingDynamic.stack.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.withinSection.lg",
+      "to": "wel.sem.spacingDynamic.withinSection.3xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.withinSection.md",
+      "to": "wel.sem.spacingDynamic.withinSection.2xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.withinSection.sm",
+      "to": "wel.sem.spacingDynamic.withinSection.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.dynamic.withinSection.xl",
+      "to": "wel.sem.spacingDynamic.withinSection.4xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inline.2xl",
+      "to": "wel.sem.spacingStatic.inline.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inline.2xs",
+      "to": "wel.sem.spacingStatic.inline.3xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inline.3xl",
+      "to": "wel.sem.spacingStatic.inline.2xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inline.4xl",
+      "to": "wel.sem.spacingStatic.inline.3xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inline.5xl",
+      "to": "wel.sem.spacingStatic.inline.4xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inline.6xl",
+      "to": "wel.sem.spacingStatic.inline.5xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inline.lg",
+      "to": "wel.sem.spacingStatic.inline.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inline.md",
+      "to": "wel.sem.spacingStatic.inline.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inline.sm",
+      "to": "wel.sem.spacingStatic.inline.xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inline.xl",
+      "to": "wel.sem.spacingStatic.inline.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inline.xs",
+      "to": "wel.sem.spacingStatic.inline.2xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inset.2xl",
+      "to": "wel.sem.spacingStatic.inset.2xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inset.2xs",
+      "to": "wel.sem.spacingStatic.inset.2xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inset.lg",
+      "to": "wel.sem.spacingStatic.inset.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inset.md",
+      "to": "wel.sem.spacingStatic.inset.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inset.min",
+      "to": "wel.sem.spacingStatic.inset.3xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inset.sm",
+      "to": "wel.sem.spacingStatic.inset.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inset.xl",
+      "to": "wel.sem.spacingStatic.inset.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.inset.xs",
+      "to": "wel.sem.spacingStatic.inset.xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetSquish.2xs-h",
+      "to": "wel.sem.spacingStatic.insetSquish.xs-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetSquish.2xs-v",
+      "to": "wel.sem.spacingStatic.insetSquish.xs-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetSquish.lg-h",
+      "to": "wel.sem.spacingStatic.insetSquish.lg-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetSquish.lg-v",
+      "to": "wel.sem.spacingStatic.insetSquish.lg-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetSquish.md-h",
+      "to": "wel.sem.spacingStatic.insetSquish.md-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetSquish.md-v",
+      "to": "wel.sem.spacingStatic.insetSquish.md-v"
+    },
+    {
+      "type": "remove",
+      "token": "sem.space.static.insetSquish.sm-h"
+    },
+    {
+      "type": "remove",
+      "token": "sem.space.static.insetSquish.sm-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetSquish.xl-h",
+      "to": "wel.sem.spacingStatic.insetSquish.xl-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetSquish.xl-v",
+      "to": "wel.sem.spacingStatic.insetSquish.xl-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetSquish.xs-h",
+      "to": "wel.sem.spacingStatic.insetSquish.sm-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetSquish.xs-v",
+      "to": "wel.sem.spacingStatic.insetSquish.sm-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetStretch.lg-h",
+      "to": "wel.sem.spacingStatic.insetStretch.xl-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetStretch.lg-v",
+      "to": "wel.sem.spacingStatic.insetStretch.xl-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetStretch.md-h",
+      "to": "wel.sem.spacingStatic.insetStretch.lg-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetStretch.md-v",
+      "to": "wel.sem.spacingStatic.insetStretch.lg-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetStretch.sm-h",
+      "to": "wel.sem.spacingStatic.insetStretch.md-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetStretch.sm-v",
+      "to": "wel.sem.spacingStatic.insetStretch.md-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetStretch.xs-h",
+      "to": "wel.sem.spacingStatic.insetStretch.sm-h"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.insetStretch.xs-v",
+      "to": "wel.sem.spacingStatic.insetStretch.sm-v"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchHorizontal.2xl",
+      "to": "wel.sem.spacingStatic.pinchHorizontal.2xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchHorizontal.2xs",
+      "to": "wel.sem.spacingStatic.pinchHorizontal.2xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchHorizontal.lg",
+      "to": "wel.sem.spacingStatic.pinchHorizontal.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchHorizontal.md",
+      "to": "wel.sem.spacingStatic.pinchHorizontal.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchHorizontal.sm",
+      "to": "wel.sem.spacingStatic.pinchHorizontal.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchHorizontal.xl",
+      "to": "wel.sem.spacingStatic.pinchHorizontal.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchHorizontal.xs",
+      "to": "wel.sem.spacingStatic.pinchHorizontal.xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchVertical.2xl",
+      "to": "wel.sem.spacingStatic.pinchVertical.2xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchVertical.2xs",
+      "to": "wel.sem.spacingStatic.pinchVertical.2xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchVertical.lg",
+      "to": "wel.sem.spacingStatic.pinchVertical.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchVertical.md",
+      "to": "wel.sem.spacingStatic.pinchVertical.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchVertical.sm",
+      "to": "wel.sem.spacingStatic.pinchVertical.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchVertical.xl",
+      "to": "wel.sem.spacingStatic.pinchVertical.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.pinchVertical.xs",
+      "to": "wel.sem.spacingStatic.pinchVertical.xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.2xl",
+      "to": "wel.sem.spacingStatic.scale.2xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.2xs",
+      "to": "wel.sem.spacingStatic.scale.2xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.3xl",
+      "to": "wel.sem.spacingStatic.scale.3xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.4xl",
+      "to": "wel.sem.spacingStatic.scale.4xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.5xl",
+      "to": "wel.sem.spacingStatic.scale.5xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.lg",
+      "to": "wel.sem.spacingStatic.scale.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.max",
+      "to": "wel.sem.spacingStatic.scale.6xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.md",
+      "to": "wel.sem.spacingStatic.scale.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.min",
+      "to": "wel.sem.spacingStatic.scale.3xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.neg-2xl",
+      "to": "wel.sem.spacingStatic.scale.2xl-neg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.neg-3xl",
+      "to": "wel.sem.spacingStatic.scale.3xl-neg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.neg-4xl",
+      "to": "wel.sem.spacingStatic.scale.4xl-neg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.neg-5xl",
+      "to": "wel.sem.spacingStatic.scale.5xl-neg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.neg-xl",
+      "to": "wel.sem.spacingStatic.scale.xl-neg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.none",
+      "to": "wel.sem.spacingStatic.scale.none"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.sm",
+      "to": "wel.sem.spacingStatic.scale.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.xl",
+      "to": "wel.sem.spacingStatic.scale.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.scale.xs",
+      "to": "wel.sem.spacingStatic.scale.xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.stack.2xl",
+      "to": "wel.sem.spacingStatic.stack.xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.stack.2xs",
+      "to": "wel.sem.spacingStatic.stack.3xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.stack.3xl",
+      "to": "wel.sem.spacingStatic.stack.2xl"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.stack.lg",
+      "to": "wel.sem.spacingStatic.stack.md"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.stack.md",
+      "to": "wel.sem.spacingStatic.stack.sm"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.stack.sm",
+      "to": "wel.sem.spacingStatic.stack.xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.stack.xl",
+      "to": "wel.sem.spacingStatic.stack.lg"
+    },
+    {
+      "type": "rename",
+      "from": "sem.space.static.stack.xs",
+      "to": "wel.sem.spacingStatic.stack.2xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.textCase.body",
+      "to": "wel.sem.textCase.body"
+    },
+    {
+      "type": "rename",
+      "from": "sem.textCase.caption",
+      "to": "wel.sem.textCase.caption"
+    },
+    {
+      "type": "rename",
+      "from": "sem.textCase.detail",
+      "to": "wel.sem.textCase.detail"
+    },
+    {
+      "type": "rename",
+      "from": "sem.textCase.display",
+      "to": "wel.sem.textCase.display"
+    },
+    {
+      "type": "rename",
+      "from": "sem.textCase.input",
+      "to": "wel.sem.textCase.input"
+    },
+    {
+      "type": "rename",
+      "from": "sem.textCase.label",
+      "to": "wel.sem.textCase.label"
+    },
+    {
+      "type": "rename",
+      "from": "sem.textCase.subtitle",
+      "to": "wel.sem.textCase.subtitle"
+    },
+    {
+      "type": "rename",
+      "from": "sem.textCase.title",
+      "to": "wel.sem.textCase.title"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.body.regular01"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.body.regular02"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.body.strong01"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.body.strong02"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.caption.regular"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.caption.strong"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.detail.default"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.display.01"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.display.02"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.display.03"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.display.04"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.display.05"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.display.06"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.icon.2xl"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.icon.l"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.icon.m"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.icon.s"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.icon.xl"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.input.01"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.input.02"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.input.03"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.label.regular01"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.label.regular02"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.label.regular03"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.label.strong01"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.label.strong02"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.label.strong03"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.subtitle.01"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.subtitle.02"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.title.01"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.title.02"
+    },
+    {
+      "type": "remove",
+      "token": "sem.typography.title.03"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.primary.default.bg-color",
+      "to": "wel.comp.btn.primary.bg-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.primary.default.border-color",
+      "to": "wel.comp.btn.primary.border-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.primary.default.fg-color",
+      "to": "wel.comp.btn.primary.fg-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.primary.hover.bg-color",
+      "to": "wel.comp.btn.primary.hover.bg-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.primary.hover.border-color",
+      "to": "wel.comp.btn.primary.hover.border-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.primary.hover.fg-color",
+      "to": "wel.comp.btn.primary.hover.fg-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.primary.pressed.bg-color",
+      "to": "wel.comp.btn.primary.pressed.bg-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.primary.pressed.border-color",
+      "to": "wel.comp.btn.primary.pressed.border-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.primary.pressed.fg-color",
+      "to": "wel.comp.btn.primary.pressed.fg-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.secondary.default.bg-color",
+      "to": "wel.comp.btn.secondary.bg-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.secondary.default.border-color",
+      "to": "wel.comp.btn.secondary.border-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.secondary.default.fg-color",
+      "to": "wel.comp.btn.secondary.fg-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.secondary.hover.bg-color",
+      "to": "wel.comp.btn.secondary.hover.bg-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.secondary.hover.border-color",
+      "to": "wel.comp.btn.secondary.hover.border-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.secondary.hover.fg-color",
+      "to": "wel.comp.btn.secondary.hover.fg-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.secondary.pressed.bg-color",
+      "to": "wel.comp.btn.secondary.pressed.bg-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.secondary.pressed.border-color",
+      "to": "wel.comp.btn.secondary.pressed.border-color"
+    },
+    {
+      "type": "rename",
+      "from": "comp.btn.secondary.pressed.fg-color",
+      "to": "wel.comp.btn.secondary.pressed.fg-color"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brandName",
+      "to": "wel.sem.text.brandName"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.accent",
+      "to": "wel.sem.color.accent"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.accent-container-hi",
+      "to": "wel.sem.color.accent-container-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.accent-container-low",
+      "to": "wel.sem.color.accent-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.artwork",
+      "to": "wel.sem.color.watermark"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.backgroundBlur.default",
+      "to": "wel.sem.number.backgroundBlur"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.danger",
+      "to": "wel.sem.color.danger"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.danger-container-hi",
+      "to": "wel.sem.color.danger-container-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.danger-container-low",
+      "to": "wel.sem.color.danger-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.eco",
+      "to": "wel.sem.color.eco"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.eco-container-hi",
+      "to": "wel.sem.color.eco-container-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.eco-container-low",
+      "to": "wel.sem.color.eco-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.family",
+      "to": "wel.sem.color.family"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.family-container-hi",
+      "to": "wel.sem.color.family-container-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.family-container-low",
+      "to": "wel.sem.color.family-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.focus",
+      "to": "wel.sem.color.focus"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.gradient.black-hi",
+      "to": "wel.sem.color.gradient-black-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.gradient.black-max",
+      "to": "wel.sem.color.gradient-black-max"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.gradient.black-mid",
+      "to": "wel.sem.color.gradient-black-mid"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.gradient.black-min",
+      "to": "wel.sem.color.gradient-black-min"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.gradient.primary-hi-end",
+      "to": "wel.sem.color.gradient-primary-hi-end"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.gradient.primary-hi-start",
+      "to": "wel.sem.color.gradient-primary-hi-start"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.gradient.primary-low-end",
+      "to": "wel.sem.color.gradient-primary-low-end"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.gradient.primary-low-start",
+      "to": "wel.sem.color.gradient-primary-low-start"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.gradient.secondary-end",
+      "to": "wel.sem.color.gradient-secondary-end"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.gradient.secondary-start",
+      "to": "wel.sem.color.gradient-secondary-start"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.gradient.white-max",
+      "to": "wel.sem.color.gradient-white-max"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.gradient.white-min",
+      "to": "wel.sem.color.gradient-white-min"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.hover.accent",
+      "to": "wel.sem.color.hover.accent"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.hover.danger",
+      "to": "wel.sem.color.hover.danger"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.hover.eco",
+      "to": "wel.sem.color.hover.eco"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.hover.inverse",
+      "to": "wel.sem.color.hover.neutral-container"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.hover.link",
+      "to": "wel.sem.color.hover.link"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.hover.offer",
+      "to": "wel.sem.color.hover.offer"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.hover.outline-hi",
+      "to": "wel.sem.color.hover.outline-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.hover.primary",
+      "to": "wel.sem.color.hover.primary"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.hover.secondary-container",
+      "to": "wel.sem.color.hover.secondary-container"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.hover.surface-container-hi",
+      "to": "wel.sem.color.hover.surface-container-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.hover.surface-container-low",
+      "to": "wel.sem.color.hover.surface-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.hover.surface-container-mid",
+      "to": "wel.sem.color.hover.surface-container-mid"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.hover.transparent",
+      "to": "wel.sem.color.hover.transparent"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.inverse",
+      "to": "wel.sem.color.neutral-container"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.link",
+      "to": "wel.sem.color.link"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.loyalty",
+      "to": "wel.sem.color.loyalty"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.loyalty-container-hi",
+      "to": "wel.sem.color.loyalty-container-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.loyalty-container-low",
+      "to": "wel.sem.color.loyalty-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.offer",
+      "to": "wel.sem.color.offer"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.offer-container-hi",
+      "to": "wel.sem.color.offer-container-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.offer-container-low",
+      "to": "wel.sem.color.offer-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-accent",
+      "to": "wel.sem.color.on-accent"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-accent-container",
+      "to": "wel.sem.color.on-accent-container"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-danger",
+      "to": "wel.sem.color.on-danger"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-danger-container-low",
+      "to": "wel.sem.color.on-danger-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-eco",
+      "to": "wel.sem.color.on-eco"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-eco-container",
+      "to": "wel.sem.color.on-eco-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-family",
+      "to": "wel.sem.color.on-family"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-family-container-hi",
+      "to": "wel.sem.color.on-family-container-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-family-container-low",
+      "to": "wel.sem.color.on-family-container-low"
+    },
+    {
+      "type": "remove",
+      "token": "sem.brands.on-focus"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-inverse",
+      "to": "wel.sem.color.on-neutral-container"
+    },
+    {
+      "type": "remove",
+      "token": "sem.brands.on-inverse-primary"
+    },
+    {
+      "type": "remove",
+      "token": "sem.brands.on-link"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-loyalty",
+      "to": "wel.sem.color.on-loyalty"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-loyalty-container-hi",
+      "to": "wel.sem.color.on-loyalty-container-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-loyalty-container-low",
+      "to": "wel.sem.color.on-loyalty-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-offer",
+      "to": "wel.sem.color.on-offer"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-offer-container-low",
+      "to": "wel.sem.color.on-offer-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-primary",
+      "to": "wel.sem.color.on-primary"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-primary-container",
+      "to": "wel.sem.color.on-primary-container"
+    },
+    {
+      "type": "remove",
+      "token": "sem.brands.on-secondary"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-secondary-container",
+      "to": "wel.sem.color.on-secondary-container"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-success",
+      "to": "wel.sem.color.on-success"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-success-container-low",
+      "to": "wel.sem.color.on-success-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-surface-hi",
+      "to": "wel.sem.color.on-surface-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-surface-low",
+      "to": "wel.sem.color.on-surface-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-surface-mid",
+      "to": "wel.sem.color.on-surface-mid"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-warning",
+      "to": "wel.sem.color.on-warning"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.on-warning-container",
+      "to": "wel.sem.color.on-warning-container"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.outline-hi",
+      "to": "wel.sem.color.outline-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.outline-low",
+      "to": "wel.sem.color.outline-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.outline-mid",
+      "to": "wel.sem.color.outline-mid"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.outline-primary-hi",
+      "to": "wel.sem.color.outline-primary-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.outline-primary-low",
+      "to": "wel.sem.color.outline-primary-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.outline-secondary",
+      "to": "wel.sem.color.outline-secondary"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.overlay-hi",
+      "to": "wel.sem.color.overlay-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.overlay-low",
+      "to": "wel.sem.color.overlay-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.overlay-max",
+      "to": "wel.sem.color.overlay-max"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.overlay-mid",
+      "to": "wel.sem.color.overlay-mid"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.pressed.accent",
+      "to": "wel.sem.color.pressed.accent"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.pressed.danger",
+      "to": "wel.sem.color.pressed.danger"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.pressed.eco",
+      "to": "wel.sem.color.pressed.eco"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.pressed.link",
+      "to": "wel.sem.color.pressed.link"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.pressed.offer",
+      "to": "wel.sem.color.pressed.offer"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.pressed.primary",
+      "to": "wel.sem.color.pressed.primary"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.pressed.secondary-container",
+      "to": "wel.sem.color.pressed.secondary-container"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.pressed.surface-container-hi",
+      "to": "wel.sem.color.pressed.surface-container-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.pressed.surface-container-low",
+      "to": "wel.sem.color.pressed.surface-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.pressed.surface-container-mid",
+      "to": "wel.sem.color.pressed.surface-container-mid"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.pressed.transparent",
+      "to": "wel.sem.color.pressed.transparent"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.primary",
+      "to": "wel.sem.color.primary"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.primary-container-hi",
+      "to": "wel.sem.color.primary-container-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.primary-container-low",
+      "to": "wel.sem.color.primary-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.secondary-container",
+      "to": "wel.sem.color.secondary-container"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.shadow.blur",
+      "to": "wel.sem.number.shadow-blur"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.shadow.blur-wide",
+      "to": "wel.sem.number.shadow-wide-blur"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.shadow.default",
+      "to": "wel.sem.color.shadow-default"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.shadow.down",
+      "to": "wel.sem.number.shadow-down-y"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.shadow.down-wide",
+      "to": "wel.sem.number.shadow-down-wide-y"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.shadow.strong",
+      "to": "wel.sem.color.shadow-strong"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.shadow.up",
+      "to": "wel.sem.number.shadow-up-y"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.success",
+      "to": "wel.sem.color.success"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.success-container-hi",
+      "to": "wel.sem.color.success-container-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.success-container-low",
+      "to": "wel.sem.color.success-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.surface",
+      "to": "wel.sem.color.surface"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.surface-container-hi",
+      "to": "wel.sem.color.surface-container-hi"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.surface-container-low",
+      "to": "wel.sem.color.surface-container-low"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.surface-container-mid",
+      "to": "wel.sem.color.surface-container-mid"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.warning",
+      "to": "wel.sem.color.warning"
+    },
+    {
+      "type": "rename",
+      "from": "sem.brands.warning-container-low",
+      "to": "wel.sem.color.warning-container-low"
+    },
+    {
+      "type": "remove",
+      "token": "sem.crossBrands.all-loyalty"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.classic",
+      "to": "wel.sem.color.classic"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.diamond",
+      "to": "wel.sem.color.diamond"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.gold",
+      "to": "wel.sem.color.gold"
+    },
+    {
+      "type": "remove",
+      "token": "sem.crossBrands.hover.all-loyalty"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.hover.classic",
+      "to": "wel.sem.color.hover.classic"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.hover.diamond",
+      "to": "wel.sem.color.hover.diamond"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.hover.gold",
+      "to": "wel.sem.color.hover.gold"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.hover.limitless",
+      "to": "wel.sem.color.hover.limitless"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.hover.platinum",
+      "to": "wel.sem.color.hover.platinum"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.hover.silver",
+      "to": "wel.sem.color.hover.silver"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.limitless",
+      "to": "wel.sem.color.limitless"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.platinum",
+      "to": "wel.sem.color.platinum"
+    },
+    {
+      "type": "remove",
+      "token": "sem.crossBrands.pressed.all-loyalty"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.pressed.classic",
+      "to": "wel.sem.color.pressed.classic"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.pressed.diamond",
+      "to": "wel.sem.color.pressed.diamond"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.pressed.gold",
+      "to": "wel.sem.color.pressed.gold"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.pressed.limitless",
+      "to": "wel.sem.color.pressed.limitless"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.pressed.platinum",
+      "to": "wel.sem.color.pressed.platinum"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.pressed.silver",
+      "to": "wel.sem.color.pressed.silver"
+    },
+    {
+      "type": "rename",
+      "from": "sem.crossBrands.silver",
+      "to": "wel.sem.color.silver"
+    },
+    {
+      "type": "rename",
+      "from": "sem.modeName",
+      "to": "wel.sem.text.modeName"
+    },
+    {
+      "type": "remove",
+      "token": "sem.radius.2xl"
+    },
+    {
+      "type": "remove",
+      "token": "sem.radius.2xs"
+    },
+    {
+      "type": "remove",
+      "token": "sem.radius.3xl"
+    },
+    {
+      "type": "remove",
+      "token": "sem.radius.4xl"
+    },
+    {
+      "type": "remove",
+      "token": "sem.radius.lg"
+    },
+    {
+      "type": "remove",
+      "token": "sem.radius.md"
+    },
+    {
+      "type": "remove",
+      "token": "sem.radius.sm"
+    },
+    {
+      "type": "remove",
+      "token": "sem.radius.xl"
+    },
+    {
+      "type": "remove",
+      "token": "sem.radius.xs"
+    },
+    {
+      "type": "rename",
+      "from": "sem.border.current",
+      "to": "wel.sem.borderWidth.current"
+    },
+    {
+      "type": "rename",
+      "from": "sem.border.default",
+      "to": "wel.sem.borderWidth.default"
+    },
+    {
+      "type": "rename",
+      "from": "sem.border.none",
+      "to": "wel.sem.borderWidth.none"
+    },
+    {
+      "type": "rename",
+      "from": "sem.border.strong",
+      "to": "wel.sem.borderWidth.strong"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.on-danger-container-hi"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.warning-container-hi"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.on-success-container-hi"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.on-offer-container-hi"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.on-eco-container-hi"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.outline-family"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.focus.container"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.on-danger-container-hi"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.warning-container-hi"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.on-success-container-hi"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.on-offer-container-hi"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.on-eco-container-hi"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.outline-family"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.focus.container"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.outline-loyalty"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.outline-danger"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.outline-success"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.outline-warning"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.outline-offer"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.outline-eco"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.outline-accent"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.all-primary"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.number.disabledOpacity"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.color.brandLogos"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.borderRadius.surface"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.borderRadius.container-low"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.borderRadius.container-high"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.borderRadius.element.static-sm"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.borderRadius.element.static-md"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.borderRadius.element.static.lg"
+    },
+    {
+      "type": "add",
+      "token": "wel.comp.checkbox.radius"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.borderRadius.element.interactive-low"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.borderRadius.element.interactive-high"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.borderRadius.element.full"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.borderRadius.input"
+    },
+    {
+      "type": "add",
+      "token": "wel.comp.mapPointer.radius"
+    },
+    {
+      "type": "add",
+      "token": "wel.comp.bookingEngine.radius"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontFamilies.title"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontFamilies.subtitle"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontFamilies.caption"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontFamilies.link"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontFamilies.input"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontFamilies.label"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontFamilies.detail"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontWeights.detail"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontWeights.link"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontWeights.caption.default"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontWeights.caption.strong"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontWeights.label.default"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontWeights.label.strong"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontWeights.input"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.lineHeights.link.sm"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.lineHeights.link.md"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontSizes.link.sm"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.fontSizes.link.md"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.letterSpacing.title"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.letterSpacing.subtitle"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.letterSpacing.body"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.letterSpacing.link"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.letterSpacing.label"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.letterSpacing.input"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.letterSpacing.caption"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.textCase.link"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.textDecoration.display"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.textDecoration.title"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.textDecoration.subtitle"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.textDecoration.body"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.textDecoration.caption"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.textDecoration.detail"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.textDecoration.label"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.textDecoration.input"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.textDecoration.link.default"
+    },
+    {
+      "type": "add",
+      "token": "wel.sem.textDecoration.link.alternative"
+    }
+  ]
+}

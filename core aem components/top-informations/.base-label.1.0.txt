@@ -1,0 +1,58 @@
+{
+  "title": "base-label",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    }
+  },
+  "props": {
+    "link": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "default": {
+    "name": "link=false",
+    "elements": {
+      "root": {
+        "children": [
+          "label"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL"
+        }
+      },
+      "label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "link=true",
+      "configuration": {
+        "link": true
+      },
+      "elements": {
+        "label": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/link",
+            "textDecoration": "UNDERLINE"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

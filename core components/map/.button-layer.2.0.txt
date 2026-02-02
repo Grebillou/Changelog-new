@@ -1,0 +1,198 @@
+{
+  "title": ".button-layer",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "icon"
+    },
+    "button": {
+      "type": "container",
+      "detectedIn": ":state=hover"
+    },
+    "webtooltip": {
+      "type": "instance",
+      "detectedIn": ":state=hover",
+      "instanceOf": "webtooltip"
+    }
+  },
+  "props": {
+    "tooltip": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon": {
+      "type": "string",
+      "default": "137719:280455"
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "pressed",
+        "focus"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "icon"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "cornerRadius": "breakpoints/wel/sem/borderRadius/element/full",
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokeWeight": "borders/wel/sem/borderWidth/strong",
+          "itemSpacing": 4,
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/sm"
+        }
+      },
+      "icon": {
+        "parent": "root",
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "width": 24,
+          "height": 24
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/icon"
+          }
+        }
+      },
+      "button": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "effectStyleId": "strong-bottom",
+          "cornerRadius": "breakpoints/wel/sem/borderRadius/element/full",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/sm"
+        }
+      },
+      "webtooltip": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "effectStyleId": "default-bottom",
+          "x": -114,
+          "y": -6,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propConfigurations": {
+          "text": "tooltip-text",
+          "alignment": "center",
+          "position-to-trigger": "left"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/tooltip"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "button",
+            "webtooltip"
+          ],
+          "styles": {
+            "fills": null,
+            "effectStyleId": "strong-bottom",
+            "cornerRadius": 0,
+            "primaryAxisAlignItems": "MIN",
+            "strokes": "colorModes/wel/sem/color/focus",
+            "strokeWeight": 1,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0
+          }
+        },
+        "button": {
+          "parent": "root"
+        },
+        "icon": {
+          "parent": "button"
+        },
+        "webtooltip": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": ":state=pressed",
+      "configuration": {
+        ":state": "pressed"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/pressed/primary",
+            "effectStyleId": "strong-bottom",
+            "strokes": "colorModes/wel/sem/color/focus",
+            "strokeWeight": 1
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=focus",
+      "configuration": {
+        ":state": "focus"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "effectStyleId": "strong-bottom",
+            "primaryAxisAlignItems": "CENTER",
+            "strokes": "colorModes/wel/sem/color/focus",
+            "strokeAlign": "OUTSIDE"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T17:37:16.421Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "65793:278432",
+      "nodeId": "138531:1776"
+    }
+  }
+}

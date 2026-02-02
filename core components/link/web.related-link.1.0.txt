@@ -1,0 +1,114 @@
+{
+  "title": "webrelated-link",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "link-label": {
+      "type": "text"
+    },
+    "icon": {
+      "type": "icon"
+    }
+  },
+  "props": {
+    "label": {
+      "type": "string",
+      "default": "Link label"
+    },
+    "size": {
+      "type": "string",
+      "default": "md",
+      "enum": [
+        "md",
+        "sm"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover"
+      ]
+    }
+  },
+  "default": {
+    "name": "size=md, :state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "link-label",
+          "icon"
+        ],
+        "styles": {
+          "cornerRadius": "radius/wel/sem/borderRadius/sm",
+          "width": 443,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeWeight": "borders/wel/sem/borderWidth/default",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetStretch/lg-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetStretch/lg-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetStretch/lg-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetStretch/lg-v"
+        }
+      },
+      "link-label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/link",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-02",
+          "textAlignVertical": "CENTER"
+        },
+        "propReferences": {
+          "characters": {
+            "$ref": "#/props/label"
+          }
+        }
+      },
+      "icon": {
+        "parent": "root",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "size=md, :state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "link-label": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/hover/link"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=sm, :state=default",
+      "configuration": {
+        "size": "sm"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-h",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-h",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-v",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-v"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

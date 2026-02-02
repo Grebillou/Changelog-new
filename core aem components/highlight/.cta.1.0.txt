@@ -1,0 +1,147 @@
+{
+  "title": "cta",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "weblink-1": {
+      "type": "instance",
+      "instanceOf": "weblink"
+    },
+    "weblink-2": {
+      "type": "instance",
+      "instanceOf": "weblink"
+    },
+    "webbutton": {
+      "type": "instance",
+      "detectedIn": "cta style=button",
+      "instanceOf": "webbutton"
+    }
+  },
+  "props": {
+    "link-2": {
+      "type": "boolean",
+      "default": true
+    },
+    "button-2": {
+      "type": "boolean",
+      "default": true
+    },
+    "cta-style": {
+      "type": "string",
+      "default": "link",
+      "enum": [
+        "button",
+        "link"
+      ]
+    }
+  },
+  "default": {
+    "name": "cta style=link",
+    "elements": {
+      "root": {
+        "children": [
+          "weblink-1",
+          "weblink-2"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+        }
+      },
+      "weblink-1": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "18234176753",
+          "right-icon": "18234176753",
+          "label": "link",
+          "variant": "icon",
+          "state": "default"
+        }
+      },
+      "weblink-2": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "18234176753",
+          "right-icon": "18234176753",
+          "label": "link",
+          "variant": "icon",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/link 2"
+          }
+        }
+      },
+      "webbutton": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "right-icon": "false",
+          "left-icon": "false",
+          "label": "button-label",
+          "size": "md",
+          "function": "tertiary",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/button 2"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "cta style=button",
+      "configuration": {
+        "cta style": "button"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webbutton",
+            "webbutton"
+          ],
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "layoutWrap": "WRAP",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg",
+            "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg"
+          }
+        },
+        "webbutton": {
+          "parent": "root",
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        },
+        "weblink-1": {
+          "propConfigurations": {
+            "left-icon": "false"
+          }
+        },
+        "weblink-2": {
+          "propConfigurations": {
+            "left-icon": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

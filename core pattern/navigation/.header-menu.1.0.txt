@@ -1,0 +1,382 @@
+{
+  "title": "header-menu",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "tab-1": {
+      "type": "instance",
+      "instanceOf": "menu-item-all"
+    },
+    "tab-2": {
+      "type": "instance",
+      "instanceOf": "menu-item-all"
+    },
+    "tab-3": {
+      "type": "instance",
+      "instanceOf": "menu-item-all"
+    },
+    "menu-item-all": {
+      "type": "instance",
+      "instanceOf": "menu-item-all"
+    },
+    "tab-5": {
+      "type": "instance",
+      "instanceOf": "menu-item-all"
+    },
+    "tab-6": {
+      "type": "instance",
+      "instanceOf": "menu-item-all"
+    },
+    "tab-7": {
+      "type": "instance",
+      "instanceOf": "menu-item-all"
+    },
+    "slot": {
+      "type": "slot",
+      "detectedIn": "breakpoint=mobile (320-767)"
+    },
+    "tab": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023)",
+      "instanceOf": "slot-vertical2"
+    }
+  },
+  "props": {
+    "more": {
+      "type": "boolean",
+      "default": true
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "desktop (1024+)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop (1024+)"
+      ]
+    },
+    "tab-8": {
+      "type": "boolean",
+      "default": true
+    },
+    "tab-7": {
+      "type": "boolean",
+      "default": true
+    },
+    "tab-5": {
+      "type": "boolean",
+      "default": true
+    },
+    "tab-4": {
+      "type": "boolean",
+      "default": true
+    },
+    "tab-6": {
+      "type": "boolean",
+      "default": true
+    },
+    "tab": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "default": {
+    "name": "breakpoint=desktop (1024+)",
+    "elements": {
+      "root": {
+        "children": [
+          "tab-1",
+          "tab-2",
+          "tab-3",
+          "menu-item-all",
+          "tab-5",
+          "tab-6",
+          "tab-7",
+          "menu-item-all",
+          "menu-item-all"
+        ],
+        "styles": {
+          "height": 80,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xl"
+        }
+      },
+      "tab-1": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "focus": "false",
+          "state": "default",
+          "display": "tab-inline"
+        }
+      },
+      "tab-2": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "focus": "false",
+          "state": "default",
+          "display": "tab-inline"
+        }
+      },
+      "tab-3": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "focus": "false",
+          "state": "default",
+          "display": "tab-inline"
+        }
+      },
+      "menu-item-all": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "focus": "false",
+          "state": "default",
+          "display": "more"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/more"
+          }
+        }
+      },
+      "tab-5": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "focus": "false",
+          "state": "default",
+          "display": "tab-inline"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/tab 5"
+          }
+        }
+      },
+      "tab-6": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "focus": "false",
+          "state": "default",
+          "display": "tab-inline"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/ tab 6"
+          }
+        }
+      },
+      "tab-7": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "focus": "false",
+          "state": "default",
+          "display": "tab-inline"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/tab 7"
+          }
+        }
+      },
+      "slot": {
+        "styles": {
+          "visible": false,
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "width": 285,
+          "height": 102
+        },
+        "propConfigurations": {
+          "description": "true"
+        }
+      },
+      "tab": {
+        "styles": {
+          "visible": false,
+          "layoutSizingVertical": "HUG",
+          "width": 285
+        },
+        "propConfigurations": {
+          "content": "1214854317"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/tab +"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=mobile (320-767)",
+      "configuration": {
+        "breakpoint": "mobile (320-767)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "menu-item-all",
+            "menu-item-all",
+            "menu-item-all",
+            "menu-item-all",
+            "menu-item-all",
+            "menu-item-all",
+            "slot"
+          ],
+          "styles": {
+            "width": 285,
+            "layoutMode": "VERTICAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xl"
+          }
+        },
+        "menu-item-all": {
+          "styles": {
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "FIXED",
+            "height": 24
+          },
+          "propConfigurations": {
+            "focus": "false",
+            "display": "sub-level"
+          },
+          "propReferences": {
+            "visible": null
+          }
+        },
+        "slot": {
+          "parent": "root"
+        },
+        "tab-1": {
+          "propConfigurations": {
+            "focus": "false"
+          }
+        },
+        "tab-2": {
+          "propConfigurations": {
+            "focus": "false"
+          }
+        },
+        "tab-3": {
+          "propConfigurations": {
+            "focus": "false"
+          }
+        },
+        "tab-5": {
+          "propConfigurations": {
+            "focus": "false"
+          }
+        },
+        "tab-6": {
+          "propConfigurations": {
+            "focus": "false"
+          }
+        },
+        "tab-7": {
+          "propConfigurations": {
+            "focus": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=tablet (768-1023)",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "menu-item-all",
+            "menu-item-all",
+            "menu-item-all",
+            "tab"
+          ],
+          "styles": {
+            "width": 285,
+            "height": 456,
+            "layoutMode": "VERTICAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg"
+          }
+        },
+        "menu-item-all": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/primary",
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "FIXED",
+            "height": 24
+          },
+          "propConfigurations": {
+            "focus": "false",
+            "state": "current",
+            "display": "tab-stack"
+          },
+          "propReferences": {
+            "visible": null
+          }
+        },
+        "tab": {
+          "parent": "root"
+        },
+        "tab-1": {
+          "propConfigurations": {
+            "focus": "false"
+          }
+        },
+        "tab-2": {
+          "propConfigurations": {
+            "focus": "false"
+          }
+        },
+        "tab-3": {
+          "propConfigurations": {
+            "focus": "false"
+          }
+        },
+        "tab-5": {
+          "propConfigurations": {
+            "focus": "false"
+          }
+        },
+        "tab-6": {
+          "propConfigurations": {
+            "focus": "false"
+          }
+        },
+        "tab-7": {
+          "propConfigurations": {
+            "focus": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

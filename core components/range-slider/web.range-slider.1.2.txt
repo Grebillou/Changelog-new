@@ -1,0 +1,232 @@
+{
+  "title": "webrange-slider",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "inputs": {
+      "type": "container"
+    },
+    "min": {
+      "type": "vector"
+    },
+    "max": {
+      "type": "vector"
+    },
+    "range": {
+      "type": "container"
+    },
+    "gauge": {
+      "type": "container"
+    },
+    "gap": {
+      "type": "vector"
+    },
+    "value": {
+      "type": "vector"
+    },
+    "label": {
+      "type": "text"
+    },
+    "webmessage": {
+      "type": "instance",
+      "detectedIn": ":state=error",
+      "instanceOf": "webmessage"
+    },
+    "slider": {
+      "type": "container",
+      "detectedIn": ":state=error"
+    }
+  },
+  "props": {
+    "label": {
+      "type": "string",
+      "default": "Optional label"
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "error"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "inputs",
+          "range"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xl"
+        }
+      },
+      "inputs": {
+        "parent": "root",
+        "children": [
+          "min",
+          "max"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md"
+        }
+      },
+      "min": {
+        "parent": "gauge",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "width": 24,
+          "height": 24,
+          "strokes": "colorModes/wel/sem/color/outline-primary-hi",
+          "strokeWeight": 2
+        }
+      },
+      "max": {
+        "parent": "gauge",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "width": 24,
+          "height": 24,
+          "strokes": "colorModes/wel/sem/color/outline-primary-hi",
+          "strokeWeight": 2
+        }
+      },
+      "range": {
+        "parent": "root",
+        "children": [
+          "gauge",
+          "label"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs"
+        }
+      },
+      "gauge": {
+        "parent": "range",
+        "children": [
+          "gap",
+          "min",
+          "value",
+          "max",
+          "gap"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "gap": {
+        "parent": "gauge",
+        "styles": {
+          "width": 56,
+          "strokes": "colorModes/wel/sem/color/outline-hi",
+          "strokeAlign": "CENTER",
+          "strokeWeight": 1
+        }
+      },
+      "value": {
+        "parent": "gauge",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "strokes": "colorModes/wel/sem/color/outline-primary-hi",
+          "strokeAlign": "CENTER",
+          "strokeWeight": 2
+        }
+      },
+      "label": {
+        "parent": "range",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingVertical": "FILL",
+          "textStyleId": "caption-regular",
+          "textAlignHorizontal": "CENTER",
+          "width": 564
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/label"
+          }
+        }
+      },
+      "webmessage": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/danger-container-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "14118367380",
+          "text": "text-message",
+          "border": "false",
+          "closable": "true",
+          "function": "danger"
+        }
+      },
+      "slider": {
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xl"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=error",
+      "configuration": {
+        ":state": "error"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webmessage",
+            "slider"
+          ],
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/md"
+          }
+        },
+        "webmessage": {
+          "parent": "root",
+          "propConfigurations": {
+            "border": "false"
+          }
+        },
+        "slider": {
+          "parent": "root"
+        },
+        "inputs": {
+          "parent": "slider"
+        },
+        "range": {
+          "parent": "slider"
+        },
+        "label": {
+          "styles": {
+            "layoutSizingVertical": "FIXED",
+            "height": 16
+          },
+          "propReferences": {
+            "characters": null
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

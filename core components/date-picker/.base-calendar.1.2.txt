@@ -1,0 +1,356 @@
+{
+  "title": "base-calendar",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "header": {
+      "type": "container"
+    },
+    "monthyear": {
+      "type": "text"
+    },
+    "chevron-left": {
+      "type": "instance",
+      "instanceOf": "chevron-left-24"
+    },
+    "chevron-right": {
+      "type": "instance",
+      "instanceOf": "chevron-right-24"
+    },
+    "calendar": {
+      "type": "container"
+    },
+    "base-days": {
+      "type": "instance",
+      "instanceOf": "base-days"
+    },
+    "base-date": {
+      "type": "instance",
+      "instanceOf": "base-date"
+    },
+    "baseselect-month-year": {
+      "type": "instance",
+      "instanceOf": "baseselect-month-year"
+    },
+    "calendar-1": {
+      "type": "container",
+      "detectedIn": "double=true, breakpoint=tablet+"
+    },
+    "calendar-2": {
+      "type": "container",
+      "detectedIn": "double=true, breakpoint=tablet+"
+    }
+  },
+  "props": {
+    "double": {
+      "type": "boolean",
+      "default": false
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "tablet+",
+      "enum": [
+        "mobile",
+        "tablet+"
+      ]
+    },
+    "open-monthyear": {
+      "type": "boolean",
+      "default": false
+    },
+    "open-right": {
+      "type": "boolean",
+      "default": false
+    },
+    "open-left": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "default": {
+    "name": "double=false, breakpoint=tablet+",
+    "elements": {
+      "root": {
+        "children": [
+          "header",
+          "calendar",
+          "baseselect-month-year"
+        ],
+        "styles": {
+          "width": 336,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "counterAxisSpacing": 24
+        }
+      },
+      "header": {
+        "parent": "root",
+        "children": [
+          "monthyear",
+          "chevron-left",
+          "chevron-right"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md"
+        }
+      },
+      "monthyear": {
+        "parent": "header",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "textStyleId": "title-03",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "CENTER",
+          "width": 264,
+          "height": 24
+        }
+      },
+      "chevron-left": {
+        "parent": "header",
+        "styles": {
+          "x": 8,
+          "layoutPositioning": "ABSOLUTE",
+          "width": 24,
+          "height": 24
+        }
+      },
+      "chevron-right": {
+        "parent": "header",
+        "styles": {
+          "x": 304,
+          "layoutPositioning": "ABSOLUTE",
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        }
+      },
+      "calendar": {
+        "parent": "root",
+        "children": [
+          "base-days",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date",
+          "base-date"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "base-days": {
+        "parent": "calendar",
+        "styles": {
+          "layoutSizingVertical": "HUG",
+          "width": 336
+        }
+      },
+      "base-date": {
+        "parent": "calendar",
+        "styles": {
+          "width": 48,
+          "height": 48
+        },
+        "propConfigurations": {
+          "state": "default",
+          "breakpoint": "tablet"
+        }
+      },
+      "baseselect-month-year": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutPositioning": "ABSOLUTE",
+          "width": 336
+        },
+        "propConfigurations": {
+          "type": "month"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/open month/year"
+          }
+        }
+      },
+      "calendar-1": {
+        "children": [
+          "header",
+          "calendar",
+          "baseselect-month-year"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "counterAxisSpacing": 24
+        }
+      },
+      "calendar-2": {
+        "children": [
+          "header",
+          "calendar",
+          "baseselect-month-year"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "counterAxisSpacing": 24
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "double=false, breakpoint=mobile",
+      "configuration": {
+        "breakpoint": "mobile"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 288,
+            "counterAxisAlignItems": "CENTER"
+          }
+        },
+        "chevron-right": {
+          "styles": {
+            "x": 256
+          }
+        },
+        "calendar": {
+          "parent": "calendar",
+          "children": [
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date",
+            "base-date"
+          ]
+        },
+        "base-days": {
+          "styles": {
+            "layoutSizingHorizontal": "FILL"
+          }
+        },
+        "base-date": {
+          "propConfigurations": {
+            "breakpoint": "mobile"
+          }
+        }
+      }
+    },
+    {
+      "name": "double=true, breakpoint=tablet+",
+      "configuration": {
+        "double": true
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "calendar-1",
+            "calendar-2"
+          ],
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "layoutWrap": "WRAP",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "calendar-1": {
+          "parent": "root"
+        },
+        "header": {
+          "parent": "calendar-2",
+          "children": [
+            "monthyear",
+            "chevron-right"
+          ]
+        },
+        "calendar": {
+          "parent": "calendar-2"
+        },
+        "baseselect-month-year": {
+          "parent": "calendar-2",
+          "propReferences": {
+            "visible": {
+              "$ref": "#/props/open right"
+            }
+          }
+        },
+        "calendar-2": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

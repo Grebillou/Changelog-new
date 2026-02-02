@@ -1,0 +1,450 @@
+{
+  "title": "login-content-v2",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "webbutton-icon": {
+      "type": "instance",
+      "instanceOf": "webbutton-icon"
+    },
+    "sign-in-sign-up": {
+      "type": "container"
+    },
+    "loyalty-card": {
+      "type": "container"
+    },
+    "header": {
+      "type": "container"
+    },
+    "all-monogram": {
+      "type": "instance",
+      "instanceOf": "all-monogram"
+    },
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    },
+    "menu": {
+      "type": "container"
+    },
+    "menu-item-01": {
+      "type": "instance",
+      "instanceOf": "simple-nav-item"
+    },
+    "webseparator": {
+      "type": "instance",
+      "instanceOf": "webseparator"
+    },
+    "menu-item-02": {
+      "type": "instance",
+      "instanceOf": "simple-nav-item"
+    },
+    "menu-item-03": {
+      "type": "instance",
+      "instanceOf": "simple-nav-item"
+    },
+    "help": {
+      "type": "instance",
+      "instanceOf": "simple-nav-item"
+    },
+    "loyalty": {
+      "type": "container",
+      "detectedIn": "login=true"
+    },
+    "reward": {
+      "type": "text",
+      "detectedIn": "login=true"
+    },
+    "status-points": {
+      "type": "text",
+      "detectedIn": "login=true"
+    },
+    "nights": {
+      "type": "text",
+      "detectedIn": "login=true"
+    },
+    "loyalty-status-v2": {
+      "type": "instance",
+      "detectedIn": "login=true",
+      "instanceOf": "loyalty-status-v2"
+    },
+    "menu-item-04": {
+      "type": "instance",
+      "detectedIn": "login=true",
+      "instanceOf": "simple-nav-item"
+    },
+    "simple-nav-item": {
+      "type": "instance",
+      "detectedIn": "login=true",
+      "instanceOf": "simple-nav-item"
+    },
+    "logout": {
+      "type": "instance",
+      "detectedIn": "login=true",
+      "instanceOf": "simple-nav-item"
+    }
+  },
+  "props": {
+    "login": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "default": {
+    "name": "login=false",
+    "elements": {
+      "root": {
+        "children": [
+          "wrapper"
+        ],
+        "styles": {
+          "width": 360,
+          "maxWidth": 360,
+          "counterAxisAlignItems": "MAX",
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "wrapper": {
+        "parent": "root",
+        "children": [
+          "webbutton-icon",
+          "sign-in-sign-up",
+          "menu"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "MAX",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/md"
+        }
+      },
+      "webbutton-icon": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "1333975783",
+          "size": "sm",
+          "function": "tertiary",
+          "state": "default"
+        }
+      },
+      "sign-in-sign-up": {
+        "parent": "wrapper",
+        "children": [
+          "loyalty-card",
+          "webbutton"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/md"
+        }
+      },
+      "loyalty-card": {
+        "parent": "sign-in-sign-up",
+        "children": [
+          "header",
+          "description",
+          "webbutton"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/loyalty-container-hi",
+          "cornerRadius": 6,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/md"
+        }
+      },
+      "header": {
+        "parent": "loyalty-card",
+        "children": [
+          "all-monogram",
+          "title"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/sm"
+        }
+      },
+      "all-monogram": {
+        "parent": "header",
+        "styles": {
+          "width": 40,
+          "height": 24
+        }
+      },
+      "title": {
+        "parent": "header",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-03",
+          "textAlignVertical": "CENTER"
+        }
+      },
+      "description": {
+        "parent": "loyalty-card",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/loyalty",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01"
+        }
+      },
+      "webbutton": {
+        "parent": "sign-in-sign-up",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "1333975809",
+          "right-icon": "1333975809",
+          "label": "sign-in",
+          "size": "md",
+          "function": "tertiary",
+          "state": "default"
+        }
+      },
+      "menu": {
+        "parent": "wrapper",
+        "children": [
+          "menu-item-01",
+          "webseparator",
+          "menu-item-02",
+          "menu-item-03",
+          "webseparator",
+          "help"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/md",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/lg"
+        }
+      },
+      "menu-item-01": {
+        "parent": "menu",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "emphasis": "strong",
+          "state": "default"
+        }
+      },
+      "webseparator": {
+        "parent": "menu",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "layoutSizingHorizontal": "FILL",
+          "height": 1
+        }
+      },
+      "menu-item-02": {
+        "parent": "menu",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "emphasis": "strong",
+          "state": "default"
+        }
+      },
+      "menu-item-03": {
+        "parent": "menu",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "emphasis": "strong",
+          "state": "default"
+        }
+      },
+      "help": {
+        "parent": "menu",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "emphasis": "default",
+          "state": "default"
+        }
+      },
+      "loyalty": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/loyalty-container-hi",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/sm"
+        }
+      },
+      "reward": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "Remote, read only style"
+        }
+      },
+      "status-points": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "Remote, read only style"
+        }
+      },
+      "nights": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "Remote, read only style"
+        }
+      },
+      "loyalty-status-v2": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-mid",
+          "layoutSizingHorizontal": "FILL",
+          "height": 64
+        },
+        "propConfigurations": {
+          "status": "classic"
+        }
+      },
+      "menu-item-04": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "emphasis": "strong",
+          "state": "default"
+        }
+      },
+      "simple-nav-item": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "emphasis": "default",
+          "state": "default"
+        }
+      },
+      "logout": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "emphasis": "default",
+          "state": "default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "login=true",
+      "configuration": {
+        "login": true
+      },
+      "elements": {
+        "wrapper": {
+          "children": [
+            "webbutton-icon",
+            "loyalty",
+            "menu"
+          ]
+        },
+        "loyalty": {
+          "parent": "loyalty"
+        },
+        "title": {
+          "parent": "loyalty",
+          "styles": {
+            "textStyleId": "title-02",
+            "textAlignVertical": "TOP"
+          }
+        },
+        "reward": {
+          "parent": "loyalty"
+        },
+        "status-points": {
+          "parent": "loyalty"
+        },
+        "nights": {
+          "parent": "loyalty"
+        },
+        "loyalty-status-v2": {
+          "parent": "loyalty"
+        },
+        "menu": {
+          "children": [
+            "menu-item-01",
+            "menu-item-02",
+            "menu-item-03",
+            "menu-item-04",
+            "webseparator",
+            "simple-nav-item",
+            "logout"
+          ]
+        },
+        "menu-item-04": {
+          "parent": "menu"
+        },
+        "simple-nav-item": {
+          "parent": "menu"
+        },
+        "logout": {
+          "parent": "menu"
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

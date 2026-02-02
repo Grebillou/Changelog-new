@@ -1,0 +1,183 @@
+{
+  "title": "💠 web.tooltip",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "text": {
+      "type": "text"
+    },
+    "caret": {
+      "type": "vector"
+    }
+  },
+  "props": {
+    "text": {
+      "type": "string",
+      "default": "Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit donec id elit non mi porta gravida at eget metus. "
+    },
+    "alignment": {
+      "type": "string",
+      "default": "start",
+      "enum": [
+        "center",
+        "start",
+        "end"
+      ]
+    },
+    "position-to-trigger": {
+      "type": "string",
+      "default": "bottom",
+      "enum": [
+        "bottom",
+        "left",
+        "right",
+        "top"
+      ]
+    }
+  },
+  "default": {
+    "name": "alignment=start, position to trigger=bottom",
+    "elements": {
+      "root": {
+        "children": [
+          "text",
+          "caret"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "effectStyleId": "default-up",
+          "cornerRadius": "breakpoints/wel/sem/borderRadius/container-high",
+          "width": 288,
+          "layoutMode": "VERTICAL",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/md"
+        }
+      },
+      "text": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL",
+          "textStyleId": "body-default-02"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/text"
+          }
+        }
+      },
+      "caret": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "width": 14,
+          "height": 8,
+          "x": 16,
+          "y": -8,
+          "layoutPositioning": "ABSOLUTE",
+          "strokeAlign": "CENTER"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "alignment=start, position to trigger=left",
+      "configuration": {
+        "position to trigger": "left"
+      },
+      "invalid": true
+    },
+    {
+      "name": "alignment=start, position to trigger=right",
+      "configuration": {
+        "position to trigger": "right"
+      },
+      "invalid": true
+    },
+    {
+      "name": "alignment=start, position to trigger=top",
+      "configuration": {
+        "position to trigger": "top"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "effectStyleId": "default-bottom",
+            "primaryAxisAlignItems": "MAX"
+          }
+        },
+        "caret": {
+          "styles": {
+            "y": 120
+          }
+        }
+      }
+    },
+    {
+      "name": "alignment=center, position to trigger=bottom",
+      "configuration": {
+        "alignment": "center"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "counterAxisAlignItems": "CENTER"
+          }
+        },
+        "caret": {
+          "styles": {
+            "x": 137
+          }
+        }
+      }
+    },
+    {
+      "name": "alignment=end, position to trigger=bottom",
+      "configuration": {
+        "alignment": "end"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "counterAxisAlignItems": "MAX"
+          }
+        },
+        "caret": {
+          "styles": {
+            "x": 258
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [
+    {
+      "position to trigger": "left"
+    },
+    {
+      "position to trigger": "right"
+    }
+  ],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T10:22:27.351Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "11410:7761",
+      "nodeId": "133457:37"
+    }
+  }
+}

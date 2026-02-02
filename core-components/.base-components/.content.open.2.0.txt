@@ -1,0 +1,100 @@
+{
+  "title": ".content.open",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "slot": {
+      "type": "slot"
+    },
+    "here-is-the-place-for-content-paragraphs-and-listingslisting-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore-magnaaliqua-ut-enid-minim-veniam-quis-nostrud-exercitation-ullamco-laboris-nisi-ut-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore": {
+      "type": "text",
+      "detectedIn": "state=text filed"
+    }
+  },
+  "props": {
+    "state": {
+      "type": "string",
+      "default": "slot",
+      "enum": [
+        "slot",
+        "text filed"
+      ]
+    }
+  },
+  "default": {
+    "name": "state=slot",
+    "elements": {
+      "root": {
+        "children": [
+          "slot"
+        ],
+        "styles": {
+          "width": 257,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 10,
+          "paddingRight": 32
+        }
+      },
+      "slot": {
+        "parent": "root",
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "description": "true"
+        }
+      },
+      "here-is-the-place-for-content-paragraphs-and-listingslisting-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore-magnaaliqua-ut-enid-minim-veniam-quis-nostrud-exercitation-ullamco-laboris-nisi-ut-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02",
+          "textAlignVertical": "CENTER"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "state=text filed",
+      "configuration": {
+        "state": "text filed"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "here-is-the-place-for-content-paragraphs-and-listingslisting-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore-magnaaliqua-ut-enid-minim-veniam-quis-nostrud-exercitation-ullamco-laboris-nisi-ut-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore"
+          ],
+          "styles": {
+            "width": 343
+          }
+        },
+        "here-is-the-place-for-content-paragraphs-and-listingslisting-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore-magnaaliqua-ut-enid-minim-veniam-quis-nostrud-exercitation-ullamco-laboris-nisi-ut-lorem-ipsum-dolor-sit-amet-consectetur-adipisicing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T07:37:10.166Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "1479:16479",
+      "nodeId": "146969:251"
+    }
+  }
+}

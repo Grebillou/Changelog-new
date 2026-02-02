@@ -1,0 +1,313 @@
+{
+  "title": "webpagination-default",
+  "anatomy": {
+    "1": {
+      "type": "instance",
+      "instanceOf": "basebutton"
+    },
+    "2": {
+      "type": "instance",
+      "instanceOf": "basebutton"
+    },
+    "3": {
+      "type": "instance",
+      "instanceOf": "basebutton"
+    },
+    "4": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023)",
+      "instanceOf": "basebutton"
+    },
+    "root": {
+      "type": "container"
+    },
+    "webbutton-icon": {
+      "type": "instance",
+      "instanceOf": "webbutton-icon"
+    },
+    "ellipsis": {
+      "type": "instance",
+      "instanceOf": "basebutton"
+    },
+    "last": {
+      "type": "instance",
+      "instanceOf": "basebutton"
+    },
+    "basebutton": {
+      "type": "instance",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279)",
+      "instanceOf": "basebutton"
+    }
+  },
+  "props": {
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767)",
+    "elements": {
+      "1": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "layoutSizingHorizontal": "HUG",
+          "height": 32
+        },
+        "propConfigurations": {
+          "number": "1",
+          "state": "current",
+          "size": "small"
+        }
+      },
+      "2": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "HUG",
+          "height": 32
+        },
+        "propConfigurations": {
+          "number": "2",
+          "state": "default",
+          "size": "small"
+        }
+      },
+      "3": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "HUG",
+          "height": 32
+        },
+        "propConfigurations": {
+          "number": "3",
+          "state": "default",
+          "size": "small"
+        }
+      },
+      "4": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "HUG",
+          "height": 40
+        },
+        "propConfigurations": {
+          "number": "",
+          "state": "default",
+          "size": "default"
+        }
+      },
+      "root": {
+        "children": [
+          "webbutton-icon",
+          "1",
+          "2",
+          "3",
+          "ellipsis",
+          "last",
+          "webbutton-icon"
+        ],
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/grid/fullGrid",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md"
+        }
+      },
+      "webbutton-icon": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "16040482304",
+          "size": "xs",
+          "function": "secondary",
+          "state": "default"
+        }
+      },
+      "ellipsis": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "HUG",
+          "height": 32
+        },
+        "propConfigurations": {
+          "number": "",
+          "state": "default",
+          "size": "small"
+        }
+      },
+      "last": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "HUG",
+          "height": 32
+        },
+        "propConfigurations": {
+          "number": "12",
+          "state": "default",
+          "size": "small"
+        }
+      },
+      "basebutton": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "layoutSizingHorizontal": "HUG",
+          "height": 40
+        },
+        "propConfigurations": {
+          "number": "1",
+          "state": "current",
+          "size": "default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=tablet (768-1023)",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "1": {
+          "propConfigurations": {
+            "size": "default"
+          }
+        },
+        "2": {
+          "propConfigurations": {
+            "size": "default"
+          }
+        },
+        "3": {
+          "propConfigurations": {
+            "size": "default"
+          }
+        },
+        "4": {
+          "parent": "root"
+        },
+        "root": {
+          "children": [
+            "webbutton-icon",
+            "1",
+            "2",
+            "3",
+            "4",
+            "last",
+            "webbutton-icon"
+          ]
+        },
+        "webbutton-icon": {
+          "propConfigurations": {
+            "size": "sm"
+          }
+        },
+        "last": {
+          "propConfigurations": {
+            "size": "default"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279)",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "2": {
+          "propConfigurations": {
+            "size": "default"
+          }
+        },
+        "3": {
+          "propConfigurations": {
+            "size": "default"
+          }
+        },
+        "root": {
+          "children": [
+            "webbutton-icon",
+            "basebutton",
+            "2",
+            "3",
+            "ellipsis",
+            "last",
+            "webbutton-icon"
+          ]
+        },
+        "webbutton-icon": {
+          "propConfigurations": {
+            "size": "sm"
+          }
+        },
+        "basebutton": {
+          "parent": "root"
+        },
+        "ellipsis": {
+          "propConfigurations": {
+            "size": "default"
+          }
+        },
+        "last": {
+          "propConfigurations": {
+            "size": "default"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "1": {
+          "propConfigurations": {
+            "size": "default"
+          }
+        },
+        "2": {
+          "propConfigurations": {
+            "size": "default"
+          }
+        },
+        "3": {
+          "propConfigurations": {
+            "size": "default"
+          }
+        },
+        "webbutton-icon": {
+          "propConfigurations": {
+            "size": "sm"
+          }
+        },
+        "ellipsis": {
+          "propConfigurations": {
+            "size": "default"
+          }
+        },
+        "last": {
+          "propConfigurations": {
+            "size": "default"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

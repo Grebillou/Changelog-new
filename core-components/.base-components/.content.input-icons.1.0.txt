@@ -1,0 +1,67 @@
+{
+  "title": "contentinput-icons",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "instance",
+      "instanceOf": "webicon-slot"
+    }
+  },
+  "props": {
+    "state": {
+      "type": "string",
+      "default": "error",
+      "enum": [
+        "error",
+        "success"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=error",
+    "elements": {
+      "root": {
+        "children": [
+          "icon"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4
+        }
+      },
+      "icon": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "16040481905",
+          "size": "sm",
+          "display": "default",
+          "background": "brand"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=success",
+      "configuration": {
+        ":state": "success"
+      },
+      "elements": {
+        "icon": {
+          "propConfigurations": {
+            "icon": "16040482093"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

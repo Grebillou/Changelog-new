@@ -1,0 +1,82 @@
+{
+  "title": ".logo-brand-container",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "slot-leaf": {
+      "type": "slot"
+    }
+  },
+  "props": {
+    "breakpoint": {
+      "type": "string",
+      "default": "—",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop (1024+)",
+        "—"
+      ]
+    },
+    "display": {
+      "type": "string",
+      "default": "navigation-bar",
+      "enum": [
+        "footer",
+        "navigation-bar"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=—, display=navigation-bar",
+    "elements": {
+      "root": {
+        "children": [
+          "slot-leaf"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "slot-leaf": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        }
+      }
+    }
+  },
+  "invalidVariantCombinations": [
+    {
+      "display": "footer"
+    },
+    {
+      "breakpoint": "mobile (320-767)"
+    },
+    {
+      "breakpoint": "tablet (768-1023)"
+    },
+    {
+      "breakpoint": "desktop (1024+)"
+    }
+  ],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-08T12:36:24.140Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "2187:10836",
+      "nodeId": "103:25338"
+    }
+  }
+}

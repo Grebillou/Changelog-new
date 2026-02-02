@@ -1,0 +1,62 @@
+{
+  "title": "base-video",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "video": {
+      "type": "instance",
+      "instanceOf": "play-48"
+    }
+  },
+  "props": {
+    "icon-size": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "large"
+      ]
+    }
+  },
+  "default": {
+    "name": "icon-size=default",
+    "elements": {
+      "root": {
+        "children": [
+          "video"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/overlay-mid",
+          "height": 320
+        }
+      },
+      "video": {
+        "parent": "root",
+        "styles": {
+          "x": 144,
+          "y": 136,
+          "width": "breakpoints/wel/sem/sizing/icon/lg",
+          "height": "breakpoints/wel/sem/sizing/icon/lg"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "icon-size=large",
+      "configuration": {
+        "icon-size": "large"
+      },
+      "elements": {
+        "video": {
+          "styles": {
+            "x": 120,
+            "y": 112
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

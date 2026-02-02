@@ -1,0 +1,580 @@
+{
+  "title": "search-engine",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "slots": {
+      "type": "container"
+    },
+    "autocomplete": {
+      "type": "container"
+    },
+    "webautocomplete": {
+      "type": "instance",
+      "instanceOf": "webautocomplete"
+    },
+    "separator": {
+      "type": "container"
+    },
+    "date-picker": {
+      "type": "container"
+    },
+    "container": {
+      "type": "container"
+    },
+    "calendar-24": {
+      "type": "instance",
+      "instanceOf": "calendar-24"
+    },
+    "webdate-picker": {
+      "type": "instance",
+      "instanceOf": "webdate-picker"
+    },
+    "occupant-adult": {
+      "type": "instance",
+      "instanceOf": "occupant-adult"
+    },
+    "webinput-text": {
+      "type": "instance",
+      "instanceOf": "webinput-text"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    },
+    "roomguest": {
+      "type": "container",
+      "detectedIn": "type=search, display=condensed, breakpoint=desktop-md (1280-1439)"
+    },
+    "check-24": {
+      "type": "instance",
+      "detectedIn": "type=search, display=condensed, breakpoint=desktop-md (1280-1439)",
+      "instanceOf": "check-24"
+    },
+    "label": {
+      "type": "text",
+      "detectedIn": "type=search, display=condensed, breakpoint=desktop-md (1280-1439)"
+    }
+  },
+  "props": {
+    "room": {
+      "type": "boolean",
+      "default": true
+    },
+    "type": {
+      "type": "string",
+      "default": "search",
+      "enum": [
+        "booking",
+        "search"
+      ]
+    },
+    "display": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "condensed"
+      ]
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "desktop-md (1280-1439)",
+      "enum": [
+        "desktop-md (1280-1439)",
+        "desktop-sm (1024-1279)",
+        "tablet (768-1023)",
+        "mobile (320-767)"
+      ]
+    },
+    "date-picker": {
+      "type": "boolean",
+      "default": true
+    },
+    "special-rates": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "type=search, display=default, breakpoint=desktop-md (1280-1439)",
+    "elements": {
+      "root": {
+        "children": [
+          "slots",
+          "webbutton"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface",
+          "cornerRadius": "radius/wel/sem/borderRadius/4xl",
+          "width": 1152,
+          "height": 72,
+          "minHeight": 72,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeWeight": "borders/wel/sem/borderWidth/default",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/sm",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/sm"
+        }
+      },
+      "slots": {
+        "parent": "root",
+        "children": [
+          "autocomplete",
+          "separator",
+          "date-picker",
+          "separator",
+          "date-picker"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL"
+        }
+      },
+      "autocomplete": {
+        "parent": "slots",
+        "children": [
+          "webautocomplete"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-v"
+        }
+      },
+      "webautocomplete": {
+        "parent": "autocomplete",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon-left": "true",
+          "action": "false",
+          "clear-icon": "false",
+          "optional-label": "true",
+          "assistive-text": "false",
+          "label": "true",
+          "type": "1385556552",
+          "display": "embed",
+          "state": "default"
+        }
+      },
+      "separator": {
+        "parent": "slots",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "cornerRadius": 6,
+          "width": 1,
+          "layoutSizingVertical": "FILL"
+        }
+      },
+      "date-picker": {
+        "parent": "slots",
+        "children": [
+          "container"
+        ],
+        "styles": {
+          "minWidth": 220,
+          "maxWidth": 300,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetStretch/sm-v"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/room"
+          }
+        }
+      },
+      "container": {
+        "parent": "date-picker",
+        "children": [
+          "occupant-adult",
+          "webinput-text"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+        }
+      },
+      "calendar-24": {
+        "parent": "container",
+        "styles": {
+          "width": 24,
+          "height": 24
+        }
+      },
+      "webdate-picker": {
+        "parent": "container",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "custom-content": "false",
+          "open": "false",
+          "error-message": "false",
+          "breakpoint": "desktop"
+        }
+      },
+      "occupant-adult": {
+        "parent": "container",
+        "styles": {
+          "width": 24,
+          "height": 24
+        }
+      },
+      "webinput-text": {
+        "parent": "container",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "assistive-text": "false",
+          "assist-txt": "assistive-text",
+          "message": "message",
+          "optional": "false",
+          "label": "combien-serez-vous",
+          "state": "filled"
+        }
+      },
+      "webbutton": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/accent",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "1333975809",
+          "right-icon": "1333975809",
+          "label": "rechercher",
+          "size": "lg",
+          "function": "primary",
+          "state": "default"
+        }
+      },
+      "roomguest": {
+        "children": [
+          "container"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/pinchHorizontal/sm",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/pinchHorizontal/sm"
+        }
+      },
+      "check-24": {
+        "styles": {
+          "width": 24,
+          "height": 24
+        }
+      },
+      "label": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-02"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "type=search, display=default, breakpoint=desktop-sm (1024-1279)",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 960
+          }
+        },
+        "webautocomplete": {
+          "propConfigurations": {
+            "action": "false",
+            "clear-icon": "false",
+            "assistive-text": "false"
+          }
+        },
+        "webdate-picker": {
+          "propConfigurations": {
+            "custom-content": "false",
+            "open": "true",
+            "error-message": "false"
+          }
+        },
+        "webinput-text": {
+          "propConfigurations": {
+            "assistive-text": "true",
+            "optional": "false"
+          }
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=search, display=default, breakpoint=tablet (768-1023)",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "autocomplete"
+          ],
+          "styles": {
+            "width": 704,
+            "height": 64,
+            "minHeight": 64,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0
+          }
+        },
+        "autocomplete": {
+          "parent": "root"
+        },
+        "webautocomplete": {
+          "propConfigurations": {
+            "action": "false",
+            "clear-icon": "false",
+            "assistive-text": "false"
+          }
+        },
+        "webdate-picker": {
+          "propConfigurations": {
+            "custom-content": "false",
+            "open": "true",
+            "error-message": "false"
+          }
+        },
+        "webinput-text": {
+          "propConfigurations": {
+            "assistive-text": "true",
+            "optional": "false"
+          }
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=search, display=default, breakpoint=mobile (320-767)",
+      "configuration": {
+        "breakpoint": "mobile (320-767)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "autocomplete"
+          ],
+          "styles": {
+            "width": 343,
+            "height": 64,
+            "minHeight": 64,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0
+          }
+        },
+        "autocomplete": {
+          "parent": "root"
+        },
+        "webautocomplete": {
+          "propConfigurations": {
+            "action": "false",
+            "clear-icon": "false",
+            "assistive-text": "false"
+          }
+        },
+        "webdate-picker": {
+          "propConfigurations": {
+            "custom-content": "false",
+            "open": "true",
+            "error-message": "false"
+          }
+        },
+        "webinput-text": {
+          "propConfigurations": {
+            "assistive-text": "true",
+            "optional": "false"
+          }
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=search, display=condensed, breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "display": "condensed"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 960,
+            "minWidth": 960,
+            "minHeight": null
+          }
+        },
+        "slots": {
+          "children": [
+            "webautocomplete",
+            "separator",
+            "date-picker",
+            "separator",
+            "date-picker",
+            "separator",
+            "roomguest"
+          ]
+        },
+        "webautocomplete": {
+          "parent": "slots",
+          "styles": {
+            "layoutSizingHorizontal": "HUG"
+          },
+          "propConfigurations": {
+            "icon-left": "false",
+            "action": "false",
+            "clear-icon": "true",
+            "label": "false",
+            "optional-label": "false",
+            "assistive-text": "false",
+            "state": "filled"
+          }
+        },
+        "separator": {
+          "styles": {
+            "height": 40,
+            "layoutSizingVertical": "FIXED"
+          }
+        },
+        "date-picker": {
+          "propReferences": {
+            "visible": null
+          }
+        },
+        "container": {
+          "parent": "roomguest",
+          "children": [
+            "check-24",
+            "label"
+          ],
+          "styles": {
+            "counterAxisAlignItems": "CENTER",
+            "layoutSizingHorizontal": "HUG"
+          }
+        },
+        "webdate-picker": {
+          "propConfigurations": {
+            "custom-content": "false",
+            "open": "true",
+            "error-message": "false"
+          }
+        },
+        "webinput-text": {
+          "propConfigurations": {
+            "assistive-text": "true",
+            "optional": "false"
+          }
+        },
+        "roomguest": {
+          "parent": "slots"
+        },
+        "check-24": {
+          "parent": "container"
+        },
+        "label": {
+          "parent": "container"
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false",
+            "label": "explorer",
+            "size": "sm"
+          }
+        }
+      }
+    },
+    {
+      "name": "type=booking, display=default, breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "type": "booking"
+      },
+      "elements": {
+        "webautocomplete": {
+          "propConfigurations": {
+            "action": "false",
+            "clear-icon": "false",
+            "assistive-text": "false"
+          }
+        },
+        "webdate-picker": {
+          "propConfigurations": {
+            "custom-content": "false",
+            "open": "true",
+            "error-message": "false"
+          }
+        },
+        "webinput-text": {
+          "propConfigurations": {
+            "assistive-text": "true",
+            "optional": "false"
+          }
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

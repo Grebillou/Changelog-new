@@ -1,0 +1,163 @@
+{
+  "title": "contentinput",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "left-icon": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "instance",
+      "instanceOf": "webicon-slot"
+    },
+    "text": {
+      "type": "instance",
+      "instanceOf": "contentinput-text"
+    },
+    "right-icons": {
+      "type": "container"
+    },
+    "icons-status": {
+      "type": "instance",
+      "instanceOf": "contentinput-icons"
+    },
+    "icons-action": {
+      "type": "instance",
+      "instanceOf": "webicon-slot"
+    }
+  },
+  "props": {
+    "icon-right": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon-left": {
+      "type": "boolean",
+      "default": true
+    },
+    "action": {
+      "type": "boolean",
+      "default": false
+    },
+    "icon-status": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "left-icon",
+          "text",
+          "right-icons"
+        ],
+        "styles": {
+          "width": 179,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8
+        }
+      },
+      "left-icon": {
+        "parent": "root",
+        "children": [
+          "icon"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/Icon-left"
+          }
+        }
+      },
+      "icon": {
+        "parent": "left-icon",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "16040482230",
+          "size": "sm",
+          "display": "default",
+          "background": "brand"
+        }
+      },
+      "text": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "input": "input-text",
+          "placeholder": "placeholder-text",
+          "typing": "input-text-typ",
+          "state": "placeholder"
+        }
+      },
+      "right-icons": {
+        "parent": "root",
+        "children": [
+          "icons-status",
+          "icons-action"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 4
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/Icon-right"
+          }
+        }
+      },
+      "icons-status": {
+        "parent": "right-icons",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "state": "error"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/-> icon-status"
+          }
+        }
+      },
+      "icons-action": {
+        "parent": "right-icons",
+        "styles": {
+          "visible": false,
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "16040482095",
+          "size": "sm",
+          "display": "default",
+          "background": "brand"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/-> action"
+          }
+        }
+      }
+    }
+  },
+  "invalidConfigurations": []
+}

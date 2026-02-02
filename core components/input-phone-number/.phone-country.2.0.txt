@@ -1,0 +1,179 @@
+{
+  "title": ".phone-country",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "country-flag": {
+      "type": "instance",
+      "instanceOf": "country-flag"
+    },
+    "dropdown-section": {
+      "type": "container"
+    },
+    "country-code": {
+      "type": "text"
+    },
+    "chevron-down-18": {
+      "type": "instance",
+      "instanceOf": "chevron-down-18"
+    },
+    "chevron-up-18": {
+      "type": "instance",
+      "detectedIn": ":state=default, open=True",
+      "instanceOf": "chevron-up-18"
+    }
+  },
+  "props": {
+    "open": {
+      "type": "boolean",
+      "default": false,
+      "x-platform": {
+        "FIGMA": {
+          "type": "VARIANT"
+        }
+      }
+    },
+    "country-code": {
+      "type": "string",
+      "default": "FR"
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "disabled"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default, open=False",
+    "elements": {
+      "root": {
+        "children": [
+          "country-flag",
+          "dropdown-section"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "height": 48,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/outline-hi",
+          "strokeWeight": "breakpoints/wel/sem/borderWidth/default",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xs",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v",
+          "topLeftRadius": "breakpoints/wel/sem/borderRadius/input",
+          "bottomLeftRadius": "breakpoints/wel/sem/borderRadius/input"
+        }
+      },
+      "country-flag": {
+        "parent": "root",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        }
+      },
+      "dropdown-section": {
+        "parent": "root",
+        "children": [
+          "country-code",
+          "chevron-down-18"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "country-code": {
+        "parent": "dropdown-section",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "input-03"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/country code"
+          }
+        }
+      },
+      "chevron-down-18": {
+        "parent": "dropdown-section",
+        "styles": {
+          "width": 18,
+          "height": 18
+        }
+      },
+      "chevron-up-18": {
+        "styles": {
+          "width": 18,
+          "height": 18
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=default, open=True",
+      "configuration": {
+        "open": true
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/focus",
+            "strokeWeight": "breakpoints/wel/sem/borderWidth/strong"
+          }
+        },
+        "dropdown-section": {
+          "children": [
+            "country-code",
+            "chevron-up-18"
+          ]
+        },
+        "chevron-up-18": {
+          "parent": "dropdown-section"
+        }
+      }
+    },
+    {
+      "name": ":state=disabled, open=False",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "opacity": 0.38
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T16:02:44.684Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "67054:350412",
+      "nodeId": "160014:737"
+    }
+  }
+}

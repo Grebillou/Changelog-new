@@ -1,0 +1,78 @@
+{
+  "title": ".base-anchor",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    },
+    "chevron-down-24": {
+      "type": "instance",
+      "instanceOf": "chevron-down-24"
+    }
+  },
+  "props": {
+    "text": {
+      "type": "string",
+      "default": "Explore more"
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "label",
+          "chevron-down-24"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "paddingBottom": "breakpoints/wel/sem/spacingDynamic/pinchVertical/xl"
+        }
+      },
+      "label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-01",
+          "textAlignHorizontal": "CENTER"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/text"
+          }
+        }
+      },
+      "chevron-down-24": {
+        "parent": "root",
+        "styles": {
+          "width": 24,
+          "height": 24
+        }
+      }
+    }
+  },
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T11:23:39.817Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "2163:2313",
+      "nodeId": "2163:5391"
+    }
+  }
+}

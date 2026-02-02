@@ -1,0 +1,159 @@
+{
+  "title": ".content-row-title",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "line-title": {
+      "type": "text"
+    },
+    "row-title-expand": {
+      "type": "text",
+      "detectedIn": "type=expand"
+    },
+    "right-icon": {
+      "type": "icon",
+      "detectedIn": "type=expand"
+    },
+    "icon": {
+      "type": "icon",
+      "detectedIn": "type=icon+text"
+    }
+  },
+  "props": {
+    "text": {
+      "type": "string",
+      "default": "Line title"
+    },
+    "type": {
+      "type": "string",
+      "default": "text",
+      "enum": [
+        "text",
+        "empty",
+        "expand",
+        "icon+text"
+      ]
+    }
+  },
+  "default": {
+    "name": "type=text",
+    "elements": {
+      "root": {
+        "children": [
+          "line-title"
+        ],
+        "styles": {
+          "width": 250,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/md",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/pinchVertical/md"
+        }
+      },
+      "line-title": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-01"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/text"
+          }
+        }
+      },
+      "row-title-expand": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/link",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-01"
+        }
+      },
+      "right-icon": {
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        }
+      },
+      "icon": {
+        "styles": {
+          "width": 24,
+          "height": 24
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "type=empty",
+      "configuration": {
+        "type": "empty"
+      }
+    },
+    {
+      "name": "type=expand",
+      "configuration": {
+        "type": "expand"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "row-title-expand",
+            "right-icon"
+          ],
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+          }
+        },
+        "row-title-expand": {
+          "parent": "root"
+        },
+        "right-icon": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": "type=icon+text",
+      "configuration": {
+        "type": "icon+text"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "icon",
+            "line-title"
+          ],
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+          }
+        },
+        "icon": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T09:10:30.519Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "3931:982",
+      "nodeId": "69099:330219"
+    }
+  }
+}

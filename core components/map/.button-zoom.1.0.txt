@@ -1,0 +1,141 @@
+{
+  "title": "button-zoom",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "zoom-in": {
+      "type": "instance",
+      "instanceOf": "plus-24"
+    },
+    "zoom-out": {
+      "type": "instance",
+      "detectedIn": "action=zoom out, :state=default",
+      "instanceOf": "minus-24"
+    }
+  },
+  "props": {
+    "action": {
+      "type": "string",
+      "default": "zoom in",
+      "enum": [
+        "zoom out",
+        "zoom in"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "pressed",
+        "focus"
+      ]
+    }
+  },
+  "default": {
+    "name": "action=zoom in, :state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "zoom-in"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "width": 40,
+          "height": 40,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "topLeftRadius": "radius/wel/sem/borderRadius/sm",
+          "topRightRadius": "radius/wel/sem/borderRadius/sm"
+        }
+      },
+      "zoom-in": {
+        "parent": "root",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        }
+      },
+      "zoom-out": {
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "action=zoom in, :state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/hover/surface-container-mid"
+          }
+        }
+      }
+    },
+    {
+      "name": "action=zoom in, :state=pressed",
+      "configuration": {
+        ":state": "pressed"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/pressed/surface-container-mid"
+          }
+        }
+      }
+    },
+    {
+      "name": "action=zoom in, :state=focus",
+      "configuration": {
+        ":state": "focus"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "primaryAxisAlignItems": "MIN",
+            "strokes": "colorModes/wel/sem/color/focus/outline",
+            "strokeAlign": "OUTSIDE",
+            "strokeWeight": "borders/wel/sem/borderWidth/strong"
+          }
+        }
+      }
+    },
+    {
+      "name": "action=zoom out, :state=default",
+      "configuration": {
+        "action": "zoom out"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "zoom-out"
+          ],
+          "styles": {
+            "topLeftRadius": 0,
+            "topRightRadius": 0,
+            "bottomLeftRadius": "radius/wel/sem/borderRadius/sm",
+            "bottomRightRadius": "radius/wel/sem/borderRadius/sm"
+          }
+        },
+        "zoom-out": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

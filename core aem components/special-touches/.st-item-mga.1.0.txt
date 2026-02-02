@@ -1,0 +1,187 @@
+{
+  "title": "st-item-mga",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "heading": {
+      "type": "container",
+      "detectedIn": ":state=expanded"
+    },
+    "subtitle": {
+      "type": "text",
+      "detectedIn": ":state=expanded"
+    },
+    "description": {
+      "type": "text",
+      "detectedIn": ":state=expanded"
+    },
+    "focus": {
+      "type": "vector",
+      "detectedIn": ":state=expanded"
+    },
+    "mgalink": {
+      "type": "instance",
+      "detectedIn": ":state=expanded",
+      "instanceOf": "mgalink"
+    }
+  },
+  "props": {
+    "subtitle": {
+      "type": "boolean",
+      "default": true
+    },
+    "focus": {
+      "type": "boolean",
+      "default": false
+    },
+    "state": {
+      "type": "string",
+      "default": "collapsed",
+      "enum": [
+        "collapsed",
+        "expanded"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=collapsed",
+    "elements": {
+      "root": {
+        "children": [
+          "title"
+        ],
+        "styles": {
+          "width": 302,
+          "height": 28,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "title": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-inverse",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "expressive/heading-05",
+          "textAlignHorizontal": "CENTER"
+        }
+      },
+      "heading": {
+        "styles": {
+          "maxWidth": 388,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs"
+        }
+      },
+      "subtitle": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-inverse",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "ui/label-01"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/subtitle"
+          }
+        }
+      },
+      "description": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-inverse",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "ui/body-02"
+        }
+      },
+      "focus": {
+        "styles": {
+          "visible": false,
+          "width": 396,
+          "height": 184,
+          "x": -4,
+          "y": -4,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/focus/outline",
+          "strokeAlign": "OUTSIDE",
+          "strokeWeight": 2
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/focus"
+          }
+        }
+      },
+      "mgalink": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon-right": "true",
+          "icon-left": "false",
+          "variant": "icon",
+          "state": "defaut",
+          "inverse": "false"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=expanded",
+      "configuration": {
+        ":state": "expanded"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "heading",
+            "description",
+            "focus",
+            "mgalink"
+          ],
+          "styles": {
+            "width": 388,
+            "maxWidth": 422,
+            "counterAxisAlignItems": "MIN",
+            "itemSpacing": "breakpoints/wel/sem/spacingDynamic/withinSection/sm"
+          }
+        },
+        "heading": {
+          "parent": "root"
+        },
+        "title": {
+          "parent": "heading",
+          "styles": {
+            "textAlignHorizontal": "LEFT"
+          }
+        },
+        "subtitle": {
+          "parent": "heading"
+        },
+        "description": {
+          "parent": "root"
+        },
+        "focus": {
+          "parent": "root"
+        },
+        "mgalink": {
+          "parent": "root",
+          "propConfigurations": {
+            "icon-left": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

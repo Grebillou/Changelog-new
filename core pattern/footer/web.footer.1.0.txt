@@ -1,0 +1,443 @@
+{
+  "title": "webfooter-all",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "footercontentfrieze": {
+      "type": "instance",
+      "instanceOf": "footercontentfrieze"
+    },
+    "webseparator": {
+      "type": "instance",
+      "instanceOf": "webseparator"
+    },
+    "footercontentnewsletter": {
+      "type": "instance",
+      "instanceOf": "footercontentnewsletter"
+    },
+    "footercontenthelp": {
+      "type": "instance",
+      "instanceOf": "footercontenthelp"
+    },
+    "footercontentmenu": {
+      "type": "instance",
+      "instanceOf": "footercontentmenu"
+    },
+    "footercontentloyalty": {
+      "type": "instance",
+      "instanceOf": "footercontentloyalty"
+    },
+    "footercontentsocial-networks": {
+      "type": "instance",
+      "instanceOf": "footercontentsocial-networks"
+    },
+    "footercontentbottom": {
+      "type": "instance",
+      "instanceOf": "footercontentbottom"
+    },
+    "2col": {
+      "type": "container",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279), variant=full"
+    }
+  },
+  "props": {
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    },
+    "variant": {
+      "type": "string",
+      "default": "full",
+      "enum": [
+        "full",
+        "light"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767), variant=full",
+    "elements": {
+      "root": {
+        "children": [
+          "wrapper"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-mid",
+          "width": 320,
+          "minWidth": 320,
+          "maxWidth": 767,
+          "layoutMode": "VERTICAL",
+          "paddingLeft": "breakpoints/wel/sem/sizing/grid/margins",
+          "paddingRight": "breakpoints/wel/sem/sizing/grid/margins"
+        }
+      },
+      "wrapper": {
+        "parent": "root",
+        "children": [
+          "footercontentfrieze",
+          "webseparator",
+          "footercontentnewsletter",
+          "webseparator",
+          "footercontenthelp",
+          "footercontentmenu",
+          "footercontentloyalty",
+          "footercontentsocial-networks",
+          "footercontentbottom"
+        ],
+        "styles": {
+          "minWidth": 288,
+          "maxWidth": 735,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/xl",
+          "paddingTop": "breakpoints/wel/sem/spacingDynamic/pinchVertical/3xl",
+          "paddingBottom": "breakpoints/wel/sem/spacingDynamic/pinchVertical/3xl"
+        }
+      },
+      "footercontentfrieze": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "breakpoint": "mobile-320-767",
+          "display": "frieze"
+        }
+      },
+      "webseparator": {
+        "parent": "wrapper",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "layoutSizingHorizontal": "FILL",
+          "height": 1
+        }
+      },
+      "footercontentnewsletter": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "breakpoint": "mobile-320-767",
+          "variant": "default"
+        }
+      },
+      "footercontenthelp": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "breakpoint": "mobile-320-767"
+        }
+      },
+      "footercontentmenu": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "breakpoint": "mobile-320-767"
+        }
+      },
+      "footercontentloyalty": {
+        "parent": "wrapper",
+        "styles": {
+          "visible": false,
+          "layoutSizingVertical": "HUG",
+          "width": 343
+        },
+        "propConfigurations": {
+          "breakpoint": "mobile-320-767"
+        }
+      },
+      "footercontentsocial-networks": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "breakpoint": "mobile-320-767",
+          "alignment": "center"
+        }
+      },
+      "footercontentbottom": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "breakpoint": "mobile-320-767",
+          "content": "full"
+        }
+      },
+      "2col": {
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 129
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=mobile (320-767), variant=light",
+      "configuration": {
+        "variant": "light"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 375
+          }
+        },
+        "wrapper": {
+          "children": [
+            "footercontentmenu",
+            "footercontentnewsletter",
+            "webseparator",
+            "footercontentsocial-networks",
+            "webseparator",
+            "footercontentbottom"
+          ],
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/sm"
+          }
+        },
+        "footercontentnewsletter": {
+          "propConfigurations": {
+            "variant": "light"
+          }
+        },
+        "footercontentsocial-networks": {
+          "propConfigurations": {
+            "alignment": "left"
+          }
+        },
+        "footercontentbottom": {
+          "propConfigurations": {
+            "content": "light"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=tablet (768-1023), variant=full",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 768,
+            "minWidth": 768,
+            "maxWidth": 1023
+          }
+        },
+        "wrapper": {
+          "styles": {
+            "minWidth": 704,
+            "maxWidth": 959
+          }
+        },
+        "footercontentfrieze": {
+          "propConfigurations": {
+            "breakpoint": "tablet-768-1023"
+          }
+        },
+        "footercontentnewsletter": {
+          "propConfigurations": {
+            "breakpoint": "tablet-768-1023"
+          }
+        },
+        "footercontenthelp": {
+          "propConfigurations": {
+            "breakpoint": "tablet-768-1023"
+          }
+        },
+        "footercontentmenu": {
+          "propConfigurations": {
+            "breakpoint": "tablet-768-1023"
+          }
+        },
+        "footercontentloyalty": {
+          "propConfigurations": {
+            "breakpoint": "tablet-768-1023"
+          }
+        },
+        "footercontentsocial-networks": {
+          "propConfigurations": {
+            "breakpoint": "tablet-768-1023"
+          }
+        },
+        "footercontentbottom": {
+          "propConfigurations": {
+            "breakpoint": "tablet-768-1023"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279), variant=full",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1024,
+            "minWidth": 1024,
+            "maxWidth": 1279
+          }
+        },
+        "wrapper": {
+          "children": [
+            "footercontentfrieze",
+            "webseparator",
+            "2col",
+            "footercontentmenu",
+            "footercontentloyalty",
+            "footercontentsocial-networks",
+            "footercontentbottom"
+          ],
+          "styles": {
+            "minWidth": 959,
+            "maxWidth": 1215
+          }
+        },
+        "footercontentfrieze": {
+          "propConfigurations": {
+            "breakpoint": "desktop-sm-1024-1279"
+          }
+        },
+        "2col": {
+          "parent": "wrapper"
+        },
+        "footercontentnewsletter": {
+          "parent": "2col",
+          "propConfigurations": {
+            "breakpoint": "desktop-sm-1024-1279"
+          }
+        },
+        "footercontenthelp": {
+          "parent": "2col",
+          "propConfigurations": {
+            "breakpoint": "desktop-sm-1024-1279"
+          }
+        },
+        "footercontentmenu": {
+          "propConfigurations": {
+            "breakpoint": "desktop-sm-1024-1279"
+          }
+        },
+        "footercontentloyalty": {
+          "propConfigurations": {
+            "breakpoint": "desktop-sm-1024-1279"
+          }
+        },
+        "footercontentsocial-networks": {
+          "propConfigurations": {
+            "breakpoint": "desktop-sm-1024-1279"
+          }
+        },
+        "footercontentbottom": {
+          "propConfigurations": {
+            "breakpoint": "desktop-sm-1024-1279"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-md (1280-1439), variant=full",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1280,
+            "minWidth": 1280,
+            "maxWidth": null,
+            "counterAxisAlignItems": "CENTER"
+          }
+        },
+        "wrapper": {
+          "children": [
+            "footercontentfrieze",
+            "webseparator",
+            "2col",
+            "footercontentmenu",
+            "footercontentloyalty",
+            "footercontentsocial-networks",
+            "footercontentbottom"
+          ],
+          "styles": {
+            "minWidth": 1152,
+            "maxWidth": 1311,
+            "counterAxisAlignItems": "CENTER"
+          }
+        },
+        "footercontentfrieze": {
+          "propConfigurations": {
+            "breakpoint": "desktop-md-1280-1439"
+          }
+        },
+        "2col": {
+          "parent": "wrapper"
+        },
+        "footercontentnewsletter": {
+          "parent": "2col",
+          "propConfigurations": {
+            "breakpoint": "desktop-md-1280-1439"
+          }
+        },
+        "footercontenthelp": {
+          "parent": "2col",
+          "propConfigurations": {
+            "breakpoint": "desktop-md-1280-1439"
+          }
+        },
+        "footercontentmenu": {
+          "propConfigurations": {
+            "breakpoint": "desktop-md-1280-1439"
+          }
+        },
+        "footercontentloyalty": {
+          "propConfigurations": {
+            "breakpoint": "desktop-sm-1024-1279"
+          }
+        },
+        "footercontentsocial-networks": {
+          "propConfigurations": {
+            "breakpoint": "desktop-md-1280-1439"
+          }
+        },
+        "footercontentbottom": {
+          "propConfigurations": {
+            "breakpoint": "desktop-md-1280-1439"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

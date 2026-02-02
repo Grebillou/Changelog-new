@@ -1,0 +1,959 @@
+{
+  "title": "footer-brands",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "segments": {
+      "type": "container"
+    },
+    "luxury-segment": {
+      "type": "container"
+    },
+    "segment-title": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "quantity": {
+      "type": "container"
+    },
+    "": {
+      "type": "text"
+    },
+    "brand-logos": {
+      "type": "container"
+    },
+    "friezebrand-logo-01": {
+      "type": "instance",
+      "instanceOf": "footer-brand-logo"
+    },
+    "friezebrand-logo-02": {
+      "type": "instance",
+      "instanceOf": "footer-brand-logo"
+    },
+    "friezebrand-logo-03": {
+      "type": "instance",
+      "instanceOf": "footer-brand-logo"
+    },
+    "lifestyle-segment": {
+      "type": "container"
+    },
+    "premium-segment": {
+      "type": "container"
+    },
+    "midscale-segment": {
+      "type": "container"
+    },
+    "economy-segment": {
+      "type": "container"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    },
+    "carousel": {
+      "type": "container",
+      "detectedIn": "breakpoint=mobile (320-767), display=carousel"
+    },
+    "webbutton-icon": {
+      "type": "instance",
+      "detectedIn": "breakpoint=mobile (320-767), display=carousel",
+      "instanceOf": "webbutton-icon"
+    },
+    "content": {
+      "type": "container",
+      "detectedIn": "breakpoint=mobile (320-767), display=carousel"
+    },
+    "friezebrand-logo-04": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023), display=frieze",
+      "instanceOf": "footer-brand-logo"
+    },
+    "friezebrand-logo-05": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023), display=frieze",
+      "instanceOf": "footer-brand-logo"
+    },
+    "friezebrand-logo-06": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023), display=frieze",
+      "instanceOf": "footer-brand-logo"
+    },
+    "friezebrand-logo-07": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023), display=frieze",
+      "instanceOf": "footer-brand-logo"
+    },
+    "friezebrand-logo-08": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023), display=frieze",
+      "instanceOf": "footer-brand-logo"
+    },
+    "friezebrand-logo-09": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023), display=frieze",
+      "instanceOf": "footer-brand-logo"
+    },
+    "friezebrand-logo-10": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023), display=frieze",
+      "instanceOf": "footer-brand-logo"
+    },
+    "friezebrand-logo-11": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023), display=frieze",
+      "instanceOf": "footer-brand-logo"
+    },
+    "friezebrand-logo-12": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023), display=frieze",
+      "instanceOf": "footer-brand-logo"
+    },
+    "footer-brand-logo": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023), display=frieze",
+      "instanceOf": "footer-brand-logo"
+    }
+  },
+  "props": {
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    },
+    "display": {
+      "type": "string",
+      "default": "frieze",
+      "enum": [
+        "frieze",
+        "carousel"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767), display=frieze",
+    "elements": {
+      "root": {
+        "children": [
+          "segments",
+          "webbutton"
+        ],
+        "styles": {
+          "width": 343,
+          "minWidth": 320,
+          "maxWidth": 767,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/3xl"
+        }
+      },
+      "segments": {
+        "parent": "root",
+        "children": [
+          "luxury-segment",
+          "lifestyle-segment",
+          "premium-segment",
+          "midscale-segment",
+          "economy-segment"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg"
+        }
+      },
+      "luxury-segment": {
+        "parent": "segments",
+        "children": [
+          "segment-title",
+          "brand-logos"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/2xs"
+        }
+      },
+      "segment-title": {
+        "parent": "economy-segment",
+        "children": [
+          "title",
+          "quantity"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+        }
+      },
+      "title": {
+        "parent": "segment-title",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "expressive/subheading-01"
+        }
+      },
+      "quantity": {
+        "parent": "segment-title",
+        "children": [
+          ""
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/2xs"
+        }
+      },
+      "": {
+        "parent": "quantity",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "caption-regular",
+          "textAlignVertical": "BOTTOM"
+        }
+      },
+      "brand-logos": {
+        "parent": "economy-segment",
+        "children": [
+          "friezebrand-logo-01",
+          "friezebrand-logo-02",
+          "friezebrand-logo-03"
+        ],
+        "styles": {
+          "minWidth": 288,
+          "maxWidth": 735,
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "friezebrand-logo-01": {
+        "parent": "brand-logos",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "height": 66.31
+        },
+        "propConfigurations": {
+          "brand": "1431873594",
+          "state": "default"
+        }
+      },
+      "friezebrand-logo-02": {
+        "parent": "brand-logos",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "height": 66.31
+        },
+        "propConfigurations": {
+          "brand": "1431873607",
+          "state": "default"
+        }
+      },
+      "friezebrand-logo-03": {
+        "parent": "brand-logos",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "height": 66.31
+        },
+        "propConfigurations": {
+          "brand": "1431873620",
+          "state": "default"
+        }
+      },
+      "lifestyle-segment": {
+        "parent": "segments",
+        "children": [
+          "segment-title",
+          "brand-logos"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/2xs"
+        }
+      },
+      "premium-segment": {
+        "parent": "segments",
+        "children": [
+          "segment-title",
+          "brand-logos"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/2xs"
+        }
+      },
+      "midscale-segment": {
+        "parent": "segments",
+        "children": [
+          "segment-title",
+          "brand-logos"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/2xs"
+        }
+      },
+      "economy-segment": {
+        "parent": "segments",
+        "children": [
+          "segment-title",
+          "brand-logos"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/2xs"
+        }
+      },
+      "webbutton": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "1431879855",
+          "right-icon": "1431879855",
+          "label": "see-all-brands",
+          "size": "md",
+          "function": "tertiary",
+          "state": "default"
+        }
+      },
+      "carousel": {
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/lg"
+        }
+      },
+      "webbutton-icon": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "1334042404",
+          "size": "xs",
+          "function": "tertiary",
+          "state": "default"
+        }
+      },
+      "content": {
+        "styles": {
+          "height": 100,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL"
+        }
+      },
+      "friezebrand-logo-04": {
+        "styles": {
+          "width": 100,
+          "height": 58
+        },
+        "propConfigurations": {
+          "brand": "1431874092",
+          "state": "default"
+        }
+      },
+      "friezebrand-logo-05": {
+        "styles": {
+          "width": 100,
+          "height": 58
+        },
+        "propConfigurations": {
+          "brand": "1431874105",
+          "state": "default"
+        }
+      },
+      "friezebrand-logo-06": {
+        "styles": {
+          "width": 100,
+          "height": 58
+        },
+        "propConfigurations": {
+          "brand": "1431874118",
+          "state": "default"
+        }
+      },
+      "friezebrand-logo-07": {
+        "styles": {
+          "width": 100,
+          "height": 58
+        },
+        "propConfigurations": {
+          "brand": "1431874133",
+          "state": "default"
+        }
+      },
+      "friezebrand-logo-08": {
+        "styles": {
+          "width": 100,
+          "height": 58
+        },
+        "propConfigurations": {
+          "brand": "1431874026",
+          "state": "default"
+        }
+      },
+      "friezebrand-logo-09": {
+        "styles": {
+          "width": 100,
+          "height": 58
+        },
+        "propConfigurations": {
+          "brand": "1431874039",
+          "state": "default"
+        }
+      },
+      "friezebrand-logo-10": {
+        "styles": {
+          "width": 100,
+          "height": 58
+        },
+        "propConfigurations": {
+          "brand": "1431874052",
+          "state": "default"
+        }
+      },
+      "friezebrand-logo-11": {
+        "styles": {
+          "width": 100,
+          "height": 58
+        },
+        "propConfigurations": {
+          "brand": "1431874066",
+          "state": "default"
+        }
+      },
+      "friezebrand-logo-12": {
+        "styles": {
+          "width": 100,
+          "height": 58
+        },
+        "propConfigurations": {
+          "brand": "1431874079",
+          "state": "default"
+        }
+      },
+      "footer-brand-logo": {
+        "styles": {
+          "width": 100,
+          "height": 58
+        },
+        "propConfigurations": {
+          "brand": "1431874158",
+          "state": "default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=mobile (320-767), display=carousel",
+      "configuration": {
+        "display": "carousel"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "carousel"
+          ],
+          "styles": {
+            "minWidth": 288,
+            "maxWidth": 735,
+            "counterAxisAlignItems": "MIN"
+          }
+        },
+        "carousel": {
+          "parent": "root"
+        },
+        "webbutton-icon": {
+          "parent": "carousel"
+        },
+        "content": {
+          "parent": "carousel"
+        },
+        "friezebrand-logo-01": {
+          "parent": "content",
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 100
+          },
+          "propConfigurations": {
+            "brand": "1431874158"
+          }
+        },
+        "friezebrand-logo-02": {
+          "parent": "content",
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 100
+          },
+          "propConfigurations": {
+            "brand": "1431873395"
+          }
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=tablet (768-1023), display=frieze",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "segments"
+          ],
+          "styles": {
+            "width": 704,
+            "minWidth": 704,
+            "maxWidth": 959
+          }
+        },
+        "segments": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/sm"
+          }
+        },
+        "luxury-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "segment-title": {
+          "children": [
+            "title"
+          ],
+          "styles": {
+            "minWidth": 158,
+            "maxWidth": 222,
+            "itemSpacing": 8,
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/sm"
+          }
+        },
+        "title": {
+          "styles": {
+            "layoutSizingHorizontal": "FILL"
+          }
+        },
+        "brand-logos": {
+          "children": [
+            "friezebrand-logo-01",
+            "friezebrand-logo-02",
+            "friezebrand-logo-03",
+            "friezebrand-logo-04",
+            "friezebrand-logo-05",
+            "friezebrand-logo-06",
+            "friezebrand-logo-07"
+          ],
+          "styles": {
+            "minWidth": 522,
+            "maxWidth": 713,
+            "layoutWrap": "WRAP",
+            "layoutSizingVertical": "FILL"
+          }
+        },
+        "friezebrand-logo-01": {
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 100
+          }
+        },
+        "friezebrand-logo-02": {
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 100
+          }
+        },
+        "friezebrand-logo-03": {
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 100
+          }
+        },
+        "friezebrand-logo-04": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-05": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-06": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-07": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-08": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-09": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-10": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-11": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-12": {
+          "parent": "brand-logos"
+        },
+        "lifestyle-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "premium-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "footer-brand-logo": {
+          "parent": "brand-logos"
+        },
+        "midscale-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "economy-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279), display=frieze",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "segments"
+          ],
+          "styles": {
+            "width": 960,
+            "minWidth": 960,
+            "maxWidth": 1215
+          }
+        },
+        "segments": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/sm"
+          }
+        },
+        "luxury-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "segment-title": {
+          "children": [
+            "title"
+          ],
+          "styles": {
+            "minWidth": 140,
+            "maxWidth": 183,
+            "itemSpacing": 8,
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/sm"
+          }
+        },
+        "title": {
+          "styles": {
+            "layoutSizingHorizontal": "FILL"
+          }
+        },
+        "brand-logos": {
+          "children": [
+            "friezebrand-logo-01",
+            "friezebrand-logo-02",
+            "friezebrand-logo-03",
+            "friezebrand-logo-04",
+            "friezebrand-logo-05",
+            "friezebrand-logo-06",
+            "friezebrand-logo-07"
+          ],
+          "styles": {
+            "minWidth": 796,
+            "maxWidth": 1008,
+            "layoutWrap": "WRAP",
+            "layoutSizingVertical": "FILL"
+          }
+        },
+        "friezebrand-logo-01": {
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 100
+          }
+        },
+        "friezebrand-logo-02": {
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 100
+          }
+        },
+        "friezebrand-logo-03": {
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 100
+          }
+        },
+        "friezebrand-logo-04": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-05": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-06": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-07": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-08": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-09": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-10": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-11": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-12": {
+          "parent": "brand-logos"
+        },
+        "lifestyle-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "premium-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "footer-brand-logo": {
+          "parent": "brand-logos"
+        },
+        "midscale-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "economy-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-md (1280-1439), display=frieze",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "segments"
+          ],
+          "styles": {
+            "width": 1212,
+            "minWidth": 1152,
+            "maxWidth": 1311
+          }
+        },
+        "segments": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/sm"
+          }
+        },
+        "luxury-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "segment-title": {
+          "children": [
+            "title"
+          ],
+          "styles": {
+            "width": 182,
+            "minWidth": 172,
+            "maxWidth": 199,
+            "layoutSizingHorizontal": "FIXED",
+            "itemSpacing": 8,
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/sm"
+          }
+        },
+        "title": {
+          "styles": {
+            "layoutSizingHorizontal": "FILL"
+          }
+        },
+        "brand-logos": {
+          "children": [
+            "friezebrand-logo-01",
+            "friezebrand-logo-02",
+            "friezebrand-logo-03",
+            "friezebrand-logo-04",
+            "friezebrand-logo-05",
+            "friezebrand-logo-06",
+            "friezebrand-logo-07"
+          ],
+          "styles": {
+            "minWidth": 956,
+            "maxWidth": 1089,
+            "layoutWrap": "WRAP",
+            "layoutSizingVertical": "FILL"
+          }
+        },
+        "friezebrand-logo-01": {
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 100
+          }
+        },
+        "friezebrand-logo-02": {
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 100
+          }
+        },
+        "friezebrand-logo-03": {
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 100
+          }
+        },
+        "friezebrand-logo-04": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-05": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-06": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-07": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-08": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-09": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-10": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-11": {
+          "parent": "brand-logos"
+        },
+        "friezebrand-logo-12": {
+          "parent": "brand-logos"
+        },
+        "lifestyle-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "premium-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "footer-brand-logo": {
+          "parent": "brand-logos"
+        },
+        "midscale-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "economy-segment": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

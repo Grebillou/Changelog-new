@@ -1,0 +1,158 @@
+{
+  "title": ".base.tint-image",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "webmedia-fixed": {
+      "type": "instance",
+      "instanceOf": "webmedia-fixed"
+    },
+    "hover": {
+      "type": "container"
+    },
+    "overlay": {
+      "type": "vector"
+    },
+    "text": {
+      "type": "text"
+    }
+  },
+  "props": {
+    "hover-tap": {
+      "type": "boolean",
+      "default": false
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "md",
+      "enum": [
+        "md",
+        "sm"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=md",
+    "elements": {
+      "root": {
+        "children": [
+          "webmedia-fixed",
+          "hover"
+        ],
+        "styles": {
+          "cornerRadius": 6,
+          "width": 320,
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "webmedia-fixed": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/neutral-container",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "controllers": "false",
+          "placeholder": "false",
+          "overlay": "false",
+          "gradient-overlay": "false",
+          "caption": "false",
+          "type": "image"
+        }
+      },
+      "hover": {
+        "parent": "root",
+        "children": [
+          "overlay",
+          "text"
+        ],
+        "styles": {
+          "visible": false,
+          "width": 320,
+          "height": 320,
+          "layoutMode": "VERTICAL",
+          "layoutPositioning": "ABSOLUTE",
+          "paddingLeft": 24,
+          "paddingRight": 24,
+          "paddingTop": 24,
+          "paddingBottom": 24
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/hover-tap"
+          }
+        }
+      },
+      "overlay": {
+        "parent": "hover",
+        "styles": {
+          "opacity": 0.7,
+          "fills": "colorModes/wel/sem/color/overlay-hi",
+          "width": 320,
+          "height": 320,
+          "layoutPositioning": "ABSOLUTE"
+        }
+      },
+      "text": {
+        "parent": "hover",
+        "styles": {
+          "fills": "#FFFFFF",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL",
+          "textStyleId": "body-default-01"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=sm",
+      "configuration": {
+        "breakpoint": "sm"
+      },
+      "elements": {
+        "webmedia-fixed": {
+          "styles": {
+            "layoutSizingHorizontal": "FIXED",
+            "width": 320
+          },
+          "propConfigurations": {
+            "controllers": "false",
+            "placeholder": "true",
+            "overlay": "false",
+            "gradient-overlay": "false",
+            "caption": "false"
+          }
+        },
+        "hover": {
+          "styles": {
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "paddingTop": 16,
+            "paddingBottom": 16
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T14:10:02.806Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "2489:5370",
+      "nodeId": "2489:5653"
+    }
+  }
+}

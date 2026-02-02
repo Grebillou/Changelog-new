@@ -1,0 +1,249 @@
+{
+  "title": "💠 web.logos-allxpartner",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "logos-container": {
+      "type": "container"
+    },
+    "all-logo": {
+      "type": "container"
+    },
+    "all-monogram": {
+      "type": "instance",
+      "instanceOf": "all-monogram"
+    },
+    "partner-logo": {
+      "type": "container"
+    },
+    "brands-no-padding-prev": {
+      "type": "instance",
+      "instanceOf": "brands-no-padding-prev"
+    },
+    "brands-no-padding": {
+      "type": "instance",
+      "detectedIn": "category=hotels, display=vertical",
+      "instanceOf": "brands-no-padding"
+    },
+    "airlines-no-padding": {
+      "type": "instance",
+      "detectedIn": "category=airlines, display=horizontal",
+      "instanceOf": "airlines-no-padding"
+    },
+    "banks-no-gaps": {
+      "type": "instance",
+      "detectedIn": "category=banks, display=horizontal",
+      "instanceOf": "banks-no-gaps"
+    }
+  },
+  "props": {
+    "category": {
+      "type": "string",
+      "default": "hotels",
+      "enum": [
+        "hotels",
+        "airlines",
+        "banks"
+      ]
+    },
+    "display": {
+      "type": "string",
+      "default": "horizontal",
+      "enum": [
+        "horizontal",
+        "vertical"
+      ]
+    }
+  },
+  "default": {
+    "name": "category=hotels, display=horizontal",
+    "elements": {
+      "root": {
+        "children": [
+          "logos-container"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/md"
+        }
+      },
+      "logos-container": {
+        "parent": "root",
+        "children": [
+          "all-logo",
+          "x",
+          "partner-logo"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 24
+        }
+      },
+      "all-logo": {
+        "parent": "logos-container",
+        "children": [
+          "all-monogram"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MAX",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL",
+          "itemSpacing": 10
+        }
+      },
+      "all-monogram": {
+        "parent": "all-logo",
+        "styles": {
+          "width": 66.67,
+          "height": 40
+        }
+      },
+      "partner-logo": {
+        "parent": "logos-container",
+        "children": [
+          "brands-no-padding-prev"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 10
+        }
+      },
+      "brands-no-padding-prev": {
+        "parent": "partner-logo",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "brand": "movenpick"
+        }
+      },
+      "brands-no-padding": {
+        "styles": {
+          "width": 70,
+          "height": 11
+        },
+        "propConfigurations": {
+          "brand": "movenpick"
+        }
+      },
+      "airlines-no-padding": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "brand": "air-france-flyingblue"
+        }
+      },
+      "banks-no-gaps": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "brand": "cimb-niaga"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "category=hotels, display=vertical",
+      "configuration": {
+        "display": "vertical"
+      },
+      "elements": {
+        "logos-container": {
+          "styles": {
+            "layoutMode": "VERTICAL"
+          }
+        },
+        "all-logo": {
+          "styles": {
+            "layoutSizingVertical": "HUG"
+          }
+        },
+        "partner-logo": {
+          "children": [
+            "brands-no-padding"
+          ]
+        },
+        "brands-no-padding": {
+          "parent": "partner-logo"
+        }
+      }
+    },
+    {
+      "name": "category=airlines, display=horizontal",
+      "configuration": {
+        "category": "airlines"
+      },
+      "elements": {
+        "partner-logo": {
+          "children": [
+            "airlines-no-padding"
+          ],
+          "styles": {
+            "layoutSizingVertical": "FILL"
+          }
+        },
+        "airlines-no-padding": {
+          "parent": "partner-logo"
+        }
+      }
+    },
+    {
+      "name": "category=banks, display=horizontal",
+      "configuration": {
+        "category": "banks"
+      },
+      "elements": {
+        "partner-logo": {
+          "children": [
+            "banks-no-gaps"
+          ],
+          "styles": {
+            "layoutSizingVertical": "FILL"
+          }
+        },
+        "banks-no-gaps": {
+          "parent": "partner-logo"
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T17:29:26.849Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "145524:327",
+      "nodeId": "145610:18"
+    }
+  }
+}

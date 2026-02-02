@@ -1,0 +1,148 @@
+{
+  "title": ".base-days",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "mon": {
+      "type": "text"
+    },
+    "tue": {
+      "type": "text"
+    },
+    "wed": {
+      "type": "text"
+    },
+    "thu": {
+      "type": "text"
+    },
+    "fri": {
+      "type": "text"
+    },
+    "sat": {
+      "type": "text"
+    },
+    "sun": {
+      "type": "text"
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "styles": {
+          "width": 336,
+          "primaryAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeBottomWeight": "breakpoints/wel/sem/borderWidth/default",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/stack/sm"
+        }
+      },
+      "mon": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "CENTER"
+        }
+      },
+      "tue": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "CENTER"
+        }
+      },
+      "wed": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "CENTER"
+        }
+      },
+      "thu": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "CENTER"
+        }
+      },
+      "fri": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "CENTER"
+        }
+      },
+      "sat": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "CENTER"
+        }
+      },
+      "sun": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-02",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "CENTER"
+        }
+      }
+    }
+  },
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T11:35:08.416Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "11467:30308",
+      "nodeId": "28405:72500"
+    }
+  }
+}

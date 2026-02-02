@@ -1,0 +1,264 @@
+{
+  "title": "base-date",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "date": {
+      "type": "text"
+    },
+    "shape": {
+      "type": "vector",
+      "detectedIn": ":state=hover, breakpoint=tablet+"
+    }
+  },
+  "props": {
+    "breakpoint": {
+      "type": "string",
+      "default": "tablet+",
+      "enum": [
+        "mobile",
+        "tablet+"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "pressed",
+        "disabled",
+        "selected",
+        "selected-end",
+        "selected-middle",
+        "selected-start"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default, breakpoint=tablet+",
+    "elements": {
+      "root": {
+        "children": [
+          "date"
+        ],
+        "styles": {
+          "width": 48,
+          "height": 48
+        }
+      },
+      "date": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "textStyleId": "body-regular-01",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "CENTER",
+          "width": 48,
+          "height": 48
+        }
+      },
+      "shape": {
+        "styles": {
+          "width": 44,
+          "height": 44,
+          "x": 2,
+          "y": 2,
+          "strokes": "colorModes/wel/sem/color/accent",
+          "strokeWeight": "borders/wel/sem/borderWidth/strong"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=default, breakpoint=mobile",
+      "configuration": {
+        "breakpoint": "mobile"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 40,
+            "height": 40,
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "layoutMode": "VERTICAL",
+            "itemSpacing": 8
+          }
+        },
+        "date": {
+          "styles": {
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "HUG"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=hover, breakpoint=tablet+",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "shape",
+            "date"
+          ]
+        },
+        "shape": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": ":state=pressed, breakpoint=tablet+",
+      "configuration": {
+        ":state": "pressed"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "shape",
+            "date"
+          ]
+        },
+        "shape": {
+          "parent": "root",
+          "styles": {
+            "strokes": "colorModes/wel/sem/color/pressed/accent"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=disabled, breakpoint=tablet+",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "opacity": 0.38
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=selected, breakpoint=tablet+",
+      "configuration": {
+        ":state": "selected"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "shape",
+            "date"
+          ]
+        },
+        "shape": {
+          "parent": "root",
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent",
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "date": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-accent"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=selected-end, breakpoint=tablet+",
+      "configuration": {
+        ":state": "selected-end"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "shape",
+            "date"
+          ]
+        },
+        "shape": {
+          "parent": "root",
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent",
+            "width": 46,
+            "x": 0,
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "date": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-accent"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=selected-middle, breakpoint=tablet+",
+      "configuration": {
+        ":state": "selected-middle"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "shape",
+            "date"
+          ]
+        },
+        "shape": {
+          "parent": "root",
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent-container-hi",
+            "width": 48,
+            "x": 0,
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "date": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-accent-container"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=selected-start, breakpoint=tablet+",
+      "configuration": {
+        ":state": "selected-start"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "shape",
+            "date"
+          ]
+        },
+        "shape": {
+          "parent": "root",
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent",
+            "width": 46,
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "date": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-accent"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

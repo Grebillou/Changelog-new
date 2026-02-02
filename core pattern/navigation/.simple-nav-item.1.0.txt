@@ -1,0 +1,121 @@
+{
+  "title": "simple-nav-item",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    }
+  },
+  "props": {
+    "emphasis": {
+      "type": "string",
+      "default": "high",
+      "enum": [
+        "default",
+        "high",
+        "strong"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "pressed"
+      ]
+    }
+  },
+  "default": {
+    "name": "emphasis=high, :state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "label"
+        ],
+        "styles": {
+          "width": 180,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL"
+        }
+      },
+      "label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-03"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "emphasis=high, :state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "label": {
+          "styles": {
+            "textDecoration": "UNDERLINE"
+          }
+        }
+      }
+    },
+    {
+      "name": "emphasis=high, :state=pressed",
+      "configuration": {
+        ":state": "pressed"
+      },
+      "elements": {
+        "label": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-surface-low",
+            "textDecoration": "UNDERLINE"
+          }
+        }
+      }
+    },
+    {
+      "name": "emphasis=default, :state=default",
+      "configuration": {
+        "emphasis": "default"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 137
+          }
+        },
+        "label": {
+          "styles": {
+            "textStyleId": "body-regular-01"
+          }
+        }
+      }
+    },
+    {
+      "name": "emphasis=strong, :state=default",
+      "configuration": {
+        "emphasis": "strong"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 137
+          }
+        },
+        "label": {
+          "styles": {
+            "textStyleId": "body-strong-01"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

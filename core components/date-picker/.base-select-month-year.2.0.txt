@@ -1,0 +1,165 @@
+{
+  "title": ".base.select-month-year",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "months": {
+      "type": "container"
+    },
+    "base-month-year": {
+      "type": "instance",
+      "instanceOf": "base-month-year"
+    },
+    "webbutton-icon": {
+      "type": "instance",
+      "instanceOf": "webbutton-icon"
+    },
+    "years": {
+      "type": "container",
+      "detectedIn": "type=year"
+    }
+  },
+  "props": {
+    "type": {
+      "type": "string",
+      "default": "month",
+      "enum": [
+        "month",
+        "year"
+      ]
+    }
+  },
+  "default": {
+    "name": "type=month",
+    "elements": {
+      "root": {
+        "children": [
+          "months",
+          "webbutton-icon"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "effectStyleId": "default-bottom",
+          "width": 336,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/scale/lg",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/scale/lg",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/scale/lg",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/scale/sm"
+        }
+      },
+      "months": {
+        "parent": "root",
+        "children": [
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeBottomWeight": "breakpoints/wel/sem/borderWidth/default",
+          "itemSpacing": 8,
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/stack/xs",
+          "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+        }
+      },
+      "base-month-year": {
+        "parent": "months",
+        "styles": {
+          "layoutSizingVertical": "HUG",
+          "width": 100
+        },
+        "propConfigurations": {
+          "state": "default"
+        }
+      },
+      "webbutton-icon": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "16373116561",
+          "size": "sm",
+          "function": "tertiary",
+          "state": "default"
+        }
+      },
+      "years": {
+        "styles": {
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeBottomWeight": "breakpoints/wel/sem/borderWidth/default",
+          "itemSpacing": 8,
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/stack/xs",
+          "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "type=year",
+      "configuration": {
+        "type": "year"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "years",
+            "webbutton-icon"
+          ]
+        },
+        "years": {
+          "parent": "root"
+        },
+        "base-month-year": {
+          "parent": "years"
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T11:34:36.018Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "11467:30308",
+      "nodeId": "125939:46162"
+    }
+  }
+}

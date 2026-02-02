@@ -1,0 +1,441 @@
+{
+  "title": "webheader-navigation-all",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "toaster": {
+      "type": "instance",
+      "instanceOf": "menu-toaster"
+    },
+    "header-logo": {
+      "type": "instance",
+      "instanceOf": "header-logo"
+    },
+    "weblogin-v2": {
+      "type": "instance",
+      "instanceOf": "weblogin-v2"
+    },
+    "left": {
+      "type": "container",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279), variation=default"
+    },
+    "header-logo-brand": {
+      "type": "instance",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279), variation=default",
+      "instanceOf": "header-logo"
+    },
+    "header-menu": {
+      "type": "instance",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279), variation=default",
+      "instanceOf": "header-menu"
+    },
+    "right": {
+      "type": "container",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279), variation=default"
+    },
+    "geolocation": {
+      "type": "instance",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279), variation=default",
+      "instanceOf": "geolocation"
+    },
+    "currency": {
+      "type": "instance",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279), variation=default",
+      "instanceOf": "geolocation"
+    },
+    "webaccessibility": {
+      "type": "instance",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279), variation=default",
+      "instanceOf": "webaccessibility"
+    }
+  },
+  "props": {
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    },
+    "variation": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "logo only"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767), variation=default",
+    "elements": {
+      "root": {
+        "children": [
+          "wrapper"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface",
+          "width": 375,
+          "minWidth": 320,
+          "maxWidth": 767,
+          "primaryAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/outline-primary-low",
+          "strokeBottomWeight": "borders/wel/sem/borderWidth/default",
+          "paddingLeft": "breakpoints/wel/sem/sizing/grid/margins",
+          "paddingRight": "breakpoints/wel/sem/sizing/grid/margins"
+        }
+      },
+      "wrapper": {
+        "parent": "root",
+        "children": [
+          "toaster",
+          "header-logo",
+          "weblogin-v2"
+        ],
+        "styles": {
+          "minWidth": 288,
+          "maxWidth": 735,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 228
+        }
+      },
+      "toaster": {
+        "parent": "wrapper",
+        "styles": {
+          "width": 36,
+          "height": 32
+        },
+        "propConfigurations": {
+          "state": "default",
+          "open": "false"
+        }
+      },
+      "header-logo": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "height": 80
+        },
+        "propConfigurations": {
+          "separator": "false",
+          "choose-appendix": "259954144",
+          "appendix": "false",
+          "brand-logo": "13342101050"
+        }
+      },
+      "weblogin-v2": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "open": "false",
+          "display": "panel",
+          "login": "false"
+        }
+      },
+      "left": {
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xl"
+        }
+      },
+      "header-logo-brand": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "separator": "false",
+          "choose-appendix": "13342105827",
+          "appendix": "false",
+          "brand-logo": "10325348"
+        }
+      },
+      "header-menu": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "tab-5": "false",
+          "tab-6": "true",
+          "tab-4": "false",
+          "more": "true",
+          "tab-8": "false",
+          "tab-7": "false",
+          "tab": "false",
+          "breakpoint": "desktop-1024"
+        }
+      },
+      "right": {
+        "styles": {
+          "height": 80,
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+        }
+      },
+      "geolocation": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL"
+        }
+      },
+      "currency": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL"
+        }
+      },
+      "webaccessibility": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "state": "default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=mobile (320-767), variation=logo only",
+      "configuration": {
+        "variation": "logo only"
+      },
+      "elements": {
+        "wrapper": {
+          "children": [
+            "header-logo"
+          ],
+          "styles": {
+            "primaryAxisAlignItems": "CENTER",
+            "layoutMode": "VERTICAL",
+            "itemSpacing": 0
+          }
+        },
+        "header-logo": {
+          "propConfigurations": {
+            "separator": "true",
+            "appendix": "true"
+          }
+        },
+        "weblogin-v2": {
+          "propConfigurations": {
+            "open": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=tablet (768-1023), variation=default",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 768,
+            "minWidth": 768,
+            "maxWidth": 1023
+          }
+        },
+        "wrapper": {
+          "styles": {
+            "minWidth": 704,
+            "maxWidth": 959,
+            "itemSpacing": 205
+          }
+        },
+        "header-logo": {
+          "propConfigurations": {
+            "separator": "true",
+            "appendix": "true"
+          }
+        },
+        "weblogin-v2": {
+          "propConfigurations": {
+            "open": "true",
+            "display": "popover"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279), variation=default",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1024,
+            "minWidth": 1024,
+            "maxWidth": 1279
+          }
+        },
+        "wrapper": {
+          "children": [
+            "left",
+            "right"
+          ],
+          "styles": {
+            "minWidth": 960,
+            "maxWidth": 1215,
+            "primaryAxisAlignItems": "CENTER",
+            "itemSpacing": 24
+          }
+        },
+        "left": {
+          "parent": "wrapper"
+        },
+        "header-logo-brand": {
+          "parent": "left",
+          "propConfigurations": {
+            "separator": "true",
+            "appendix": "true"
+          }
+        },
+        "header-menu": {
+          "parent": "left",
+          "propConfigurations": {
+            "tab-5": "true",
+            "tab-4": "true",
+            "tab-8": "true",
+            "tab-7": "true",
+            "tab": "false"
+          }
+        },
+        "right": {
+          "parent": "wrapper"
+        },
+        "geolocation": {
+          "parent": "right"
+        },
+        "currency": {
+          "parent": "right"
+        },
+        "webaccessibility": {
+          "parent": "right"
+        },
+        "weblogin-v2": {
+          "parent": "right",
+          "propConfigurations": {
+            "open": "true",
+            "display": "popover"
+          }
+        },
+        "header-logo": {
+          "propConfigurations": {
+            "separator": "true",
+            "appendix": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-md (1280-1439), variation=default",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1340,
+            "minWidth": 1280,
+            "maxWidth": null
+          }
+        },
+        "wrapper": {
+          "children": [
+            "left",
+            "right"
+          ],
+          "styles": {
+            "minWidth": null,
+            "maxWidth": 1439,
+            "primaryAxisAlignItems": "CENTER",
+            "layoutSizingVertical": "FILL",
+            "itemSpacing": 0
+          }
+        },
+        "left": {
+          "parent": "wrapper",
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xl"
+          }
+        },
+        "header-logo-brand": {
+          "parent": "left",
+          "propConfigurations": {
+            "separator": "true",
+            "appendix": "true"
+          }
+        },
+        "header-menu": {
+          "parent": "left",
+          "propConfigurations": {
+            "tab-5": "true",
+            "tab-4": "true",
+            "tab-8": "true",
+            "tab-7": "true",
+            "tab": "false"
+          }
+        },
+        "right": {
+          "parent": "wrapper"
+        },
+        "geolocation": {
+          "parent": "right",
+          "styles": {
+            "layoutSizingVertical": "FIXED",
+            "height": 80
+          }
+        },
+        "currency": {
+          "parent": "right",
+          "styles": {
+            "layoutSizingVertical": "FIXED",
+            "height": 80
+          }
+        },
+        "webaccessibility": {
+          "parent": "right"
+        },
+        "weblogin-v2": {
+          "parent": "right",
+          "propConfigurations": {
+            "open": "true",
+            "display": "popover"
+          }
+        },
+        "header-logo": {
+          "propConfigurations": {
+            "separator": "true",
+            "appendix": "true"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

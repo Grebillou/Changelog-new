@@ -1,0 +1,147 @@
+{
+  "title": "baseselect-month-year",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "months": {
+      "type": "container"
+    },
+    "base-month-year": {
+      "type": "instance",
+      "instanceOf": "base-month-year"
+    },
+    "webbutton-icon": {
+      "type": "instance",
+      "instanceOf": "webbutton-icon"
+    },
+    "years": {
+      "type": "container",
+      "detectedIn": "type=year"
+    }
+  },
+  "props": {
+    "type": {
+      "type": "string",
+      "default": "month",
+      "enum": [
+        "month",
+        "year"
+      ]
+    }
+  },
+  "default": {
+    "name": "type=month",
+    "elements": {
+      "root": {
+        "children": [
+          "months",
+          "webbutton-icon"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "width": 336,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/scale/lg",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/scale/lg",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/scale/lg",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/scale/sm"
+        }
+      },
+      "months": {
+        "parent": "root",
+        "children": [
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year",
+          "base-month-year"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeBottomWeight": "borders/wel/sem/borderWidth/default",
+          "itemSpacing": 8,
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/stack/sm",
+          "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/inline/sm"
+        }
+      },
+      "base-month-year": {
+        "parent": "months",
+        "styles": {
+          "layoutSizingVertical": "HUG",
+          "width": 100
+        },
+        "propConfigurations": {
+          "state": "default"
+        }
+      },
+      "webbutton-icon": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "16040482095",
+          "size": "sm",
+          "function": "tertiary",
+          "state": "default"
+        }
+      },
+      "years": {
+        "styles": {
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeBottomWeight": "borders/wel/sem/borderWidth/default",
+          "itemSpacing": 8,
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/stack/sm",
+          "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/inline/sm"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "type=year",
+      "configuration": {
+        "type": "year"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "years",
+            "webbutton-icon"
+          ]
+        },
+        "years": {
+          "parent": "root"
+        },
+        "base-month-year": {
+          "parent": "years"
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

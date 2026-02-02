@@ -1,0 +1,182 @@
+{
+  "title": "loyalty-status-v2",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "all-status-square-icons": {
+      "type": "icon"
+    },
+    "texts": {
+      "type": "container"
+    },
+    "status": {
+      "type": "text"
+    },
+    "status-name": {
+      "type": "text"
+    }
+  },
+  "props": {
+    "status": {
+      "type": "string",
+      "default": "classic",
+      "enum": [
+        "classic",
+        "silver",
+        "gold",
+        "status4",
+        "status5",
+        "status6"
+      ]
+    }
+  },
+  "default": {
+    "name": "status=classic",
+    "elements": {
+      "root": {
+        "children": [
+          "all-status-square-icons",
+          "texts"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-mid",
+          "cornerRadius": 6,
+          "height": 64,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/sm"
+        }
+      },
+      "all-status-square-icons": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/classic",
+          "width": 48,
+          "height": 48
+        },
+        "propConfigurations": {
+          "status": "classic"
+        }
+      },
+      "texts": {
+        "parent": "root",
+        "children": [
+          "status",
+          "status-name"
+        ],
+        "styles": {
+          "width": 208,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingVertical": "FILL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+        }
+      },
+      "status": {
+        "parent": "texts",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "caption-regular"
+        }
+      },
+      "status-name": {
+        "parent": "texts",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-strong-01"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "status=silver",
+      "configuration": {
+        "status": "silver"
+      },
+      "elements": {
+        "all-status-square-icons": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/silver"
+          },
+          "propConfigurations": {
+            "status": "silver"
+          }
+        }
+      }
+    },
+    {
+      "name": "status=gold",
+      "configuration": {
+        "status": "gold"
+      },
+      "elements": {
+        "all-status-square-icons": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/gold"
+          },
+          "propConfigurations": {
+            "status": "gold"
+          }
+        }
+      }
+    },
+    {
+      "name": "status=status4",
+      "configuration": {
+        "status": "status4"
+      },
+      "elements": {
+        "all-status-square-icons": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/platinum"
+          },
+          "propConfigurations": {
+            "status": "platinum"
+          }
+        }
+      }
+    },
+    {
+      "name": "status=status5",
+      "configuration": {
+        "status": "status5"
+      },
+      "elements": {
+        "all-status-square-icons": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/diamond"
+          },
+          "propConfigurations": {
+            "status": "diamond"
+          }
+        }
+      }
+    },
+    {
+      "name": "status=status6",
+      "configuration": {
+        "status": "status6"
+      },
+      "elements": {
+        "all-status-square-icons": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/limitless"
+          },
+          "propConfigurations": {
+            "status": "limitless"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

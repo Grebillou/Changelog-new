@@ -1,0 +1,261 @@
+{
+  "title": "💠 web.input-currency",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "labelassistive": {
+      "type": "container"
+    },
+    "labeloption": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    },
+    "optional": {
+      "type": "text"
+    },
+    "assistive-text": {
+      "type": "text"
+    },
+    "field": {
+      "type": "instance",
+      "instanceOf": "baseinput"
+    },
+    "message": {
+      "type": "text",
+      "detectedIn": ":state=error"
+    }
+  },
+  "props": {
+    "optional": {
+      "type": "boolean",
+      "default": false
+    },
+    "assistive-text": {
+      "type": "boolean",
+      "default": false
+    },
+    "label": {
+      "type": "string",
+      "default": "Label"
+    },
+    "assist-txt": {
+      "type": "string",
+      "default": "Assistive text"
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "typing",
+        "filled",
+        "error",
+        "disabled"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "labelassistive",
+          "field"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs"
+        }
+      },
+      "labelassistive": {
+        "parent": "root",
+        "children": [
+          "labeloption",
+          "assistive-text"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "labeloption": {
+        "parent": "labelassistive",
+        "children": [
+          "label",
+          "optional"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/2xs"
+        }
+      },
+      "label": {
+        "parent": "labeloption",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-default-01"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/label"
+          }
+        }
+      },
+      "optional": {
+        "parent": "labeloption",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "textStyleId": "body-default-01",
+          "width": 231,
+          "height": 24
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/optional"
+          }
+        }
+      },
+      "assistive-text": {
+        "parent": "labelassistive",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "textStyleId": "body-default-02",
+          "width": 274,
+          "height": 20
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/assistive-text"
+          },
+          "content": {
+            "$ref": "#/props/-> assist-txt"
+          }
+        }
+      },
+      "field": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon-action": "false",
+          "left-icon": "false",
+          "value": "placeholder-text",
+          "size": "md"
+        }
+      },
+      "message": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/danger",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "caption-default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=typing",
+      "configuration": {
+        ":state": "typing"
+      },
+      "elements": {
+        "field": {
+          "propConfigurations": {
+            "value": "12",
+            "icon-action": "false",
+            "left-icon": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=filled",
+      "configuration": {
+        ":state": "filled"
+      },
+      "elements": {
+        "field": {
+          "propConfigurations": {
+            "value": "12989",
+            "icon-action": "false",
+            "left-icon": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=error",
+      "configuration": {
+        ":state": "error"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "labelassistive",
+            "field",
+            "message"
+          ]
+        },
+        "field": {
+          "propConfigurations": {
+            "value": "12989",
+            "icon-action": "false",
+            "left-icon": "true"
+          }
+        },
+        "message": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": ":state=disabled",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "field": {
+          "styles": {
+            "opacity": 0.38
+          },
+          "propConfigurations": {
+            "icon-action": "false",
+            "left-icon": "true"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T15:46:49.618Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "129937:1046",
+      "nodeId": "138887:504"
+    }
+  }
+}

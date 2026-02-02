@@ -1,0 +1,531 @@
+{
+  "title": "basegallery-rich",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    },
+    "tab-button": {
+      "type": "container"
+    },
+    "webtabs": {
+      "type": "instance",
+      "instanceOf": "webtabs"
+    },
+    "gallery": {
+      "type": "container"
+    },
+    "category-1": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "icon": {
+      "type": "instance",
+      "instanceOf": "plus-24"
+    },
+    "media": {
+      "type": "container"
+    },
+    "webmedia-fixed": {
+      "type": "instance",
+      "instanceOf": "webmedia-fixed"
+    },
+    "category-2": {
+      "type": "container"
+    },
+    "category-3": {
+      "type": "container"
+    }
+  },
+  "props": {
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767)",
+    "elements": {
+      "root": {
+        "children": [
+          "wrapper",
+          "tab-button",
+          "gallery"
+        ],
+        "styles": {
+          "width": 343,
+          "height": 640,
+          "layoutMode": "VERTICAL",
+          "itemReverseZIndex": true,
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "paddingLeft": "breakpoints/sem/grid/margins",
+          "paddingRight": "breakpoints/sem/grid/margins",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/scale/2xl"
+        }
+      },
+      "wrapper": {
+        "parent": "root",
+        "children": [
+          "webbutton"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "width": 343,
+          "layoutMode": "VERTICAL",
+          "layoutPositioning": "ABSOLUTE",
+          "y": 560,
+          "itemSpacing": 8,
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/md"
+        }
+      },
+      "webbutton": {
+        "parent": "wrapper",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/accent",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "label": "button-label",
+          "right-icon": "16176086207",
+          "left-icon": "false",
+          "size": "md",
+          "function": "primary",
+          "state": "default"
+        }
+      },
+      "tab-button": {
+        "parent": "root",
+        "children": [
+          "webtabs"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/2xl"
+        }
+      },
+      "webtabs": {
+        "parent": "tab-button",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "tabs": "15888371790",
+          "left-button": "false",
+          "more-tabs": "false",
+          "truncation": "false",
+          "right-button": "true",
+          "align": "flex-start",
+          "display": "inline"
+        }
+      },
+      "gallery": {
+        "parent": "root",
+        "children": [
+          "category-1",
+          "category-2",
+          "category-3"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/3xl",
+          "counterAxisSpacing": 32
+        }
+      },
+      "category-1": {
+        "parent": "gallery",
+        "children": [
+          "title",
+          "media"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "counterAxisSpacing": 24
+        }
+      },
+      "title": {
+        "parent": "title",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-strong-01"
+        }
+      },
+      "icon": {
+        "parent": "title",
+        "styles": {
+          "rotation": -180,
+          "visible": false,
+          "width": 24,
+          "height": 24
+        }
+      },
+      "media": {
+        "parent": "category-3",
+        "children": [
+          "webmedia-fixed",
+          "webmedia-fixed",
+          "webmedia-fixed",
+          "webmedia-fixed"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "counterAxisSpacing": 24
+        }
+      },
+      "webmedia-fixed": {
+        "parent": "media",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/inverse",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "caption": "false",
+          "overlay": "false",
+          "controllers": "false",
+          "placeholder": "false",
+          "type": "image"
+        }
+      },
+      "category-2": {
+        "parent": "gallery",
+        "children": [
+          "title",
+          "media"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "counterAxisSpacing": 24
+        }
+      },
+      "category-3": {
+        "parent": "gallery",
+        "children": [
+          "title",
+          "media"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "counterAxisSpacing": 24
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=tablet (768-1023)",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "gallery",
+            "tab-button"
+          ],
+          "styles": {
+            "width": 672,
+            "height": 1619,
+            "primaryAxisAlignItems": "SPACE_BETWEEN",
+            "layoutMode": "NONE",
+            "itemReverseZIndex": false,
+            "itemSpacing": 24,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0
+          }
+        },
+        "gallery": {
+          "styles": {
+            "width": 498,
+            "x": 174,
+            "y": 0,
+            "counterAxisSpacing": 48
+          }
+        },
+        "category-1": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "media": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "webmedia-fixed": {
+          "propConfigurations": {
+            "caption": "false",
+            "overlay": "false",
+            "controllers": "false",
+            "placeholder": "true"
+          }
+        },
+        "category-2": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "category-3": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "tab-button": {
+          "children": [
+            "webtabs",
+            "webbutton"
+          ],
+          "styles": {
+            "width": 150,
+            "x": 0,
+            "y": 0
+          }
+        },
+        "webtabs": {
+          "propConfigurations": {
+            "left-button": "false",
+            "tabs": "15888371737",
+            "truncation": "false",
+            "more-tabs": "false",
+            "display": "stack"
+          }
+        },
+        "webbutton": {
+          "parent": "tab-button",
+          "styles": {
+            "layoutSizingHorizontal": "HUG"
+          },
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false",
+            "label": "button-label"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279)",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "gallery",
+            "tab-button"
+          ],
+          "styles": {
+            "width": 928,
+            "height": 1619,
+            "primaryAxisAlignItems": "SPACE_BETWEEN",
+            "layoutMode": "NONE",
+            "itemReverseZIndex": false,
+            "itemSpacing": 24,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0
+          }
+        },
+        "gallery": {
+          "styles": {
+            "width": 690,
+            "x": 238,
+            "y": 0,
+            "counterAxisSpacing": 48
+          }
+        },
+        "category-1": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "media": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "webmedia-fixed": {
+          "propConfigurations": {
+            "caption": "false",
+            "overlay": "false",
+            "controllers": "false",
+            "placeholder": "true"
+          }
+        },
+        "category-2": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "category-3": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "tab-button": {
+          "children": [
+            "webtabs",
+            "webbutton"
+          ],
+          "styles": {
+            "width": 159,
+            "x": 0,
+            "y": 0
+          }
+        },
+        "webtabs": {
+          "propConfigurations": {
+            "left-button": "false",
+            "tabs": "15888371737",
+            "truncation": "false",
+            "more-tabs": "false",
+            "display": "stack"
+          }
+        },
+        "webbutton": {
+          "parent": "tab-button",
+          "styles": {
+            "layoutSizingHorizontal": "HUG"
+          },
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false",
+            "label": "button-label"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "gallery",
+            "tab-button"
+          ],
+          "styles": {
+            "width": 1244,
+            "height": 1619,
+            "primaryAxisAlignItems": "SPACE_BETWEEN",
+            "layoutMode": "NONE",
+            "itemReverseZIndex": false,
+            "itemSpacing": 24,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0
+          }
+        },
+        "gallery": {
+          "styles": {
+            "width": 927,
+            "x": 317,
+            "y": 0,
+            "counterAxisSpacing": 48
+          }
+        },
+        "category-1": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "media": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "webmedia-fixed": {
+          "propConfigurations": {
+            "caption": "false",
+            "overlay": "false",
+            "controllers": "false",
+            "placeholder": "true"
+          }
+        },
+        "category-2": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "category-3": {
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "tab-button": {
+          "children": [
+            "webtabs",
+            "webbutton"
+          ],
+          "styles": {
+            "width": 211,
+            "x": 0,
+            "y": 0
+          }
+        },
+        "webtabs": {
+          "propConfigurations": {
+            "left-button": "false",
+            "tabs": "15888371737",
+            "truncation": "false",
+            "more-tabs": "false",
+            "display": "stack"
+          }
+        },
+        "webbutton": {
+          "parent": "tab-button",
+          "styles": {
+            "layoutSizingHorizontal": "HUG"
+          },
+          "propConfigurations": {
+            "left-icon": "false",
+            "right-icon": "false",
+            "label": "button-label"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

@@ -1,0 +1,113 @@
+{
+  "title": "download-list-item",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "content": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "desc": {
+      "type": "text"
+    },
+    "spec": {
+      "type": "text"
+    },
+    "weblink": {
+      "type": "instance",
+      "instanceOf": "weblink"
+    }
+  },
+  "props": {
+    "description": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "content",
+          "weblink"
+        ],
+        "styles": {
+          "width": 594,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeBottomWeight": 1,
+          "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/xl",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/pinchVertical/xl"
+        }
+      },
+      "content": {
+        "parent": "root",
+        "children": [
+          "title",
+          "desc",
+          "spec"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/md"
+        }
+      },
+      "title": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-03"
+        }
+      },
+      "desc": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-02"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/description"
+          }
+        }
+      },
+      "spec": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-02"
+        }
+      },
+      "weblink": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "18234176753",
+          "right-icon": "1824064649",
+          "label": "view",
+          "variant": "icon",
+          "state": "default"
+        }
+      }
+    }
+  },
+  "invalidConfigurations": []
+}

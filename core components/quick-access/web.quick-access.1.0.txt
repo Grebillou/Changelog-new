@@ -1,0 +1,238 @@
+{
+  "title": "webquick-access",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "webtabs": {
+      "type": "instance",
+      "instanceOf": "webtabs"
+    },
+    "slot": {
+      "type": "slot",
+      "detectedIn": "breakpoint=tablet (768-1023)"
+    },
+    "webbutton": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023)",
+      "instanceOf": "webbutton"
+    }
+  },
+  "props": {
+    "button": {
+      "type": "boolean",
+      "default": true
+    },
+    "slot": {
+      "type": "boolean",
+      "default": false
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    },
+    "content": {
+      "type": "string",
+      "default": "154585:67973"
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767)",
+    "elements": {
+      "root": {
+        "children": [
+          "webtabs"
+        ],
+        "styles": {
+          "width": 375,
+          "height": 48,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeBottomWeight": "borders/wel/sem/borderWidth/default",
+          "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter",
+          "paddingLeft": "breakpoints/wel/sem/sizing/grid/margins",
+          "paddingRight": "breakpoints/wel/sem/sizing/grid/margins"
+        }
+      },
+      "webtabs": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "tabs": "15888371790",
+          "left-button": "false",
+          "more-tabs": "false",
+          "truncation": "false",
+          "right-button": "true",
+          "align": "flex-start",
+          "display": "inline"
+        }
+      },
+      "slot": {
+        "styles": {
+          "visible": false,
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "layoutSizingHorizontal": "HUG",
+          "height": 64
+        },
+        "propConfigurations": {
+          "description": "true"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/slot"
+          }
+        }
+      },
+      "webbutton": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "false",
+          "right-icon": "false",
+          "label": "button-label",
+          "size": "md",
+          "function": "secondary",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/button"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=tablet (768-1023)",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webtabs",
+            "slot",
+            "webbutton"
+          ],
+          "styles": {
+            "width": 768,
+            "height": 64
+          }
+        },
+        "webtabs": {
+          "styles": {
+            "layoutSizingVertical": "FILL"
+          },
+          "propConfigurations": {
+            "left-button": "false",
+            "more-tabs": "false",
+            "truncation": "false"
+          }
+        },
+        "slot": {
+          "parent": "root"
+        },
+        "webbutton": {
+          "parent": "root",
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279)",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webtabs",
+            "slot",
+            "webbutton"
+          ],
+          "styles": {
+            "width": 1024,
+            "height": 80
+          }
+        },
+        "webtabs": {
+          "styles": {
+            "layoutSizingVertical": "FILL"
+          },
+          "propConfigurations": {
+            "left-button": "false",
+            "more-tabs": "false",
+            "truncation": "false"
+          }
+        },
+        "slot": {
+          "parent": "root"
+        },
+        "webbutton": {
+          "parent": "root",
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webtabs",
+            "slot",
+            "webbutton"
+          ],
+          "styles": {
+            "width": 1340,
+            "height": 80
+          }
+        },
+        "webtabs": {
+          "styles": {
+            "layoutSizingVertical": "FILL"
+          },
+          "propConfigurations": {
+            "left-button": "false",
+            "more-tabs": "false",
+            "truncation": "false"
+          }
+        },
+        "slot": {
+          "parent": "root"
+        },
+        "webbutton": {
+          "parent": "root",
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

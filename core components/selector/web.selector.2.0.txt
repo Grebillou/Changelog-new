@@ -1,0 +1,451 @@
+{
+  "title": "💠 web.selector",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "icon"
+    },
+    "labelcount": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    },
+    "": {
+      "type": "text"
+    },
+    "focus": {
+      "type": "vector",
+      "detectedIn": "content=label, size=md, on=false, :state=focus"
+    },
+    "webcheckbox": {
+      "type": "instance",
+      "detectedIn": "content=checkbox, size=md, on=false, :state=default",
+      "instanceOf": "webcheckbox"
+    },
+    "webradio-button": {
+      "type": "instance",
+      "detectedIn": "content=radio, size=md, on=false, :state=default",
+      "instanceOf": "webradio-button"
+    },
+    "custom-content": {
+      "type": "instance",
+      "detectedIn": "content=custom, size=md, on=false, :state=default",
+      "instanceOf": "slot"
+    },
+    "footer-content": {
+      "type": "instance",
+      "detectedIn": "content=custom, size=md, on=false, :state=default",
+      "instanceOf": "slot"
+    }
+  },
+  "props": {
+    "icon": {
+      "type": "string",
+      "default": "137719:280455"
+    },
+    "count": {
+      "type": "string",
+      "default": "163"
+    },
+    "label": {
+      "type": "string",
+      "default": "Label"
+    },
+    "open": {
+      "type": "boolean",
+      "default": false
+    },
+    "footer-slot": {
+      "type": "boolean",
+      "default": true
+    },
+    "content": {
+      "type": "string",
+      "default": "154585:67973"
+    },
+    "size": {
+      "type": "string",
+      "default": "md",
+      "enum": [
+        "sm",
+        "md"
+      ]
+    },
+    "on": {
+      "type": "boolean",
+      "default": false,
+      "x-platform": {
+        "FIGMA": {
+          "type": "VARIANT"
+        }
+      }
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "disabled",
+        "default",
+        "hover",
+        "focus"
+      ]
+    }
+  },
+  "default": {
+    "name": "content=label, size=md, on=false, :state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "icon",
+          "labelcount"
+        ],
+        "styles": {
+          "cornerRadius": "breakpoints/wel/sem/borderRadius/container-high",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/outline-low",
+          "strokeWeight": "breakpoints/wel/sem/borderWidth/default",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/md"
+        }
+      },
+      "icon": {
+        "parent": "root",
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon"
+          },
+          "mainComponent": {
+            "$ref": "#/props/-> icon"
+          }
+        }
+      },
+      "labelcount": {
+        "parent": "root",
+        "children": [
+          "label",
+          ""
+        ],
+        "styles": {
+          "counterAxisAlignItems": "BASELINE",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+        }
+      },
+      "label": {
+        "parent": "labelcount",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-default-01",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "CENTER"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/label"
+          }
+        }
+      },
+      "": {
+        "parent": "labelcount",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "label-default-03",
+          "textAlignHorizontal": "RIGHT",
+          "textAlignVertical": "BOTTOM"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/count"
+          },
+          "content": {
+            "$ref": "#/props/-> count"
+          }
+        }
+      },
+      "focus": {
+        "styles": {
+          "width": 136,
+          "height": 60,
+          "x": -2,
+          "y": -2,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/focus",
+          "strokeAlign": "OUTSIDE",
+          "strokeWeight": "breakpoints/wel/sem/borderWidth/strong"
+        }
+      },
+      "webcheckbox": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "error-txt": "error-message",
+          "description": "description-text",
+          "icon": "true",
+          "count": "true",
+          "label": "checkbox-label",
+          "size": "md",
+          "content": "labeldesc",
+          "on": "false",
+          "state": "default"
+        }
+      },
+      "webradio-button": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "description": "description-text",
+          "label": "radio-label",
+          "size": "md",
+          "on": "false",
+          "state": "default",
+          "content": "labeldesc"
+        }
+      },
+      "custom-content": {
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "layoutSizingVertical": "HUG",
+          "width": 225
+        },
+        "propConfigurations": {
+          "description": "true"
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/-> content"
+          }
+        }
+      },
+      "footer-content": {
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "width": 257,
+          "height": 64
+        },
+        "propConfigurations": {
+          "description": "true"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/footer-slot"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "content=label, size=md, on=false, :state=disabled",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "opacity": 0.38
+          }
+        }
+      }
+    },
+    {
+      "name": "content=label, size=md, on=false, :state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/hover/transparent",
+            "strokes": "colorModes/wel/sem/color/hover/outline-hi"
+          }
+        }
+      }
+    },
+    {
+      "name": "content=label, size=md, on=false, :state=focus",
+      "configuration": {
+        ":state": "focus"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "icon",
+            "labelcount",
+            "focus"
+          ]
+        },
+        "focus": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": "content=label, size=md, on=true, :state=default",
+      "configuration": {
+        "on": true
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "strokes": "colorModes/wel/sem/color/outline-accent",
+            "strokeWeight": "breakpoints/wel/sem/borderWidth/strong"
+          }
+        }
+      }
+    },
+    {
+      "name": "content=label, size=sm, on=false, :state=default",
+      "configuration": {
+        "size": "sm"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/sm",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/sm",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/sm",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/sm"
+          }
+        }
+      }
+    },
+    {
+      "name": "content=icon, size=md, on=false, :state=default",
+      "configuration": {
+        "content": "icon"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "icon"
+          ],
+          "styles": {
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN"
+          }
+        },
+        "icon": {
+          "propReferences": {
+            "visible": null
+          }
+        }
+      }
+    },
+    {
+      "name": "content=checkbox, size=md, on=false, :state=default",
+      "configuration": {
+        "content": "checkbox"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webcheckbox"
+          ],
+          "styles": {
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "itemSpacing": 0
+          }
+        },
+        "webcheckbox": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": "content=radio, size=md, on=false, :state=default",
+      "configuration": {
+        "content": "radio"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webradio-button"
+          ],
+          "styles": {
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "layoutMode": "VERTICAL",
+            "itemSpacing": 0
+          }
+        },
+        "webradio-button": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": "content=custom, size=md, on=false, :state=default",
+      "configuration": {
+        "content": "custom"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "custom-content",
+            "footer-content"
+          ],
+          "styles": {
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "layoutMode": "VERTICAL",
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0
+          }
+        },
+        "custom-content": {
+          "parent": "custom-content"
+        },
+        "footer-content": {
+          "parent": "root"
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-08T11:05:33.764Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "16932:0",
+      "nodeId": "139461:27063"
+    }
+  }
+}

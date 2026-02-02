@@ -1,0 +1,59 @@
+{
+  "title": "details",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "aemlist-item-v3": {
+      "type": "instance",
+      "instanceOf": "aemlist-item-v3"
+    },
+    "details": {
+      "type": "text"
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "aemlist-item-v3",
+          "details"
+        ],
+        "styles": {
+          "width": 510,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xl"
+        }
+      },
+      "aemlist-item-v3": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon-left": "false",
+          "link": "true",
+          "icon-top": "true",
+          "subtitle": "true",
+          "description": "true",
+          "alignment": "left",
+          "content": "default"
+        }
+      },
+      "details": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01",
+          "textAlignHorizontal": "RIGHT"
+        }
+      }
+    }
+  },
+  "invalidConfigurations": []
+}

@@ -1,0 +1,420 @@
+{
+  "title": "💠 web.map",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "webmedia-fixed": {
+      "type": "instance",
+      "instanceOf": "webmedia-fixed"
+    },
+    "controls": {
+      "type": "container"
+    },
+    "button-enlarge": {
+      "type": "instance",
+      "instanceOf": "button-enlarge"
+    },
+    "button-layer": {
+      "type": "instance",
+      "instanceOf": "button-layer"
+    },
+    "webmap-pointer": {
+      "type": "instance",
+      "instanceOf": "webmap-pointer"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    },
+    "zoom": {
+      "type": "container",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279)"
+    },
+    "button-zoom": {
+      "type": "instance",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279)",
+      "instanceOf": "button-zoom"
+    },
+    "webseparator": {
+      "type": "instance",
+      "detectedIn": "breakpoint=desktop-sm (1024-1279)",
+      "instanceOf": "webseparator"
+    }
+  },
+  "props": {
+    "reload": {
+      "type": "boolean",
+      "default": true
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767)",
+    "elements": {
+      "root": {
+        "children": [
+          "webmedia-fixed",
+          "controls",
+          "webmap-pointer",
+          "webmap-pointer",
+          "webmap-pointer",
+          "webmap-pointer",
+          "webbutton"
+        ],
+        "styles": {
+          "width": 343,
+          "layoutMode": "VERTICAL"
+        }
+      },
+      "webmedia-fixed": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/neutral-container",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "controllers": "false",
+          "placeholder": "false",
+          "overlay": "false",
+          "gradient-overlay": "false",
+          "caption": "false",
+          "type": "image"
+        }
+      },
+      "controls": {
+        "parent": "root",
+        "children": [
+          "button-enlarge",
+          "button-layer"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutPositioning": "ABSOLUTE",
+          "x": 279,
+          "y": 24,
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/md"
+        }
+      },
+      "button-enlarge": {
+        "parent": "controls",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "effectStyleId": "strong-bottom",
+          "width": 40,
+          "height": 40
+        },
+        "propConfigurations": {
+          "state": "default"
+        }
+      },
+      "button-layer": {
+        "parent": "controls",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "137719280455",
+          "tooltip": "true",
+          "state": "default"
+        }
+      },
+      "webmap-pointer": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "effectStyleId": "strong-bottom",
+          "x": 60,
+          "y": 246.75,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propConfigurations": {
+          "location": "paris-france",
+          "brand-logo": "false",
+          "logo": "16389613171",
+          "rate": "789",
+          "type": "rate",
+          "state": "default"
+        }
+      },
+      "webbutton": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface",
+          "x": 85,
+          "y": 372.75,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propConfigurations": {
+          "right-icon": "false",
+          "left-icon": "true",
+          "label": "search-this-area",
+          "size": "sm",
+          "function": "tertiary",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/reload"
+          }
+        }
+      },
+      "zoom": {
+        "styles": {
+          "width": 40,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "button-zoom": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "layoutSizingHorizontal": "FILL",
+          "height": 40
+        },
+        "propConfigurations": {
+          "action": "zoom-out",
+          "state": "default"
+        }
+      },
+      "webseparator": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "layoutSizingHorizontal": "FILL",
+          "height": 1
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=tablet (768-1023)",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webmedia-fixed",
+            "controls",
+            "webmap-pointer",
+            "webbutton",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer"
+          ],
+          "styles": {
+            "width": 768
+          }
+        },
+        "webmedia-fixed": {
+          "propConfigurations": {
+            "controllers": "false",
+            "placeholder": "true",
+            "overlay": "false",
+            "gradient-overlay": "false",
+            "caption": "false"
+          }
+        },
+        "controls": {
+          "styles": {
+            "x": 704
+          }
+        },
+        "webmap-pointer": {
+          "styles": {
+            "x": 192,
+            "y": 145
+          },
+          "propConfigurations": {
+            "brand-logo": "false"
+          }
+        },
+        "webbutton": {
+          "styles": {
+            "x": 298,
+            "y": 291
+          },
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279)",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webmedia-fixed",
+            "controls",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webbutton"
+          ],
+          "styles": {
+            "width": 1024
+          }
+        },
+        "webmedia-fixed": {
+          "propConfigurations": {
+            "controllers": "false",
+            "placeholder": "true",
+            "overlay": "false",
+            "gradient-overlay": "false",
+            "caption": "false"
+          }
+        },
+        "controls": {
+          "children": [
+            "button-enlarge",
+            "button-layer",
+            "zoom"
+          ],
+          "styles": {
+            "x": 960
+          }
+        },
+        "zoom": {
+          "parent": "controls"
+        },
+        "button-zoom": {
+          "parent": "zoom"
+        },
+        "webseparator": {
+          "parent": "zoom"
+        },
+        "webmap-pointer": {
+          "styles": {
+            "x": 341,
+            "y": 333.16
+          },
+          "propConfigurations": {
+            "brand-logo": "false"
+          }
+        },
+        "webbutton": {
+          "styles": {
+            "x": 426,
+            "y": 333.16
+          },
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webmedia-fixed",
+            "controls",
+            "webbutton",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer",
+            "webmap-pointer"
+          ],
+          "styles": {
+            "width": 1340
+          }
+        },
+        "webmedia-fixed": {
+          "propConfigurations": {
+            "controllers": "false",
+            "placeholder": "true",
+            "overlay": "false",
+            "gradient-overlay": "false",
+            "caption": "false"
+          }
+        },
+        "controls": {
+          "children": [
+            "button-enlarge",
+            "button-layer",
+            "zoom"
+          ],
+          "styles": {
+            "x": 1276
+          }
+        },
+        "zoom": {
+          "parent": "controls"
+        },
+        "button-zoom": {
+          "parent": "zoom"
+        },
+        "webseparator": {
+          "parent": "zoom"
+        },
+        "webbutton": {
+          "styles": {
+            "x": 584,
+            "y": 455.31
+          },
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        },
+        "webmap-pointer": {
+          "styles": {
+            "x": 815,
+            "y": 154.31
+          },
+          "propConfigurations": {
+            "brand-logo": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T17:36:31.170Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "65793:278432",
+      "nodeId": "66117:279916"
+    }
+  }
+}

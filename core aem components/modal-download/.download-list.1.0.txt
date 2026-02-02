@@ -1,0 +1,80 @@
+{
+  "title": "download-list",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "action": {
+      "type": "container"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    },
+    "download-list-item": {
+      "type": "instance",
+      "instanceOf": "download-list-item"
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "action",
+          "download-list-item",
+          "download-list-item",
+          "download-list-item",
+          "download-list-item",
+          "download-list-item",
+          "download-list-item"
+        ],
+        "styles": {
+          "width": 594,
+          "layoutMode": "VERTICAL",
+          "paddingBottom": "breakpoints/wel/sem/spacingDynamic/inset/xs"
+        }
+      },
+      "action": {
+        "parent": "root",
+        "children": [
+          "webbutton"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/md"
+        }
+      },
+      "webbutton": {
+        "parent": "action",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "18234176753",
+          "right-icon": "1825047540",
+          "label": "download-all-12mb",
+          "size": "md",
+          "function": "tertiary",
+          "state": "default"
+        }
+      },
+      "download-list-item": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "layoutSizingVertical": "HUG",
+          "width": 594
+        },
+        "propConfigurations": {
+          "description": "true"
+        }
+      }
+    }
+  },
+  "invalidConfigurations": []
+}

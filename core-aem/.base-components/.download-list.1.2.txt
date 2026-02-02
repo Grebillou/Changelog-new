@@ -1,0 +1,97 @@
+{
+  "title": ".download-list",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "action": {
+      "type": "container"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    },
+    "download-list-item": {
+      "type": "instance",
+      "instanceOf": "download-list-item"
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "action",
+          "download-list-item",
+          "download-list-item",
+          "download-list-item",
+          "download-list-item",
+          "download-list-item",
+          "download-list-item"
+        ],
+        "styles": {
+          "width": 594,
+          "layoutMode": "VERTICAL",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/pinchVertical/lg"
+        }
+      },
+      "action": {
+        "parent": "root",
+        "children": [
+          "webbutton"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/pinchVertical/md"
+        }
+      },
+      "webbutton": {
+        "parent": "action",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "left-icon": "false",
+          "right-icon": "true",
+          "label": "download-all-12mb",
+          "size": "md",
+          "function": "tertiary",
+          "state": "default"
+        }
+      },
+      "download-list-item": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "layoutSizingVertical": "HUG",
+          "width": 594
+        },
+        "propConfigurations": {
+          "description": "true"
+        }
+      }
+    }
+  },
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T13:11:27.104Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "17782:1492",
+      "nodeId": "17776:19374"
+    }
+  }
+}

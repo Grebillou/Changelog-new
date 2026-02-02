@@ -1,0 +1,627 @@
+{
+  "title": "aemheading-offer",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "media": {
+      "type": "instance",
+      "instanceOf": "webmedia-fixed"
+    },
+    "webbooking-engine-aem": {
+      "type": "instance",
+      "instanceOf": "webbooking-engine-aem-full-option"
+    },
+    "header-content": {
+      "type": "container"
+    },
+    "webbreadcrumbs": {
+      "type": "instance",
+      "instanceOf": "webbreadcrumbs"
+    },
+    "countdown": {
+      "type": "container"
+    },
+    "webbadge": {
+      "type": "instance",
+      "instanceOf": "webbadge"
+    },
+    "webcountdown": {
+      "type": "instance",
+      "instanceOf": "webcountdown"
+    },
+    "content": {
+      "type": "container"
+    },
+    "page-title": {
+      "type": "text"
+    },
+    "list": {
+      "type": "container"
+    },
+    "list-item": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "icon"
+    },
+    "label": {
+      "type": "text"
+    },
+    "weblink": {
+      "type": "instance",
+      "instanceOf": "weblink"
+    },
+    "webmedia-fixed": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023)",
+      "instanceOf": "webmedia-fixed"
+    },
+    "webbooking-engine-aem-full-option": {
+      "type": "instance",
+      "detectedIn": "breakpoint=tablet (768-1023)",
+      "instanceOf": "webbooking-engine-aem-full-option"
+    }
+  },
+  "props": {
+    "countdown": {
+      "type": "boolean",
+      "default": true
+    },
+    "list": {
+      "type": "boolean",
+      "default": true
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767)",
+    "elements": {
+      "root": {
+        "children": [
+          "media",
+          "webbooking-engine-aem",
+          "header-content",
+          "weblink"
+        ],
+        "styles": {
+          "width": 375,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/scale/neg-5xl"
+        }
+      },
+      "media": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/inverse",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "caption": "false",
+          "overlay": "true",
+          "controllers": "false",
+          "placeholder": "true",
+          "type": "image"
+        }
+      },
+      "webbooking-engine-aem": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/sem/brands/surface-container-low",
+          "layoutSizingVertical": "HUG",
+          "width": 343
+        },
+        "propConfigurations": {
+          "location-autocomplete": "false",
+          "country-cities-hotels": "false",
+          "location-history": "false",
+          "country-cities-hotels-hide": "true",
+          "loyalty-benefits-activation": "false",
+          "date-picker": "false",
+          "loyalty-offer-activation": "true",
+          "rooms": "false",
+          "breakpoint": "mobile",
+          "display": "form"
+        }
+      },
+      "header-content": {
+        "parent": "root",
+        "children": [
+          "webbreadcrumbs",
+          "countdown",
+          "content"
+        ],
+        "styles": {
+          "width": 343,
+          "height": 340,
+          "layoutMode": "VERTICAL",
+          "layoutPositioning": "ABSOLUTE",
+          "x": 16,
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/xs"
+        }
+      },
+      "webbreadcrumbs": {
+        "parent": "header-content",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "variant": "back",
+          "state": "default"
+        }
+      },
+      "countdown": {
+        "parent": "header-content",
+        "children": [
+          "webbadge",
+          "webcountdown"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/sm"
+        }
+      },
+      "webbadge": {
+        "parent": "countdown",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/offer",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "label": "label",
+          "left-icon": "true",
+          "right-icon": "false",
+          "size": "md",
+          "function": "offer",
+          "emphasis": "high",
+          "style": "filled"
+        }
+      },
+      "webcountdown": {
+        "parent": "countdown",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/offer",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "background": "true"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/countdown"
+          }
+        }
+      },
+      "content": {
+        "parent": "header-content",
+        "children": [
+          "page-title",
+          "list"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/sm"
+        }
+      },
+      "page-title": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "display-03"
+        }
+      },
+      "list": {
+        "parent": "content",
+        "children": [
+          "list-item",
+          "list-item",
+          "list-item",
+          "list-item"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/2xs"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/list"
+          }
+        }
+      },
+      "list-item": {
+        "parent": "list",
+        "children": [
+          "icon",
+          "label"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+        }
+      },
+      "icon": {
+        "parent": "list-item",
+        "styles": {
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        }
+      },
+      "label": {
+        "parent": "list-item",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01"
+        }
+      },
+      "weblink": {
+        "parent": "root",
+        "styles": {
+          "x": 291,
+          "y": 349,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propConfigurations": {
+          "label": "link-label",
+          "left-icon": "false",
+          "right-icon": "18234176753",
+          "variant": "default",
+          "state": "default"
+        }
+      },
+      "webmedia-fixed": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/inverse",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "caption": "false",
+          "overlay": "true",
+          "controllers": "false",
+          "placeholder": "true",
+          "type": "image"
+        }
+      },
+      "webbooking-engine-aem-full-option": {
+        "styles": {
+          "layoutSizingVertical": "HUG",
+          "width": 768
+        },
+        "propConfigurations": {
+          "location-history": "false",
+          "loyalty-benefits-activation": "false",
+          "date-picker": "false",
+          "loyalty-offer-activation": "true",
+          "rooms": "false",
+          "country-cities-hotels-hide": "true",
+          "location-autocomplete": "false",
+          "country-cities-hotels": "false",
+          "breakpoint": "tablet",
+          "display": "form"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=tablet (768-1023)",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "webmedia-fixed",
+            "weblink",
+            "webbooking-engine-aem-full-option",
+            "header-content"
+          ],
+          "styles": {
+            "width": 768
+          }
+        },
+        "webmedia-fixed": {
+          "parent": "root",
+          "propConfigurations": {
+            "caption": "false",
+            "overlay": "false",
+            "controllers": "false"
+          }
+        },
+        "weblink": {
+          "styles": {
+            "x": 668,
+            "y": 520
+          },
+          "propConfigurations": {
+            "left-icon": "false"
+          }
+        },
+        "webbooking-engine-aem-full-option": {
+          "parent": "root",
+          "propConfigurations": {
+            "location-history": "false",
+            "loyalty-benefits-activation": "false",
+            "date-picker": "false",
+            "rooms": "false",
+            "location-autocomplete": "false",
+            "country-cities-hotels": "false"
+          }
+        },
+        "header-content": {
+          "styles": {
+            "width": 704,
+            "layoutSizingVertical": "HUG",
+            "x": 32
+          }
+        },
+        "webbreadcrumbs": {
+          "propConfigurations": {
+            "variant": "full"
+          }
+        },
+        "webbadge": {
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        },
+        "content": {
+          "styles": {
+            "maxWidth": "breakpoints/wel/sem/sizing/grid/10-cols"
+          }
+        },
+        "list": {
+          "styles": {
+            "width": 583,
+            "layoutMode": "HORIZONTAL",
+            "layoutWrap": "WRAP",
+            "layoutSizingHorizontal": "FIXED",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter",
+            "counterAxisSpacing": "breakpoints/wel/sem/spacingDynamic/stack/2xs"
+          }
+        },
+        "list-item": {
+          "styles": {
+            "minWidth": "breakpoints/wel/sem/sizing/grid/4-cols"
+          }
+        },
+        "media": {
+          "propConfigurations": {
+            "caption": "false",
+            "overlay": "false",
+            "controllers": "false"
+          }
+        },
+        "webbooking-engine-aem": {
+          "propConfigurations": {
+            "location-autocomplete": "false",
+            "country-cities-hotels": "false",
+            "location-history": "false",
+            "loyalty-benefits-activation": "false",
+            "date-picker": "false",
+            "rooms": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279)",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "media",
+            "header-content",
+            "webbooking-engine-aem-full-option",
+            "weblink"
+          ],
+          "styles": {
+            "width": 1024
+          }
+        },
+        "media": {
+          "propConfigurations": {
+            "caption": "false",
+            "overlay": "false",
+            "controllers": "false"
+          }
+        },
+        "header-content": {
+          "styles": {
+            "width": 960,
+            "layoutSizingVertical": "HUG",
+            "x": 32
+          }
+        },
+        "webbreadcrumbs": {
+          "propConfigurations": {
+            "variant": "full"
+          }
+        },
+        "webbadge": {
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        },
+        "list": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "layoutWrap": "WRAP",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter",
+            "counterAxisSpacing": "breakpoints/wel/sem/spacingDynamic/stack/2xs"
+          }
+        },
+        "list-item": {
+          "styles": {
+            "width": "breakpoints/wel/sem/sizing/grid/5-cols",
+            "layoutSizingHorizontal": "FIXED",
+            "counterAxisSpacing": 16
+          }
+        },
+        "webbooking-engine-aem-full-option": {
+          "parent": "root",
+          "propConfigurations": {
+            "location-autocomplete": "false",
+            "loyalty-benefits-activation": "false",
+            "date-picker": "false",
+            "rooms": "false",
+            "location-history": "false",
+            "country-cities-hotels": "false",
+            "breakpoint": "desktop"
+          }
+        },
+        "weblink": {
+          "styles": {
+            "x": 924,
+            "y": 345
+          },
+          "propConfigurations": {
+            "left-icon": "false"
+          }
+        },
+        "webbooking-engine-aem": {
+          "propConfigurations": {
+            "location-autocomplete": "false",
+            "country-cities-hotels": "false",
+            "location-history": "false",
+            "loyalty-benefits-activation": "false",
+            "date-picker": "false",
+            "rooms": "false"
+          }
+        },
+        "webmedia-fixed": {
+          "propConfigurations": {
+            "caption": "false",
+            "overlay": "false",
+            "controllers": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "media",
+            "header-content",
+            "webbooking-engine-aem",
+            "weblink"
+          ],
+          "styles": {
+            "width": 1340
+          }
+        },
+        "media": {
+          "propConfigurations": {
+            "caption": "false",
+            "overlay": "false",
+            "controllers": "false"
+          }
+        },
+        "header-content": {
+          "styles": {
+            "width": 1212,
+            "layoutSizingVertical": "HUG",
+            "x": 64
+          }
+        },
+        "webbreadcrumbs": {
+          "propConfigurations": {
+            "variant": "full"
+          }
+        },
+        "webbadge": {
+          "propConfigurations": {
+            "right-icon": "false"
+          }
+        },
+        "content": {
+          "styles": {
+            "maxWidth": "breakpoints/wel/sem/sizing/grid/10-cols"
+          }
+        },
+        "list": {
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "layoutWrap": "WRAP",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg",
+            "counterAxisSpacing": 16
+          }
+        },
+        "webbooking-engine-aem": {
+          "styles": {
+            "fills": null
+          },
+          "propConfigurations": {
+            "location-history": "false",
+            "loyalty-benefits-activation": "false",
+            "date-picker": "false",
+            "rooms": "false",
+            "location-autocomplete": "false",
+            "country-cities-hotels": "false",
+            "breakpoint": "desktop"
+          }
+        },
+        "weblink": {
+          "styles": {
+            "x": 1208,
+            "y": 395
+          },
+          "propConfigurations": {
+            "left-icon": "false"
+          }
+        },
+        "webmedia-fixed": {
+          "propConfigurations": {
+            "caption": "false",
+            "overlay": "false",
+            "controllers": "false"
+          }
+        },
+        "webbooking-engine-aem-full-option": {
+          "propConfigurations": {
+            "location-history": "false",
+            "loyalty-benefits-activation": "false",
+            "date-picker": "false",
+            "rooms": "false",
+            "location-autocomplete": "false",
+            "country-cities-hotels": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

@@ -1,0 +1,234 @@
+{
+  "title": ".base.input",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "pin-24": {
+      "type": "instance",
+      "instanceOf": "pin-24"
+    },
+    "input-text": {
+      "type": "text"
+    },
+    "right-icons": {
+      "type": "container"
+    },
+    "0-px": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "instance",
+      "instanceOf": "webicon-slot"
+    },
+    "icon-action": {
+      "type": "instance",
+      "instanceOf": "calendar-24"
+    },
+    "drag-graphic": {
+      "type": "vector"
+    }
+  },
+  "props": {
+    "left-icon": {
+      "type": "string",
+      "default": "163731:16495"
+    },
+    "icon-action": {
+      "type": "string",
+      "default": "163731:16561"
+    },
+    "value": {
+      "type": "string",
+      "default": "Placeholder text"
+    },
+    "size": {
+      "type": "string",
+      "default": "sm",
+      "enum": [
+        "md",
+        "lg",
+        "sm"
+      ]
+    }
+  },
+  "default": {
+    "name": "size=sm",
+    "elements": {
+      "root": {
+        "children": [
+          "pin-24",
+          "input-text",
+          "right-icons",
+          "drag-graphic"
+        ],
+        "styles": {
+          "width": 220,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetSquish/sm-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetSquish/sm-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/sm-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/sm-v"
+        }
+      },
+      "pin-24": {
+        "parent": "root",
+        "styles": {
+          "width": 24,
+          "height": 24
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/left-icon"
+          },
+          "mainComponent": {
+            "$ref": "#/props/-> left-icon"
+          }
+        }
+      },
+      "input-text": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "input-02"
+        },
+        "propReferences": {
+          "content": {
+            "$ref": "#/props/value"
+          }
+        }
+      },
+      "right-icons": {
+        "parent": "root",
+        "children": [
+          "0-px",
+          "icon",
+          "icon-action"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 4
+        }
+      },
+      "0-px": {
+        "parent": "right-icons",
+        "styles": {
+          "layoutSizingVertical": "FILL"
+        }
+      },
+      "icon": {
+        "parent": "right-icons",
+        "styles": {
+          "visible": false,
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "16373116488",
+          "size": "sm",
+          "display": "default",
+          "background": "brand"
+        }
+      },
+      "icon-action": {
+        "parent": "right-icons",
+        "styles": {
+          "visible": false,
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon-action"
+          },
+          "mainComponent": {
+            "$ref": "#/props/-> icon-action"
+          }
+        }
+      },
+      "drag-graphic": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "width": 6,
+          "height": 6,
+          "x": 210,
+          "y": 30,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/outline-hi",
+          "strokeAlign": "CENTER",
+          "strokeWeight": 1
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "size=md",
+      "configuration": {
+        "size": "md"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/insetSquish/md-h",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/md-v"
+          }
+        },
+        "drag-graphic": {
+          "styles": {
+            "y": 38
+          }
+        }
+      }
+    },
+    {
+      "name": "size=lg",
+      "configuration": {
+        "size": "lg"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/md",
+            "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/md",
+            "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/md",
+            "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/md"
+          }
+        },
+        "drag-graphic": {
+          "styles": {
+            "y": 46
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T16:18:17.220Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "51626:119457",
+      "nodeId": "138334:253792"
+    }
+  }
+}

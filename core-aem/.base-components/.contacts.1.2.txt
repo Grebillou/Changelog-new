@@ -1,0 +1,258 @@
+{
+  "title": ".contacts",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "information-labels": {
+      "type": "container"
+    },
+    "webbadge": {
+      "type": "instance",
+      "instanceOf": "webbadge"
+    },
+    "content": {
+      "type": "instance",
+      "instanceOf": "details"
+    },
+    "text": {
+      "type": "text",
+      "detectedIn": "display=information"
+    }
+  },
+  "props": {
+    "badges": {
+      "type": "boolean",
+      "default": true
+    },
+    "display": {
+      "type": "string",
+      "default": "opening-hours",
+      "enum": [
+        "contact",
+        "information",
+        "location",
+        "opening-hours"
+      ]
+    },
+    "day-2": {
+      "type": "boolean",
+      "default": true
+    },
+    "day-3": {
+      "type": "boolean",
+      "default": true
+    },
+    "day-4": {
+      "type": "boolean",
+      "default": true
+    },
+    "day-5": {
+      "type": "boolean",
+      "default": true
+    },
+    "day-6": {
+      "type": "boolean",
+      "default": true
+    },
+    "day-7": {
+      "type": "boolean",
+      "default": true
+    },
+    "badge-2": {
+      "type": "boolean",
+      "default": false
+    },
+    "badge-3": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "default": {
+    "name": "display=opening-hours",
+    "elements": {
+      "root": {
+        "children": [
+          "title",
+          "information-labels",
+          "content"
+        ],
+        "styles": {
+          "width": 542,
+          "primaryAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg"
+        }
+      },
+      "title": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-03"
+        }
+      },
+      "information-labels": {
+        "parent": "root",
+        "children": [
+          "webbadge",
+          "webbadge",
+          "webbadge"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "counterAxisSpacing": 8
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/badges"
+          }
+        }
+      },
+      "webbadge": {
+        "parent": "information-labels",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/primary-container-low",
+          "layoutSizingVertical": "HUG",
+          "width": 66
+        },
+        "propConfigurations": {
+          "left-icon": "false",
+          "right-icon": "false",
+          "label": "label",
+          "size": "sm",
+          "function": "default",
+          "emphasis": "low",
+          "style": "filled"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/badge 3"
+          }
+        }
+      },
+      "content": {
+        "parent": "content",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/day 7"
+          }
+        }
+      },
+      "text": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-default-01"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "display=contact",
+      "configuration": {
+        "display": "contact"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "title",
+            "content"
+          ]
+        },
+        "content": {
+          "propReferences": {
+            "visible": null
+          }
+        },
+        "webbadge": {
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": "display=information",
+      "configuration": {
+        "display": "information"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "title",
+            "text"
+          ]
+        },
+        "text": {
+          "parent": "root"
+        },
+        "webbadge": {
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": "display=location",
+      "configuration": {
+        "display": "location"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "title",
+            "content"
+          ]
+        },
+        "content": {
+          "propReferences": {
+            "visible": null
+          }
+        },
+        "webbadge": {
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "true"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T13:32:50.070Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "162:6992",
+      "nodeId": "162:7289"
+    }
+  }
+}

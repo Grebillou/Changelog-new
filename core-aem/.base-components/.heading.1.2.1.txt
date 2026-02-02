@@ -1,0 +1,257 @@
+{
+  "title": ".heading",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "kickertitle": {
+      "type": "container"
+    },
+    "kicker": {
+      "type": "instance",
+      "instanceOf": "kicker"
+    },
+    "title": {
+      "type": "text"
+    },
+    "content": {
+      "type": "container"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "action": {
+      "type": "container"
+    },
+    "webbutton": {
+      "type": "instance",
+      "instanceOf": "webbutton"
+    }
+  },
+  "props": {
+    "action": {
+      "type": "boolean",
+      "default": true
+    },
+    "subtitle": {
+      "type": "boolean",
+      "default": true
+    },
+    "kicker": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "boolean",
+      "default": true
+    },
+    "align": {
+      "type": "string",
+      "default": "center",
+      "enum": [
+        "center",
+        "left"
+      ]
+    },
+    "button-2": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "default": {
+    "name": "align=center",
+    "elements": {
+      "root": {
+        "children": [
+          "kickertitle",
+          "content"
+        ],
+        "styles": {
+          "width": 515,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/withinSection/xl"
+        }
+      },
+      "kickertitle": {
+        "parent": "root",
+        "children": [
+          "kicker",
+          "title"
+        ],
+        "styles": {
+          "maxWidth": 866,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xs"
+        }
+      },
+      "kicker": {
+        "parent": "kickertitle",
+        "styles": {
+          "visible": false,
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "text": "kicker",
+          "label": "true"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/kicker"
+          }
+        }
+      },
+      "title": {
+        "parent": "kickertitle",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "display-02",
+          "textAlignHorizontal": "CENTER"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/title"
+          }
+        }
+      },
+      "content": {
+        "parent": "root",
+        "children": [
+          "subtitle",
+          "action"
+        ],
+        "styles": {
+          "maxWidth": 866,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/withinSection/3xl"
+        }
+      },
+      "subtitle": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "sub-01",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "BOTTOM"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/subtitle"
+          }
+        }
+      },
+      "action": {
+        "parent": "content",
+        "children": [
+          "webbutton",
+          "webbutton"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "WRAP",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/md",
+          "counterAxisSpacing": "breakpoints/wel/sem/spacingStatic/stack/lg"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/action"
+          }
+        }
+      },
+      "webbutton": {
+        "parent": "action",
+        "styles": {
+          "visible": false,
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "right-icon": "false",
+          "left-icon": "false",
+          "label": "button-label",
+          "size": "md",
+          "function": "tertiary",
+          "state": "default"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/button 2"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "align=left",
+      "configuration": {
+        "align": "left"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "counterAxisAlignItems": "MIN"
+          }
+        },
+        "kickertitle": {
+          "styles": {
+            "counterAxisAlignItems": "MIN"
+          }
+        },
+        "title": {
+          "styles": {
+            "textAlignHorizontal": "LEFT"
+          }
+        },
+        "subtitle": {
+          "styles": {
+            "textAlignHorizontal": "LEFT"
+          }
+        },
+        "action": {
+          "styles": {
+            "primaryAxisAlignItems": "MIN"
+          }
+        },
+        "webbutton": {
+          "propConfigurations": {
+            "right-icon": "false",
+            "left-icon": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-04T12:50:13.641Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "2163:2313",
+      "nodeId": "19650:21063"
+    }
+  }
+}

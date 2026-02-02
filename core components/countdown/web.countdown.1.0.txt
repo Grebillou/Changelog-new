@@ -1,0 +1,86 @@
+{
+  "title": "webcountdown",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    },
+    "value": {
+      "type": "text"
+    }
+  },
+  "props": {
+    "background": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "background=true",
+    "elements": {
+      "root": {
+        "children": [
+          "label",
+          "value"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/offer",
+          "cornerRadius": "radius/wel/sem/borderRadius/xs",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/insetSquish/2xs-h",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/insetSquish/2xs-h",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/2xs-v",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/2xs-v"
+        }
+      },
+      "label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-offer",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-03"
+        }
+      },
+      "value": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-offer",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "title-03"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "background=false",
+      "configuration": {
+        "background": false
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": null
+          }
+        },
+        "label": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/offer"
+          }
+        },
+        "value": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/offer"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

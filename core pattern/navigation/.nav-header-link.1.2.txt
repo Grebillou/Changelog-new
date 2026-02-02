@@ -1,0 +1,110 @@
+{
+  "title": "nav-header-link",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "label": {
+      "type": "text"
+    },
+    "focus": {
+      "type": "vector"
+    }
+  },
+  "props": {
+    "focus": {
+      "type": "boolean",
+      "default": false
+    },
+    "display": {
+      "type": "string",
+      "default": "stack",
+      "enum": [
+        "stack"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "pressed"
+      ]
+    }
+  },
+  "default": {
+    "name": "display=stack, :state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "label",
+          "focus"
+        ],
+        "styles": {
+          "height": 24,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL"
+        }
+      },
+      "label": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "link-alternative-01"
+        }
+      },
+      "focus": {
+        "parent": "root",
+        "styles": {
+          "visible": false,
+          "width": 76,
+          "height": 32,
+          "x": -4,
+          "y": -4,
+          "layoutPositioning": "ABSOLUTE",
+          "strokes": "colorModes/wel/sem/color/focus",
+          "strokeWeight": 2
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/focus"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "display=stack, :state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "label": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-surface-mid",
+            "textStyleId": "link-default-01"
+          }
+        }
+      }
+    },
+    {
+      "name": "display=stack, :state=pressed",
+      "configuration": {
+        ":state": "pressed"
+      },
+      "elements": {
+        "label": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/on-surface-low",
+            "textStyleId": "link-default-01"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

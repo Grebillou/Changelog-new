@@ -1,0 +1,413 @@
+{
+  "title": "💠 web.menu-panel-all",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "header-menu": {
+      "type": "instance",
+      "instanceOf": "header-menu"
+    },
+    "parameters": {
+      "type": "container"
+    },
+    "header-menu-item": {
+      "type": "instance",
+      "instanceOf": "header-menu-item"
+    },
+    "back-link": {
+      "type": "instance",
+      "detectedIn": "breakpoint=mobile (320-767), content=image-nav",
+      "instanceOf": "webbreadcrumbs"
+    },
+    "image-nav-grid": {
+      "type": "container",
+      "detectedIn": "breakpoint=mobile (320-767), content=image-nav"
+    },
+    "image-nav-01": {
+      "type": "instance",
+      "detectedIn": "breakpoint=mobile (320-767), content=image-nav",
+      "instanceOf": "image-nav"
+    },
+    "image-nav-02": {
+      "type": "instance",
+      "detectedIn": "breakpoint=mobile (320-767), content=image-nav",
+      "instanceOf": "image-nav"
+    },
+    "image-nav-03": {
+      "type": "instance",
+      "detectedIn": "breakpoint=mobile (320-767), content=image-nav",
+      "instanceOf": "image-nav"
+    },
+    "right-menus": {
+      "type": "container",
+      "detectedIn": "breakpoint=mobile (320-767), content=simple-nav"
+    },
+    "simple-nav": {
+      "type": "instance",
+      "detectedIn": "breakpoint=mobile (320-767), content=simple-nav",
+      "instanceOf": "simple-nav"
+    },
+    "column-1": {
+      "type": "instance",
+      "detectedIn": "breakpoint=mobile (320-767), content=simple-nav",
+      "instanceOf": "simple-nav"
+    },
+    "column-2": {
+      "type": "instance",
+      "detectedIn": "breakpoint=mobile (320-767), content=simple-nav",
+      "instanceOf": "simple-nav"
+    }
+  },
+  "props": {
+    "image-nav-05": {
+      "type": "boolean",
+      "default": true
+    },
+    "image-nav-06": {
+      "type": "boolean",
+      "default": true
+    },
+    "header-menu": {
+      "type": "boolean",
+      "default": true
+    },
+    "simple-nav-with-kicker": {
+      "type": "boolean",
+      "default": true
+    },
+    "pushes": {
+      "type": "boolean",
+      "default": false
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    },
+    "content": {
+      "type": "string",
+      "default": "header-menu",
+      "enum": [
+        "header-menu",
+        "image-nav",
+        "simple-nav"
+      ]
+    },
+    "image-nav-04": {
+      "type": "boolean",
+      "default": true
+    },
+    "simple-nav": {
+      "type": "boolean",
+      "default": true
+    },
+    "column-2": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767), content=header-menu",
+    "elements": {
+      "root": {
+        "children": [
+          "wrapper"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "width": 375,
+          "height": 812,
+          "minWidth": 320,
+          "maxWidth": 767,
+          "layoutMode": "VERTICAL",
+          "paddingLeft": "breakpoints/wel/sem/sizing/grid/margins",
+          "paddingRight": "breakpoints/wel/sem/sizing/grid/margins"
+        }
+      },
+      "wrapper": {
+        "parent": "root",
+        "children": [
+          "header-menu",
+          "parameters"
+        ],
+        "styles": {
+          "minWidth": 288,
+          "maxWidth": 735,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL",
+          "paddingTop": "breakpoints/wel/sem/spacingDynamic/pinchVertical/5xl",
+          "paddingBottom": "breakpoints/wel/sem/spacingDynamic/pinchVertical/5xl"
+        }
+      },
+      "header-menu": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL"
+        },
+        "propConfigurations": {
+          "menu-item-10": "true",
+          "menu-item-9": "true",
+          "menu-item-4": "true",
+          "menu-item-5": "true",
+          "menu-item-7": "true",
+          "more": "true",
+          "menu-item-6": "true",
+          "menu-item-8": "true",
+          "menu-item": "false",
+          "display": "sub-level"
+        }
+      },
+      "parameters": {
+        "parent": "wrapper",
+        "children": [
+          "header-menu-item",
+          "header-menu-item",
+          "header-menu-item"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/md",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/pinchVertical/sm"
+        }
+      },
+      "header-menu-item": {
+        "parent": "parameters",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "height": 24
+        },
+        "propConfigurations": {
+          "more-options": "false",
+          "right-icon2": "152544817",
+          "icon": "81784",
+          "label-2": "true",
+          "right-icon": "true",
+          "focus": "false",
+          "state": "default",
+          "display": "sub-level"
+        }
+      },
+      "back-link": {
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "variant": "back",
+          "state": "default"
+        }
+      },
+      "image-nav-grid": {
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL",
+          "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter",
+          "counterAxisSpacing": 16
+        }
+      },
+      "image-nav-01": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "image-nav-02": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "image-nav-03": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "right-menus": {
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/stack/xl"
+        }
+      },
+      "simple-nav": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "link": "true",
+          "item": "false",
+          "kicker": "false"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/simple nav"
+          }
+        }
+      },
+      "column-1": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "item": "false",
+          "link": "true",
+          "kicker": "true"
+        }
+      },
+      "column-2": {
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "item": "false",
+          "link": "true",
+          "kicker": "true"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=mobile (320-767), content=image-nav",
+      "configuration": {
+        "content": "image-nav"
+      },
+      "elements": {
+        "wrapper": {
+          "children": [
+            "back-link",
+            "image-nav-grid"
+          ],
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/md"
+          }
+        },
+        "back-link": {
+          "parent": "wrapper"
+        },
+        "image-nav-grid": {
+          "parent": "wrapper"
+        },
+        "image-nav-01": {
+          "parent": "image-nav-grid"
+        },
+        "image-nav-02": {
+          "parent": "image-nav-grid"
+        },
+        "image-nav-03": {
+          "parent": "image-nav-grid"
+        },
+        "header-menu": {
+          "propConfigurations": {
+            "menu-item": "false"
+          }
+        },
+        "header-menu-item": {
+          "propConfigurations": {
+            "more-options": "false",
+            "focus": "false"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=mobile (320-767), content=simple-nav",
+      "configuration": {
+        "content": "simple-nav"
+      },
+      "elements": {
+        "wrapper": {
+          "children": [
+            "back-link",
+            "right-menus"
+          ],
+          "styles": {
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/md"
+          }
+        },
+        "back-link": {
+          "parent": "wrapper"
+        },
+        "right-menus": {
+          "parent": "wrapper"
+        },
+        "simple-nav": {
+          "parent": "right-menus",
+          "propConfigurations": {
+            "item": "false"
+          }
+        },
+        "column-1": {
+          "parent": "right-menus",
+          "propConfigurations": {
+            "item": "false"
+          }
+        },
+        "column-2": {
+          "parent": "right-menus",
+          "propConfigurations": {
+            "item": "false"
+          }
+        },
+        "header-menu": {
+          "propConfigurations": {
+            "menu-item": "false"
+          }
+        },
+        "header-menu-item": {
+          "propConfigurations": {
+            "more-options": "false",
+            "focus": "false"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [
+    {
+      "breakpoint": "tablet (768-1023)"
+    },
+    {
+      "breakpoint": "desktop-sm (1024-1279)"
+    },
+    {
+      "breakpoint": "desktop-md (1280-1439)"
+    }
+  ],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-08T12:50:23.267Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "13025:12144",
+      "nodeId": "23:9543"
+    }
+  }
+}

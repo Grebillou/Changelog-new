@@ -1,0 +1,216 @@
+{
+  "title": ".footer-section-cta",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "footer-newsletter": {
+      "type": "instance",
+      "instanceOf": "footer-newsletter"
+    },
+    "footer-app-stores": {
+      "type": "instance",
+      "instanceOf": "footer-app-stores"
+    },
+    "webseparator": {
+      "type": "instance",
+      "instanceOf": "webseparator"
+    },
+    "content": {
+      "type": "container",
+      "detectedIn": "breakpoint=desktop-md (1280-1439)"
+    }
+  },
+  "props": {
+    "divider": {
+      "type": "boolean",
+      "default": false
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "desktop-md (1280-1439)",
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767)",
+    "elements": {
+      "root": {
+        "children": [
+          "wrapper"
+        ],
+        "styles": {
+          "width": 343,
+          "layoutMode": "VERTICAL",
+          "paddingLeft": "breakpoints/wel/sem/sizing/grid/margins",
+          "paddingRight": "breakpoints/wel/sem/sizing/grid/margins"
+        }
+      },
+      "wrapper": {
+        "parent": "root",
+        "children": [
+          "footer-newsletter",
+          "footer-app-stores",
+          "webseparator"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/withinSection/3xl"
+        }
+      },
+      "footer-newsletter": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "footer-app-stores": {
+        "parent": "wrapper",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "webseparator": {
+        "parent": "wrapper",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "width": 311,
+          "height": 1
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/divider"
+          }
+        }
+      },
+      "content": {
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1212,
+            "layoutMode": "HORIZONTAL"
+          }
+        },
+        "wrapper": {
+          "children": [
+            "content",
+            "webseparator"
+          ]
+        },
+        "content": {
+          "parent": "wrapper"
+        },
+        "footer-newsletter": {
+          "parent": "content"
+        },
+        "footer-app-stores": {
+          "parent": "content"
+        }
+      }
+    },
+    {
+      "name": "breakpoint=tablet (768-1023)",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 704,
+            "layoutMode": "HORIZONTAL"
+          }
+        },
+        "wrapper": {
+          "children": [
+            "content",
+            "webseparator"
+          ]
+        },
+        "content": {
+          "parent": "wrapper"
+        },
+        "footer-newsletter": {
+          "parent": "content"
+        },
+        "footer-app-stores": {
+          "parent": "content"
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279)",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 960,
+            "layoutMode": "HORIZONTAL"
+          }
+        },
+        "wrapper": {
+          "children": [
+            "content",
+            "webseparator"
+          ]
+        },
+        "content": {
+          "parent": "wrapper"
+        },
+        "footer-newsletter": {
+          "parent": "content"
+        },
+        "footer-app-stores": {
+          "parent": "content"
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-05T15:11:18.275Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "14318:74564",
+      "nodeId": "14318:75055"
+    }
+  }
+}

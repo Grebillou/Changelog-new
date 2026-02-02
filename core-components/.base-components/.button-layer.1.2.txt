@@ -1,0 +1,174 @@
+{
+  "title": "button-layer",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "icon"
+    },
+    "button": {
+      "type": "container",
+      "detectedIn": ":state=hover"
+    },
+    "webtooltip": {
+      "type": "instance",
+      "detectedIn": ":state=hover",
+      "instanceOf": "webtooltip"
+    }
+  },
+  "props": {
+    "tooltip": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon": {
+      "type": "string",
+      "default": "137719:280455"
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "pressed",
+        "focus"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "icon"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "cornerRadius": "radius/wel/sem/borderRadius/sm",
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "strokes": "colorModes/wel/sem/color/focus",
+          "strokeWeight": "borders/wel/sem/borderWidth/strong",
+          "itemSpacing": 4,
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/sm"
+        }
+      },
+      "icon": {
+        "parent": "root",
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "width": 24,
+          "height": 24
+        },
+        "propReferences": {
+          "mainComponent": {
+            "$ref": "#/props/icon"
+          }
+        }
+      },
+      "button": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/primary",
+          "cornerRadius": "radius/wel/sem/borderRadius/sm",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/sm",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/sm"
+        }
+      },
+      "webtooltip": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-hi",
+          "x": -114,
+          "y": -6,
+          "layoutPositioning": "ABSOLUTE"
+        },
+        "propConfigurations": {
+          "text": "tooltip-text",
+          "alignment": "center",
+          "position-to-trigger": "left"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/tooltip"
+          }
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "button",
+            "webtooltip"
+          ],
+          "styles": {
+            "fills": null,
+            "cornerRadius": 0,
+            "primaryAxisAlignItems": "MIN",
+            "strokeWeight": 1,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0
+          }
+        },
+        "button": {
+          "parent": "root"
+        },
+        "icon": {
+          "parent": "button"
+        },
+        "webtooltip": {
+          "parent": "root"
+        }
+      }
+    },
+    {
+      "name": ":state=pressed",
+      "configuration": {
+        ":state": "pressed"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/pressed/primary",
+            "strokeWeight": 1
+          }
+        }
+      }
+    },
+    {
+      "name": ":state=focus",
+      "configuration": {
+        ":state": "focus"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "primaryAxisAlignItems": "CENTER",
+            "strokeAlign": "OUTSIDE"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

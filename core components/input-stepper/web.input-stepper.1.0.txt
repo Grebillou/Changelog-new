@@ -1,0 +1,191 @@
+{
+  "title": "webinput-stepper",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "minus": {
+      "type": "instance",
+      "instanceOf": "webbutton-icon"
+    },
+    "value": {
+      "type": "container"
+    },
+    "count": {
+      "type": "text"
+    },
+    "plus": {
+      "type": "instance",
+      "instanceOf": "webbutton-icon"
+    }
+  },
+  "props": {
+    "size": {
+      "type": "string",
+      "default": "md",
+      "enum": [
+        "md",
+        "sm"
+      ]
+    },
+    "trailinglabel": {
+      "type": "boolean",
+      "default": false
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "max",
+        "min",
+        "default",
+        "disabled"
+      ]
+    }
+  },
+  "default": {
+    "name": "size=md, :state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "minus",
+          "value",
+          "plus"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/sm"
+        }
+      },
+      "minus": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "16040482089",
+          "size": "sm",
+          "function": "tertiary",
+          "state": "default"
+        }
+      },
+      "value": {
+        "parent": "root",
+        "children": [
+          "count",
+          "count"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inset/2xs"
+        }
+      },
+      "count": {
+        "parent": "value",
+        "styles": {
+          "visible": false,
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "textStyleId": "body-regular-01",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "CENTER",
+          "width": 45,
+          "height": 24
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/trailingLabel"
+          }
+        }
+      },
+      "plus": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "16040482087",
+          "size": "sm",
+          "function": "tertiary",
+          "state": "default"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "size=md, :state=max",
+      "configuration": {
+        ":state": "max"
+      },
+      "elements": {
+        "plus": {
+          "styles": {
+            "opacity": 0.38,
+            "fills": "colorModes/wel/sem/color/surface-container-low"
+          },
+          "propConfigurations": {
+            "state": "disabled"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=md, :state=min",
+      "configuration": {
+        ":state": "min"
+      },
+      "elements": {
+        "minus": {
+          "styles": {
+            "opacity": 0.38,
+            "fills": "colorModes/wel/sem/color/surface-container-low"
+          },
+          "propConfigurations": {
+            "state": "disabled"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=md, :state=disabled",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "opacity": 0.38
+          }
+        }
+      }
+    },
+    {
+      "name": "size=sm, :state=default",
+      "configuration": {
+        "size": "sm"
+      },
+      "elements": {
+        "minus": {
+          "propConfigurations": {
+            "icon": "16040276069",
+            "size": "xs"
+          }
+        },
+        "plus": {
+          "propConfigurations": {
+            "icon": "16040482300",
+            "size": "xs"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

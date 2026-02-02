@@ -1,0 +1,545 @@
+{
+  "title": ".footer-section-list",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "content": {
+      "type": "container"
+    },
+    "footer-list-navigation-company-accordion": {
+      "type": "instance",
+      "instanceOf": "webaccordion"
+    },
+    "footer-list-navigation-professional-solutions-accordion": {
+      "type": "instance",
+      "instanceOf": "webaccordion"
+    },
+    "footer-list-navigation-navigation-accordion": {
+      "type": "instance",
+      "instanceOf": "webaccordion"
+    },
+    "webseparator": {
+      "type": "instance",
+      "instanceOf": "webseparator"
+    },
+    "footer-list-company": {
+      "type": "container",
+      "detectedIn": "breakpoint=desktop-md (1280-1439)"
+    },
+    "list-title": {
+      "type": "text",
+      "detectedIn": "breakpoint=desktop-md (1280-1439)"
+    },
+    "list-item-01": {
+      "type": "text",
+      "detectedIn": "breakpoint=desktop-md (1280-1439)"
+    },
+    "list-item-02": {
+      "type": "text",
+      "detectedIn": "breakpoint=desktop-md (1280-1439)"
+    },
+    "list-item-03": {
+      "type": "text",
+      "detectedIn": "breakpoint=desktop-md (1280-1439)"
+    },
+    "list-item-04": {
+      "type": "text",
+      "detectedIn": "breakpoint=desktop-md (1280-1439)"
+    },
+    "list-item-05": {
+      "type": "text",
+      "detectedIn": "breakpoint=desktop-md (1280-1439)"
+    },
+    "footer-list-professionnal-solution": {
+      "type": "container",
+      "detectedIn": "breakpoint=desktop-md (1280-1439)"
+    },
+    "footer-list-navigation": {
+      "type": "container",
+      "detectedIn": "breakpoint=desktop-md (1280-1439)"
+    },
+    "empty-list-figma-work-around": {
+      "type": "container",
+      "detectedIn": "breakpoint=desktop-md (1280-1439)"
+    }
+  },
+  "props": {
+    "divider": {
+      "type": "boolean",
+      "default": true
+    },
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "desktop-md (1280-1439)",
+        "desktop-sm (1024-1279)",
+        "tablet (768-1023)",
+        "mobile (320-767)"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767)",
+    "elements": {
+      "root": {
+        "children": [
+          "wrapper"
+        ],
+        "styles": {
+          "width": 375,
+          "minWidth": 288,
+          "maxWidth": 735,
+          "layoutMode": "VERTICAL",
+          "paddingLeft": "breakpoints/wel/sem/sizing/grid/margins",
+          "paddingRight": "breakpoints/wel/sem/sizing/grid/margins"
+        }
+      },
+      "wrapper": {
+        "parent": "root",
+        "children": [
+          "content",
+          "webseparator"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingDynamic/withinSection/3xl"
+        }
+      },
+      "content": {
+        "parent": "wrapper",
+        "children": [
+          "footer-list-navigation-company-accordion",
+          "footer-list-navigation-professional-solutions-accordion",
+          "footer-list-navigation-navigation-accordion"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "footer-list-navigation-company-accordion": {
+        "parent": "content",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "appendix": "false",
+          "emphasis": "default",
+          "state": "default"
+        }
+      },
+      "footer-list-navigation-professional-solutions-accordion": {
+        "parent": "content",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "appendix": "false",
+          "emphasis": "default",
+          "state": "default"
+        }
+      },
+      "footer-list-navigation-navigation-accordion": {
+        "parent": "content",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "appendix": "false",
+          "emphasis": "default",
+          "state": "default"
+        }
+      },
+      "webseparator": {
+        "parent": "wrapper",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/outline-low",
+          "layoutSizingHorizontal": "FILL",
+          "height": 1
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/divider"
+          }
+        }
+      },
+      "footer-list-company": {
+        "styles": {
+          "minWidth": 270,
+          "maxWidth": 310,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/sm"
+        }
+      },
+      "list-title": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-strong-01"
+        }
+      },
+      "list-item-01": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "link-alternative-02"
+        }
+      },
+      "list-item-02": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "link-alternative-02"
+        }
+      },
+      "list-item-03": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "link-alternative-02"
+        }
+      },
+      "list-item-04": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "link-alternative-02"
+        }
+      },
+      "list-item-05": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "link-alternative-02"
+        }
+      },
+      "footer-list-professionnal-solution": {
+        "styles": {
+          "minWidth": 270,
+          "maxWidth": 310,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/sm"
+        }
+      },
+      "footer-list-navigation": {
+        "styles": {
+          "minWidth": 270,
+          "maxWidth": 310,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FILL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/sm"
+        }
+      },
+      "empty-list-figma-work-around": {
+        "styles": {
+          "width": 277.75,
+          "height": 184,
+          "minWidth": 270,
+          "maxWidth": 310,
+          "layoutMode": "VERTICAL",
+          "layoutPositioning": "ABSOLUTE",
+          "x": 905.25,
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/sm"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1311,
+            "minWidth": 1152,
+            "maxWidth": 1311,
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "content": {
+          "children": [
+            "footer-list-company",
+            "footer-list-professionnal-solution",
+            "footer-list-navigation",
+            "empty-list-figma-work-around"
+          ],
+          "styles": {
+            "height": 184,
+            "counterAxisAlignItems": "CENTER",
+            "layoutMode": "HORIZONTAL",
+            "layoutSizingVertical": "FIXED",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "footer-list-company": {
+          "parent": "content"
+        },
+        "list-title": {
+          "parent": "footer-list-navigation"
+        },
+        "list-item-01": {
+          "parent": "footer-list-navigation"
+        },
+        "list-item-02": {
+          "parent": "footer-list-navigation"
+        },
+        "list-item-03": {
+          "parent": "footer-list-navigation"
+        },
+        "list-item-04": {
+          "parent": "footer-list-company"
+        },
+        "list-item-05": {
+          "parent": "footer-list-company"
+        },
+        "footer-list-professionnal-solution": {
+          "parent": "content"
+        },
+        "footer-list-navigation": {
+          "parent": "content"
+        },
+        "empty-list-figma-work-around": {
+          "parent": "content"
+        },
+        "footer-list-navigation-company-accordion": {
+          "propConfigurations": {
+            "appendix": "true"
+          }
+        },
+        "footer-list-navigation-professional-solutions-accordion": {
+          "propConfigurations": {
+            "appendix": "true"
+          }
+        },
+        "footer-list-navigation-navigation-accordion": {
+          "propConfigurations": {
+            "appendix": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279)",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1024,
+            "minWidth": 960,
+            "maxWidth": 1215,
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/lg"
+          }
+        },
+        "content": {
+          "children": [
+            "footer-list-company",
+            "footer-list-professionnal-solution",
+            "footer-list-navigation",
+            "empty-list-figma-work-around"
+          ],
+          "styles": {
+            "height": 184,
+            "counterAxisAlignItems": "CENTER",
+            "layoutMode": "HORIZONTAL",
+            "layoutSizingVertical": "FIXED",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "footer-list-company": {
+          "parent": "content",
+          "styles": {
+            "minWidth": 222,
+            "maxWidth": 286
+          }
+        },
+        "list-title": {
+          "parent": "footer-list-navigation"
+        },
+        "list-item-01": {
+          "parent": "footer-list-navigation"
+        },
+        "list-item-02": {
+          "parent": "footer-list-navigation"
+        },
+        "list-item-03": {
+          "parent": "footer-list-navigation"
+        },
+        "list-item-04": {
+          "parent": "footer-list-company"
+        },
+        "list-item-05": {
+          "parent": "footer-list-company"
+        },
+        "footer-list-professionnal-solution": {
+          "parent": "content",
+          "styles": {
+            "minWidth": 222,
+            "maxWidth": 286
+          }
+        },
+        "footer-list-navigation": {
+          "parent": "content",
+          "styles": {
+            "minWidth": 222,
+            "maxWidth": 286
+          }
+        },
+        "empty-list-figma-work-around": {
+          "parent": "content",
+          "styles": {
+            "width": 222,
+            "minWidth": 222,
+            "maxWidth": 286,
+            "x": 738
+          }
+        },
+        "footer-list-navigation-company-accordion": {
+          "propConfigurations": {
+            "appendix": "true"
+          }
+        },
+        "footer-list-navigation-professional-solutions-accordion": {
+          "propConfigurations": {
+            "appendix": "true"
+          }
+        },
+        "footer-list-navigation-navigation-accordion": {
+          "propConfigurations": {
+            "appendix": "true"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=tablet (768-1023)",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 768,
+            "minWidth": 704,
+            "maxWidth": 959,
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "content": {
+          "children": [
+            "footer-list-company",
+            "footer-list-professionnal-solution",
+            "footer-list-navigation"
+          ],
+          "styles": {
+            "layoutMode": "HORIZONTAL",
+            "itemSpacing": "breakpoints/wel/sem/sizing/grid/gutter"
+          }
+        },
+        "footer-list-company": {
+          "parent": "content",
+          "styles": {
+            "minWidth": null,
+            "maxWidth": null
+          }
+        },
+        "list-title": {
+          "parent": "footer-list-navigation"
+        },
+        "list-item-01": {
+          "parent": "footer-list-navigation"
+        },
+        "list-item-02": {
+          "parent": "footer-list-navigation"
+        },
+        "list-item-03": {
+          "parent": "footer-list-navigation"
+        },
+        "list-item-04": {
+          "parent": "footer-list-company"
+        },
+        "list-item-05": {
+          "parent": "footer-list-company"
+        },
+        "footer-list-professionnal-solution": {
+          "parent": "content",
+          "styles": {
+            "minWidth": null,
+            "maxWidth": null,
+            "layoutSizingVertical": "HUG"
+          }
+        },
+        "footer-list-navigation": {
+          "parent": "content",
+          "styles": {
+            "minWidth": null,
+            "maxWidth": null,
+            "layoutSizingVertical": "HUG"
+          }
+        },
+        "footer-list-navigation-company-accordion": {
+          "propConfigurations": {
+            "appendix": "true"
+          }
+        },
+        "footer-list-navigation-professional-solutions-accordion": {
+          "propConfigurations": {
+            "appendix": "true"
+          }
+        },
+        "footer-list-navigation-navigation-accordion": {
+          "propConfigurations": {
+            "appendix": "true"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-05T15:11:34.763Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "14318:74564",
+      "nodeId": "14318:75160"
+    }
+  }
+}

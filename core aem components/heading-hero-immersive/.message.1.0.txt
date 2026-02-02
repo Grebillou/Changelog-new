@@ -1,0 +1,67 @@
+{
+  "title": "message",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "description": {
+      "type": "text"
+    },
+    "weblink": {
+      "type": "instance",
+      "instanceOf": "weblink"
+    }
+  },
+  "props": {
+    "link": {
+      "type": "string",
+      "default": "+33 (0)1 23455678"
+    }
+  },
+  "default": {
+    "name": "DEFAULT",
+    "elements": {
+      "root": {
+        "children": [
+          "description",
+          "weblink"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/overlay-low",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs",
+          "paddingLeft": "breakpoints/wel/sem/sizing/grid/margins",
+          "paddingRight": "breakpoints/wel/sem/sizing/grid/margins",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/insetSquish/xs-h",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/insetSquish/xs-h"
+        }
+      },
+      "description": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-hi",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-02"
+        }
+      },
+      "weblink": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "label": "link-label",
+          "left-icon": "false",
+          "right-icon": "18234176753",
+          "variant": "default",
+          "state": "default"
+        }
+      }
+    }
+  },
+  "invalidConfigurations": []
+}

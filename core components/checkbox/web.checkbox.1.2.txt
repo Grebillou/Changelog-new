@@ -1,0 +1,401 @@
+{
+  "title": "webcheckbox",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "wrapper": {
+      "type": "container"
+    },
+    "checkbox": {
+      "type": "vector"
+    },
+    "icon": {
+      "type": "icon"
+    },
+    "content": {
+      "type": "container"
+    },
+    "title": {
+      "type": "text"
+    },
+    "": {
+      "type": "text"
+    },
+    "label": {
+      "type": "text"
+    },
+    "focus": {
+      "type": "vector",
+      "detectedIn": "size=md, content=label+desc, on=false, :state=focus"
+    },
+    "error": {
+      "type": "vector",
+      "detectedIn": "size=md, content=label+desc, on=false, :state=error"
+    },
+    "message": {
+      "type": "text",
+      "detectedIn": "size=md, content=label+desc, on=false, :state=error"
+    },
+    "check": {
+      "type": "instance",
+      "detectedIn": "size=md, content=label+desc, on=true, :state=default",
+      "instanceOf": "check-18"
+    }
+  },
+  "props": {
+    "label": {
+      "type": "string",
+      "default": "Checkbox label"
+    },
+    "error-txt": {
+      "type": "string",
+      "default": "Error message"
+    },
+    "count": {
+      "type": "string",
+      "default": "163"
+    },
+    "icon": {
+      "type": "string",
+      "default": "137719:280455"
+    },
+    "size": {
+      "type": "string",
+      "default": "md",
+      "enum": [
+        "md",
+        "sm"
+      ]
+    },
+    "content": {
+      "type": "string",
+      "default": "label+desc",
+      "enum": [
+        "label+desc",
+        "label"
+      ]
+    },
+    "on": {
+      "type": "boolean",
+      "default": false
+    },
+    "description": {
+      "type": "string",
+      "default": "Description text"
+    },
+    "state": {
+      "type": "string",
+      "default": "default",
+      "enum": [
+        "default",
+        "hover",
+        "focus",
+        "disabled",
+        "error"
+      ]
+    }
+  },
+  "default": {
+    "name": "size=md, content=label+desc, on=false, :state=default",
+    "elements": {
+      "root": {
+        "children": [
+          "wrapper",
+          "icon",
+          "content"
+        ],
+        "styles": {
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/inline/xs"
+        }
+      },
+      "wrapper": {
+        "parent": "root",
+        "children": [
+          "checkbox"
+        ],
+        "styles": {
+          "width": 18,
+          "height": 24,
+          "paddingTop": 3,
+          "paddingBottom": 3
+        }
+      },
+      "checkbox": {
+        "parent": "wrapper",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "width": 18,
+          "height": 18,
+          "y": 3,
+          "strokes": "colorModes/wel/sem/color/outline-hi",
+          "strokeWeight": "borders/wel/sem/borderWidth/default"
+        }
+      },
+      "icon": {
+        "parent": "root",
+        "styles": {
+          "fills": "Colors/⚙️ doc/purple-overlay-02",
+          "width": "breakpoints/wel/sem/sizing/icon/sm",
+          "height": "breakpoints/wel/sem/sizing/icon/sm"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/icon"
+          }
+        }
+      },
+      "content": {
+        "parent": "root",
+        "children": [
+          "title",
+          "label"
+        ],
+        "styles": {
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        }
+      },
+      "title": {
+        "parent": "title",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-strong-01"
+        },
+        "propReferences": {
+          "characters": {
+            "$ref": "#/props/label"
+          }
+        }
+      },
+      "": {
+        "parent": "title",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-low",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "caption-regular",
+          "textAlignHorizontal": "RIGHT",
+          "textAlignVertical": "BOTTOM"
+        },
+        "propReferences": {
+          "visible": {
+            "$ref": "#/props/count"
+          }
+        }
+      },
+      "label": {
+        "parent": "content",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/on-surface-mid",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "textStyleId": "body-regular-01",
+          "textAlignVertical": "CENTER"
+        },
+        "propReferences": {
+          "characters": {
+            "$ref": "#/props/-> description"
+          }
+        }
+      },
+      "focus": {
+        "styles": {
+          "width": 22,
+          "height": 22,
+          "x": -2,
+          "y": 1,
+          "strokes": "colorModes/wel/sem/color/focus",
+          "strokeAlign": "OUTSIDE",
+          "strokeWeight": "borders/wel/sem/borderWidth/strong"
+        }
+      },
+      "error": {
+        "styles": {
+          "width": 22,
+          "height": 22,
+          "x": -2,
+          "y": 1,
+          "strokes": "colorModes/wel/sem/color/outline-danger",
+          "strokeAlign": "OUTSIDE",
+          "strokeWeight": "borders/wel/sem/borderWidth/strong"
+        }
+      },
+      "message": {
+        "styles": {
+          "fills": "colorModes/wel/sem/color/danger",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "fontSize": 12,
+          "fontFamily": "Roboto",
+          "fontWeight": "Regular",
+          "lineHeight": 16
+        },
+        "propReferences": {
+          "characters": {
+            "$ref": "#/props/error-txt"
+          }
+        }
+      },
+      "check": {
+        "styles": {
+          "x": 2,
+          "y": 5,
+          "width": 14,
+          "height": 14
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "size=md, content=label+desc, on=false, :state=hover",
+      "configuration": {
+        ":state": "hover"
+      },
+      "elements": {
+        "checkbox": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/hover/surface-container-low"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=md, content=label+desc, on=false, :state=focus",
+      "configuration": {
+        ":state": "focus"
+      },
+      "elements": {
+        "wrapper": {
+          "children": [
+            "checkbox",
+            "focus"
+          ]
+        },
+        "focus": {
+          "parent": "wrapper"
+        }
+      }
+    },
+    {
+      "name": "size=md, content=label+desc, on=false, :state=disabled",
+      "configuration": {
+        ":state": "disabled"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "opacity": 0.38
+          }
+        }
+      }
+    },
+    {
+      "name": "size=md, content=label+desc, on=false, :state=error",
+      "configuration": {
+        ":state": "error"
+      },
+      "elements": {
+        "wrapper": {
+          "children": [
+            "checkbox",
+            "error"
+          ]
+        },
+        "error": {
+          "parent": "wrapper"
+        },
+        "content": {
+          "children": [
+            "title",
+            "label",
+            "message"
+          ]
+        },
+        "message": {
+          "parent": "content"
+        }
+      }
+    },
+    {
+      "name": "size=md, content=label+desc, on=true, :state=default",
+      "configuration": {
+        "on": true
+      },
+      "elements": {
+        "wrapper": {
+          "children": [
+            "checkbox",
+            "check"
+          ]
+        },
+        "checkbox": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/accent",
+            "strokes": null,
+            "strokeWeight": null
+          }
+        },
+        "check": {
+          "parent": "wrapper"
+        }
+      }
+    },
+    {
+      "name": "size=md, content=label, on=false, :state=default",
+      "configuration": {
+        "content": "label"
+      },
+      "elements": {
+        "root": {
+          "children": [
+            "wrapper",
+            "icon",
+            "title"
+          ]
+        },
+        "title": {
+          "styles": {
+            "textStyleId": "body-regular-01"
+          }
+        }
+      }
+    },
+    {
+      "name": "size=sm, content=label+desc, on=false, :state=default",
+      "configuration": {
+        "size": "sm"
+      },
+      "elements": {
+        "wrapper": {
+          "styles": {
+            "height": 20,
+            "paddingTop": 1,
+            "paddingBottom": 1
+          }
+        },
+        "checkbox": {
+          "styles": {
+            "y": 1
+          }
+        },
+        "title": {
+          "styles": {
+            "textStyleId": "body-strong-02"
+          }
+        },
+        "label": {
+          "styles": {
+            "textStyleId": "body-regular-02"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

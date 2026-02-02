@@ -1,0 +1,84 @@
+{
+  "title": ".content.input-icons",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "icon": {
+      "type": "instance",
+      "instanceOf": "webicon-slot"
+    }
+  },
+  "props": {
+    "state": {
+      "type": "string",
+      "default": "error",
+      "enum": [
+        "error",
+        "success"
+      ]
+    }
+  },
+  "default": {
+    "name": ":state=error",
+    "elements": {
+      "root": {
+        "children": [
+          "icon"
+        ],
+        "styles": {
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4
+        }
+      },
+      "icon": {
+        "parent": "root",
+        "styles": {
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "icon": "16373116488",
+          "size": "sm",
+          "display": "default",
+          "background": "brand"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": ":state=success",
+      "configuration": {
+        ":state": "success"
+      },
+      "elements": {
+        "icon": {
+          "propConfigurations": {
+            "icon": "16373116548"
+          }
+        }
+      }
+    }
+  ],
+  "invalidVariantCombinations": [],
+  "metadata": {
+    "author": "Arthur MATHON",
+    "lastUpdated": "2025-12-03T16:18:41.989Z",
+    "generator": {
+      "url": "https://www.figma.com/community/plugin/1549454283615386215/anova",
+      "version": 4,
+      "name": "Directed Edges Anova Figma Plugin"
+    },
+    "schema": {
+      "url": "https://github.com/DirectedEdges/anova/blob/main/anova.schema.json",
+      "version": "0.3.0"
+    },
+    "source": {
+      "pageId": "51626:119457",
+      "nodeId": "68131:346620"
+    }
+  }
+}

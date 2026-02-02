@@ -1,0 +1,218 @@
+{
+  "title": "aemmodal-qrcode",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "modal": {
+      "type": "container"
+    },
+    "baseheader": {
+      "type": "instance",
+      "instanceOf": "baseheader"
+    },
+    "content": {
+      "type": "container"
+    },
+    "qr-code": {
+      "type": "container"
+    },
+    "flex": {
+      "type": "container"
+    },
+    "push-app-web-banner-qr-code-3": {
+      "type": "vector"
+    },
+    "appstores-badges": {
+      "type": "container"
+    },
+    "app-storebadge": {
+      "type": "instance",
+      "instanceOf": "app-storebadge"
+    }
+  },
+  "props": {
+    "breakpoint": {
+      "type": "string",
+      "default": "desktop-sm (1024-1279)",
+      "enum": [
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=desktop-sm (1024-1279)",
+    "elements": {
+      "root": {
+        "children": [
+          "modal"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/overlay-hi",
+          "width": "breakpoints/wel/sem/sizing/grid/fullWidth",
+          "height": 768,
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "paddingLeft": "breakpoints/wel/sem/spacingDynamic/inset/xs",
+          "paddingRight": "breakpoints/wel/sem/spacingDynamic/inset/xs",
+          "paddingTop": "breakpoints/wel/sem/spacingDynamic/inset/xs",
+          "paddingBottom": "breakpoints/wel/sem/spacingDynamic/inset/xs"
+        }
+      },
+      "modal": {
+        "parent": "root",
+        "children": [
+          "baseheader",
+          "content"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface",
+          "cornerRadius": "radius/wel/sem/borderRadius/sm",
+          "width": 640,
+          "minWidth": 640,
+          "maxWidth": 1280,
+          "counterAxisAlignItems": "MAX",
+          "layoutMode": "VERTICAL",
+          "layoutSizingVertical": "HUG",
+          "paddingLeft": "breakpoints/wel/sem/spacingDynamic/inset/xs",
+          "paddingRight": "breakpoints/wel/sem/spacingDynamic/inset/xs",
+          "paddingTop": "breakpoints/wel/sem/spacingDynamic/inset/xs",
+          "paddingBottom": "breakpoints/wel/sem/spacingDynamic/inset/xs"
+        }
+      },
+      "baseheader": {
+        "parent": "modal",
+        "styles": {
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        "propConfigurations": {
+          "title": "modal-title",
+          "close": "true",
+          "back": "false",
+          "condensed": "false"
+        }
+      },
+      "content": {
+        "parent": "modal",
+        "children": [
+          "qr-code",
+          "appstores-badges"
+        ],
+        "styles": {
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "breakpoints/wel/sem/spacingStatic/stack/xl",
+          "paddingLeft": "breakpoints/wel/sem/spacingDynamic/inset/xs",
+          "paddingRight": "breakpoints/wel/sem/spacingDynamic/inset/xs",
+          "paddingTop": "breakpoints/wel/sem/spacingDynamic/inset/xs",
+          "paddingBottom": "breakpoints/wel/sem/spacingDynamic/inset/xs"
+        }
+      },
+      "qr-code": {
+        "parent": "content",
+        "children": [
+          "flex"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface-container-low",
+          "cornerRadius": "radius/wel/sem/borderRadius/md",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/inset/md",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/inset/md"
+        }
+      },
+      "flex": {
+        "parent": "qr-code",
+        "children": [
+          "push-app-web-banner-qr-code-3"
+        ],
+        "styles": {
+          "fills": "colorModes/wel/sem/color/loyalty-container-low",
+          "cornerRadius": "radius/wel/sem/borderRadius/xs",
+          "width": 120,
+          "height": 121,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "paddingLeft": "breakpoints/wel/sem/spacingStatic/inline/lg",
+          "paddingRight": "breakpoints/wel/sem/spacingStatic/inline/lg",
+          "paddingTop": "breakpoints/wel/sem/spacingStatic/stack/lg",
+          "paddingBottom": "breakpoints/wel/sem/spacingStatic/stack/lg"
+        }
+      },
+      "push-app-web-banner-qr-code-3": {
+        "parent": "flex",
+        "styles": {
+          "width": 102,
+          "height": 102,
+          "strokes": "#FFFFFF",
+          "strokeAlign": "OUTSIDE",
+          "strokeWeight": 4.55
+        }
+      },
+      "appstores-badges": {
+        "parent": "content",
+        "children": [
+          "app-storebadge",
+          "app-storebadge"
+        ],
+        "styles": {
+          "height": 48,
+          "primaryAxisAlignItems": "CENTER",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "itemSpacing": 14
+        }
+      },
+      "app-storebadge": {
+        "parent": "appstores-badges",
+        "styles": {
+          "width": 162,
+          "height": 48
+        },
+        "propConfigurations": {
+          "os": "android"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "height": 800
+          }
+        },
+        "baseheader": {
+          "propConfigurations": {
+            "back": "false"
+          }
+        },
+        "content": {
+          "styles": {
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}

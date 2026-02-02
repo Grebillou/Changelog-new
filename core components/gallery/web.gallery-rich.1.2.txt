@@ -1,0 +1,121 @@
+{
+  "title": "webgallery-rich",
+  "anatomy": {
+    "root": {
+      "type": "container"
+    },
+    "webmodal": {
+      "type": "instance",
+      "instanceOf": "webmodal"
+    }
+  },
+  "props": {
+    "breakpoint": {
+      "type": "string",
+      "default": "mobile (320-767)",
+      "enum": [
+        "mobile (320-767)",
+        "tablet (768-1023)",
+        "desktop-sm (1024-1279)",
+        "desktop-md (1280-1439)"
+      ]
+    }
+  },
+  "default": {
+    "name": "breakpoint=mobile (320-767)",
+    "elements": {
+      "root": {
+        "children": [
+          "webmodal"
+        ],
+        "styles": {
+          "width": 375,
+          "layoutMode": "HORIZONTAL"
+        }
+      },
+      "webmodal": {
+        "parent": "root",
+        "styles": {
+          "fills": "colorModes/wel/sem/color/surface",
+          "layoutSizingHorizontal": "FILL",
+          "height": 695
+        },
+        "propConfigurations": {
+          "button-2": "true",
+          "buttons": "true",
+          "breakpoint": "mobile-320-767",
+          "type": "slot"
+        }
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "breakpoint=tablet (768-1023)",
+      "configuration": {
+        "breakpoint": "tablet (768-1023)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 768,
+            "layoutMode": "VERTICAL"
+          }
+        },
+        "webmodal": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/overlay-max"
+          },
+          "propConfigurations": {
+            "breakpoint": "tablet-768-1023"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-sm (1024-1279)",
+      "configuration": {
+        "breakpoint": "desktop-sm (1024-1279)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1024,
+            "layoutMode": "VERTICAL"
+          }
+        },
+        "webmodal": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/overlay-max"
+          },
+          "propConfigurations": {
+            "breakpoint": "desktop-sm-1024-1279"
+          }
+        }
+      }
+    },
+    {
+      "name": "breakpoint=desktop-md (1280-1439)",
+      "configuration": {
+        "breakpoint": "desktop-md (1280-1439)"
+      },
+      "elements": {
+        "root": {
+          "styles": {
+            "width": 1340,
+            "layoutMode": "VERTICAL"
+          }
+        },
+        "webmodal": {
+          "styles": {
+            "fills": "colorModes/wel/sem/color/overlay-max"
+          },
+          "propConfigurations": {
+            "breakpoint": "desktop-md-1280-1439"
+          }
+        }
+      }
+    }
+  ],
+  "invalidConfigurations": []
+}
